@@ -23,51 +23,51 @@ The GitHub repositories worth knowing about right now, rebuilt every six hours: 
 
 <sub>Straight from GitHub Trending, filtered for readable, on-topic projects.</sub>
 
-- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** <sub>· ★ 28,377 · +1,219 today · Python</sub><br/>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated…
-- **[obra/superpowers](https://github.com/obra/superpowers)** <sub>· ★ 329,775 · +825 today · Shell</sub><br/>An agentic skills framework &amp; software development methodology that works.
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** <sub>· ★ 68,092 · +617 today · Python</sub><br/>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/
-- **[cursor/plugins](https://github.com/cursor/plugins)** <sub>· ★ 20,343 · +177 today · TypeScript</sub><br/>Cursor plugin specification and official plugins
-- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** <sub>· ★ 212,865 · +657 today · TypeScript</sub><br/>Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
-- **[nginx/nginx](https://github.com/nginx/nginx)** <sub>· ★ 33,848 · +96 today · C</sub><br/>The official NGINX Open Source repository.
-- **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)** <sub>· ★ 13,141 · +100 today · C++</sub><br/>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
-- **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** <sub>· ★ 75,395 · +532 today · HTML</sub><br/>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTM…
+- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** <sub>· ★ 29,082 · +1,221 today · Python</sub><br/>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated…
+- **[obra/superpowers](https://github.com/obra/superpowers)** <sub>· ★ 330,155 · +826 today · Shell</sub><br/>An agentic skills framework &amp; software development methodology that works.
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** <sub>· ★ 68,431 · +622 today · Python</sub><br/>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/
+- **[cursor/plugins](https://github.com/cursor/plugins)** <sub>· ★ 20,467 · +175 today · TypeScript</sub><br/>Cursor plugin specification and official plugins
+- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** <sub>· ★ 213,217 · +655 today · TypeScript</sub><br/>Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+- **[nginx/nginx](https://github.com/nginx/nginx)** <sub>· ★ 33,916 · +94 today · C</sub><br/>The official NGINX Open Source repository.
+- **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)** <sub>· ★ 13,212 · +101 today · C++</sub><br/>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+- **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** <sub>· ★ 75,728 · +530 today · HTML</sub><br/>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTM…
 
 ## Breakout on GitHub this month
 
 <sub>The most-starred repositories created in the last 30 days, in any field.</sub>
 
-- **[storytold/craft-anything](https://github.com/storytold/craft-anything)** <sub>· ★ 45,628 · Rust</sub><br/>Craft Anything: understand how any software works, and craft your own.
-- **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** <sub>· ★ 24,823 · TypeScript</sub><br/>Towards a More Autonomous Agent System
-- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** <sub>· ★ 14,359 · Rust</sub><br/>An attempt at running GTA VI on PC
-- **[libracoder/kiri](https://github.com/libracoder/kiri)** <sub>· ★ 14,336 · Rust</sub><br/>A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
-- **[Minireel/HGhub](https://github.com/Minireel/HGhub)** <sub>· ★ 12,404 · Rust</sub><br/>Plug-in media player
-- **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** <sub>· ★ 12,269</sub><br/>Agent skills
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** <sub>· ★ 11,500 · Rust</sub><br/>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, …
-- **[zortos293/Lichii](https://github.com/zortos293/Lichii)** <sub>· ★ 10,433 · C++</sub><br/>VERY experimental Nintendo Switch 2 emulator
+- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** <sub>· ★ 14,476 · Rust</sub><br/>An attempt at running GTA VI on PC
+- **[libracoder/kiri](https://github.com/libracoder/kiri)** <sub>· ★ 14,429 · Rust</sub><br/>A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
+- **[Minireel/HGhub](https://github.com/Minireel/HGhub)** <sub>· ★ 12,431 · Rust</sub><br/>Plug-in media player
+- **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** <sub>· ★ 12,367</sub><br/>Agent skills
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** <sub>· ★ 11,728 · Rust</sub><br/>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, …
+- **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** <sub>· ★ 9,890 · Rust</sub><br/>VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS…
+- **[huami1314/GestaltX](https://github.com/huami1314/GestaltX)** <sub>· ★ 9,151 · Swift</sub><br/>An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
+- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** <sub>· ★ 9,111 · JavaScript</sub><br/>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates …
 
 ## Rising in my fields
 
 <sub>New repositories from the last 45 days, by stars, in the topics I work in.</sub>
 
-- **[mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork)** <sub>· ★ 9,082 · ai-agents · JavaScript</sub><br/>The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.
-- **[qybaihe/bla](https://github.com/qybaihe/bla)** <sub>· ★ 7,257 · mcp · TypeScript</sub><br/>🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server &amp; CLI protecting JS/TS, Electron ASAR, WASM, Python, Nati…
-- **[XinaTian/MROffice](https://github.com/XinaTian/MROffice)** <sub>· ★ 5,807 · mcp · TypeScript</sub><br/>MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and cod…
-- **[expo/exact](https://github.com/expo/exact)** <sub>· ★ 5,330 · ai-agents · Rust</sub><br/>Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
-- **[rivet-dev/open-orange](https://github.com/rivet-dev/open-orange)** <sub>· ★ 896 · cloudflare-workers · TypeScript</sub><br/>Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.
-- **[harshsinghsv/swiftdl](https://github.com/harshsinghsv/swiftdl)** <sub>· ★ 841 · tauri · Rust</sub><br/>Fast, resumable download manager with a browser extension. Many connections per file, instant resume, IDM-style download windows. Rust + Ta…
-- **[qianshuixia/shrimpreel](https://github.com/qianshuixia/shrimpreel)** <sub>· ★ 473 · cloudflare-workers · TypeScript</sub><br/>Open-source template for &quot;one photo → AI video that follows a viral template&quot; SaaS sites, one site per trending keyword. Cloudfla…
-- **[mornyeapp/Mornye-Desktop](https://github.com/mornyeapp/Mornye-Desktop)** <sub>· ★ 387 · flutter</sub><br/>Desktop music player for your personal library on macOS, Windows and Linux. Built with Flutter and Rust. Open source, no ads, no subscripti…
+- **[mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork)** <sub>· ★ 9,157 · ai-agents · JavaScript</sub><br/>The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.
+- **[qybaihe/bla](https://github.com/qybaihe/bla)** <sub>· ★ 7,299 · mcp · TypeScript</sub><br/>🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server &amp; CLI protecting JS/TS, Electron ASAR, WASM, Python, Nati…
+- **[XinaTian/MROffice](https://github.com/XinaTian/MROffice)** <sub>· ★ 5,931 · mcp · TypeScript</sub><br/>MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and cod…
+- **[expo/exact](https://github.com/expo/exact)** <sub>· ★ 5,361 · ai-agents · Rust</sub><br/>Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
+- **[rivet-dev/open-orange](https://github.com/rivet-dev/open-orange)** <sub>· ★ 898 · cloudflare-workers · TypeScript</sub><br/>Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.
+- **[harshsinghsv/swiftdl](https://github.com/harshsinghsv/swiftdl)** <sub>· ★ 844 · tauri · Rust</sub><br/>Fast, resumable download manager with a browser extension. Many connections per file, instant resume, IDM-style download windows. Rust + Ta…
+- **[qianshuixia/shrimpreel](https://github.com/qianshuixia/shrimpreel)** <sub>· ★ 477 · cloudflare-workers · TypeScript</sub><br/>Open-source template for &quot;one photo → AI video that follows a viral template&quot; SaaS sites, one site per trending keyword. Cloudfla…
+- **[mornyeapp/Mornye-Desktop](https://github.com/mornyeapp/Mornye-Desktop)** <sub>· ★ 388 · flutter</sub><br/>Desktop music player for your personal library on macOS, Windows and Linux. Built with Flutter and Rust. Open source, no ads, no subscripti…
 
 ## Essentials in my stack
 
 <sub>The most-starred projects in the technologies I use that shipped changes in the last month.</sub>
 
-- **[flutter/flutter](https://github.com/flutter/flutter)** <sub>· ★ 181,466 · flutter</sub><br/>Flutter makes it easy and fast to build beautiful apps for mobile and beyond
-- **[JetBrains/kotlin](https://github.com/JetBrains/kotlin)** <sub>· ★ 53,742 · kotlin</sub><br/>The Kotlin Programming Language.
-- **[morluto/rea](https://github.com/morluto/rea)** <sub>· ★ 483,199 · rust</sub><br/>Reverse engineer anything with agents, from app behavior down to native binaries.
-- **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** <sub>· ★ 157,975 · tauri</sub><br/>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** <sub>· ★ 312,914 · mcp</sub><br/>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Cod…
-- **[MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui)** <sub>· ★ 50,937 · wireguard</sub><br/>Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)
+- **[flutter/flutter](https://github.com/flutter/flutter)** <sub>· ★ 181,478 · flutter</sub><br/>Flutter makes it easy and fast to build beautiful apps for mobile and beyond
+- **[JetBrains/kotlin](https://github.com/JetBrains/kotlin)** <sub>· ★ 53,744 · kotlin</sub><br/>The Kotlin Programming Language.
+- **[morluto/rea](https://github.com/morluto/rea)** <sub>· ★ 483,829 · rust</sub><br/>Reverse engineer anything with agents, from app behavior down to native binaries.
+- **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** <sub>· ★ 158,108 · tauri</sub><br/>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** <sub>· ★ 313,185 · mcp</sub><br/>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Cod…
+- **[MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui)** <sub>· ★ 50,974 · wireguard</sub><br/>Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)
 - **[honojs/hono](https://github.com/honojs/hono)** <sub>· ★ 33,168 · cloudflare-workers</sub><br/>Web framework built on Web Standards
 
 ## Recently starred
@@ -75,10 +75,10 @@ The GitHub repositories worth knowing about right now, rebuilt every six hours: 
 <sub>Projects I found worth a star.</sub>
 
 - **[CluvexStudio/Aether](https://github.com/CluvexStudio/Aether)** <sub>· ★ 2,530 · Rust · 16 Nov 2026</sub><br/>A Rust userspace WARP core for censored networks, built around MASQUE over HTTP/3 and HTTP/2.
-- **[tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)** <sub>· ★ 42,951 · Rust · 7 Oct 2026</sub><br/>The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
-- **[MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist)** <sub>· ★ 15,425 · Kotlin · 16 Aug 2026</sub><br/>Material Design YouTube Music client for Android, iOS and desktop
-- **[WireGuard/wireguard-go](https://github.com/WireGuard/wireguard-go)** <sub>· ★ 4,596 · Go · 15 Aug 2026</sub><br/>Mirror only. Official repository is at https://git.zx2c4.com/wireguard-go
-- **[UnboundTechCo/defyxVPN](https://github.com/UnboundTechCo/defyxVPN)** <sub>· ★ 955 · Dart · 7 Jul 2026</sub><br/>A modern, secure VPN application built with Flutter that provides internet freedom and privacy protection.
+- **[tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)** <sub>· ★ 42,958 · Rust · 7 Oct 2026</sub><br/>The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
+- **[MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist)** <sub>· ★ 15,441 · Kotlin · 16 Aug 2026</sub><br/>Material Design YouTube Music client for Android, iOS and desktop
+- **[WireGuard/wireguard-go](https://github.com/WireGuard/wireguard-go)** <sub>· ★ 4,599 · Go · 15 Aug 2026</sub><br/>Mirror only. Official repository is at https://git.zx2c4.com/wireguard-go
+- **[UnboundTechCo/defyxVPN](https://github.com/UnboundTechCo/defyxVPN)** <sub>· ★ 957 · Dart · 7 Jul 2026</sub><br/>A modern, secure VPN application built with Flutter that provides internet freedom and privacy protection.
 
 ## Contributions to other projects
 
@@ -90,11 +90,11 @@ The GitHub repositories worth knowing about right now, rebuilt every six hours: 
 
 <sub>GitHub repositories posted to Hacker News in the last 7 days that got traction.</sub>
 
-- **[openai/math](https://github.com/openai/math)** <sub>· 1,073 points · <a href="https://news.ycombinator.com/item?id=50637220">616 comments</a></sub><br/>The matrix multiplication exponent is nine fourths [pdf]
+- **[openai/math](https://github.com/openai/math)** <sub>· 1,075 points · <a href="https://news.ycombinator.com/item?id=50637220">616 comments</a></sub><br/>The matrix multiplication exponent is nine fourths [pdf]
 - **[glushchenko/fsnotes](https://github.com/glushchenko/fsnotes)** <sub>· 636 points · <a href="https://news.ycombinator.com/item?id=50616933">182 comments</a></sub><br/>Apple removed my open-source app from EU App Stores after 9 years
-- **[AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)** <sub>· 630 points · <a href="https://news.ycombinator.com/item?id=50607261">268 comments</a></sub><br/>XNU Linux: Full OS X GUI Userspace on Linux
-- **[intel/intel-one-mono](https://github.com/intel/intel-one-mono)** <sub>· 592 points · <a href="https://news.ycombinator.com/item?id=50653667">273 comments</a></sub><br/>Intel One Mono font (2023)
-- **[lsernau/grh-lean](https://github.com/lsernau/grh-lean)** <sub>· 570 points · <a href="https://news.ycombinator.com/item?id=50648050">371 comments</a></sub><br/>Much shorter version of GRH Lean verification from Anthropic
-- **[antonpictures/youtube-punisher](https://github.com/antonpictures/youtube-punisher)** <sub>· 552 points · <a href="https://news.ycombinator.com/item?id=50657530">699 comments</a></sub><br/>YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays
+- **[google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli)** <sub>· 626 points · <a href="https://news.ycombinator.com/item?id=50686688">304 comments</a></sub><br/>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token
+- **[intel/intel-one-mono](https://github.com/intel/intel-one-mono)** <sub>· 593 points · <a href="https://news.ycombinator.com/item?id=50653667">273 comments</a></sub><br/>Intel One Mono font (2023)
+- **[lsernau/grh-lean](https://github.com/lsernau/grh-lean)** <sub>· 570 points · <a href="https://news.ycombinator.com/item?id=50648050">372 comments</a></sub><br/>Much shorter version of GRH Lean verification from Anthropic
+- **[antonpictures/youtube-punisher](https://github.com/antonpictures/youtube-punisher)** <sub>· 555 points · <a href="https://news.ycombinator.com/item?id=50657530">698 comments</a></sub><br/>YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays
 
 <sub>Topics and keywords are set in <code>.github/scripts/profile.config.mjs</code>. The links are picked by a script, not endorsed one by one.</sub>
