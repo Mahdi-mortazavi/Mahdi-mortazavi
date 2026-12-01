@@ -9,25 +9,25 @@
       <stop offset="100%" stop-color="#10151F"/>
     </linearGradient>
     <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FF9F0A" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#FF9F0A" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#30D1D0" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#30D1D0" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FF375F" stop-opacity=".38"/>
+      <stop offset="100%" stop-color="#FF375F" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
     </linearGradient>
     <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0A84FF"/>
-      <stop offset="100%" stop-color="#30D1D0"/>
+      <stop offset="0%" stop-color="#FF9F0A"/>
+      <stop offset="100%" stop-color="#FF375F"/>
     </linearGradient>
     <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#0A84FF"/>
-      <stop offset="100%" stop-color="#30D1D0" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FF9F0A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF9F0A"/>
+      <stop offset="100%" stop-color="#FF375F" stop-opacity="0"/>
     </linearGradient>
     <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="26"/>
@@ -45,7 +45,7 @@
     <ellipse cx="60" cy="458" rx="416" ry="219" fill="url(#aura2)"/>
   </g>
   <rect width="1600" height="438" rx="22" fill="url(#grid)"/>
-  <rect x="0" y="0" width="1600" height="3" fill="url(#hair)"/><text x="64" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="23" font-weight="700" letter-spacing="2.6" fill="#30D1D0">SHIPPING CADENCE</text><text x="60" y="172" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-3" fill="#F5F5F7">54<tspan dx="18" font-size="34" font-weight="600" letter-spacing="0" fill="#A9AEBA">releases shipped</tspan></text><text x="64" y="220" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="600" fill="#A9AEBA">One every <tspan fill="#30D1D0" font-weight="800">7 days</tspan> on average</text><g>
+  <rect x="0" y="0" width="1600" height="3" fill="url(#hair)"/><text x="64" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="23" font-weight="700" letter-spacing="2.6" fill="#FF375F">SHIPPING CADENCE</text><text x="60" y="172" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-3" fill="#F5F5F7">54<tspan dx="18" font-size="34" font-weight="600" letter-spacing="0" fill="#A9AEBA">releases shipped</tspan></text><text x="64" y="220" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="600" fill="#A9AEBA">One every <tspan fill="#FF375F" font-weight="800">7 days</tspan> on average</text><g>
     <rect x="64" y="320" width="1472" height="72" rx="36" fill="url(#glass)"/>
     <rect x="64" y="320" width="1472" height="72" rx="36" fill="none" stroke="rgba(255,255,255,.14)"/>
     <path d="M 100 320.75 H 1500" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
@@ -57,40 +57,40 @@
       <animate attributeName="y" values="242.0;238.0" keyTimes="0;1" dur="1.2s" begin="0.00s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
     
-    <text x="808.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">APR</text><rect x="874.5" y="238.0" width="62.1" height="4.0" rx="10" fill="url(#mark)" fill-opacity=".18">
+    <text x="808.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">MAY</text><rect x="874.5" y="238.0" width="62.1" height="4.0" rx="10" fill="url(#mark)" fill-opacity=".18">
       <animate attributeName="height" values="0;4.0" keyTimes="0;1" dur="1.2s" begin="0.09s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
       <animate attributeName="y" values="242.0;238.0" keyTimes="0;1" dur="1.2s" begin="0.09s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
     
-    <text x="905.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">MAY</text><rect x="971.5" y="238.0" width="62.1" height="4.0" rx="10" fill="url(#mark)" fill-opacity=".18">
-      <animate attributeName="height" values="0;4.0" keyTimes="0;1" dur="1.2s" begin="0.18s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
-      <animate attributeName="y" values="242.0;238.0" keyTimes="0;1" dur="1.2s" begin="0.18s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+    <text x="905.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">JUN</text><rect x="971.5" y="92.0" width="62.1" height="150.0" rx="10" fill="url(#mark)" fill-opacity="1.00">
+      <animate attributeName="height" values="0;150.0" keyTimes="0;1" dur="1.2s" begin="0.18s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+      <animate attributeName="y" values="242.0;92.0" keyTimes="0;1" dur="1.2s" begin="0.18s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    
-    <text x="1002.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">JUN</text><rect x="1068.5" y="92.0" width="62.1" height="150.0" rx="10" fill="url(#mark)" fill-opacity="1.00">
-      <animate attributeName="height" values="0;150.0" keyTimes="0;1" dur="1.2s" begin="0.27s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
-      <animate attributeName="y" values="242.0;92.0" keyTimes="0;1" dur="1.2s" begin="0.27s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+    <text x="1002.5" y="80.0" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">19</text>
+    <text x="1002.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">JUL</text><rect x="1068.5" y="139.4" width="62.1" height="102.6" rx="10" fill="url(#mark)" fill-opacity="0.83">
+      <animate attributeName="height" values="0;102.6" keyTimes="0;1" dur="1.2s" begin="0.27s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+      <animate attributeName="y" values="242.0;139.4" keyTimes="0;1" dur="1.2s" begin="0.27s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    <text x="1099.5" y="80.0" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">19</text>
-    <text x="1099.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">JUL</text><rect x="1165.5" y="139.4" width="62.1" height="102.6" rx="10" fill="url(#mark)" fill-opacity="0.83">
-      <animate attributeName="height" values="0;102.6" keyTimes="0;1" dur="1.2s" begin="0.36s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
-      <animate attributeName="y" values="242.0;139.4" keyTimes="0;1" dur="1.2s" begin="0.36s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+    <text x="1099.5" y="127.4" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">13</text>
+    <text x="1099.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">AUG</text><rect x="1165.5" y="123.6" width="62.1" height="118.4" rx="10" fill="url(#mark)" fill-opacity="0.88">
+      <animate attributeName="height" values="0;118.4" keyTimes="0;1" dur="1.2s" begin="0.36s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+      <animate attributeName="y" values="242.0;123.6" keyTimes="0;1" dur="1.2s" begin="0.36s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    <text x="1196.5" y="127.4" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">13</text>
-    <text x="1196.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">AUG</text><rect x="1262.5" y="123.6" width="62.1" height="118.4" rx="10" fill="url(#mark)" fill-opacity="0.88">
-      <animate attributeName="height" values="0;118.4" keyTimes="0;1" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
-      <animate attributeName="y" values="242.0;123.6" keyTimes="0;1" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+    <text x="1196.5" y="111.6" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">15</text>
+    <text x="1196.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">SEPT</text><rect x="1262.5" y="218.3" width="62.1" height="23.7" rx="10" fill="url(#mark)" fill-opacity="0.54">
+      <animate attributeName="height" values="0;23.7" keyTimes="0;1" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+      <animate attributeName="y" values="242.0;218.3" keyTimes="0;1" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    <text x="1293.5" y="111.6" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">15</text>
-    <text x="1293.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">SEPT</text><rect x="1359.5" y="218.3" width="62.1" height="23.7" rx="10" fill="url(#mark)" fill-opacity="0.54">
+    <text x="1293.5" y="206.3" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">3</text>
+    <text x="1293.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">OCT</text><rect x="1359.5" y="218.3" width="62.1" height="23.7" rx="10" fill="url(#mark)" fill-opacity="0.54">
       <animate attributeName="height" values="0;23.7" keyTimes="0;1" dur="1.2s" begin="0.54s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
       <animate attributeName="y" values="242.0;218.3" keyTimes="0;1" dur="1.2s" begin="0.54s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
     <text x="1390.5" y="206.3" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">3</text>
-    <text x="1390.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">OCT</text><rect x="1456.5" y="218.3" width="62.1" height="23.7" rx="10" fill="url(#mark)" fill-opacity="0.54">
-      <animate attributeName="height" values="0;23.7" keyTimes="0;1" dur="1.2s" begin="0.63s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
-      <animate attributeName="y" values="242.0;218.3" keyTimes="0;1" dur="1.2s" begin="0.63s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+    <text x="1390.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">NOV</text><rect x="1456.5" y="238.0" width="62.1" height="4.0" rx="10" fill="url(#mark)" fill-opacity=".18">
+      <animate attributeName="height" values="0;4.0" keyTimes="0;1" dur="1.2s" begin="0.63s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+      <animate attributeName="y" values="242.0;238.0" keyTimes="0;1" dur="1.2s" begin="0.63s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    <text x="1487.5" y="206.3" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">3</text>
-    <text x="1487.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">NOV</text>
+    
+    <text x="1487.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">DEC</text>
 </svg>
