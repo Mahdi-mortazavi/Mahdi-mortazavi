@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="398" viewBox="0 0 780 398" role="img"
   aria-label="Star growth across Mahdi Mortazavi's open-source repositories">
-  <title>Cumulative GitHub stars — 410 total, 31 in the last 30 days</title>
+  <title>Cumulative GitHub stars — 410 total, 30 in the last 30 days</title>
   
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -9,25 +9,25 @@
       <stop offset="100%" stop-color="#10151F"/>
     </linearGradient>
     <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FF375F" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#FF375F" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#30D1D0" stop-opacity=".38"/>
+      <stop offset="100%" stop-color="#30D1D0" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
     </linearGradient>
     <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#FF375F"/>
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#30D1D0"/>
     </linearGradient>
     <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#FF375F" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#30D1D0" stop-opacity="0"/>
     </linearGradient>
     <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="26"/>
@@ -40,8 +40,8 @@
     </pattern>
   </defs>
   <linearGradient id="gfill" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-    <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#0A84FF" stop-opacity=".55"/>
+    <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
   </linearGradient>
   
   <rect width="780" height="398" rx="22" fill="url(#bg)"/>
@@ -52,12 +52,12 @@
   <rect width="780" height="398" rx="22" fill="url(#grid)"/>
   <rect x="0" y="0" width="780" height="3" fill="url(#hair)"/>
   
-  <text x="40" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" letter-spacing="2.6" fill="#FF375F">GROWTH</text>
+  <text x="40" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" letter-spacing="2.6" fill="#30D1D0">GROWTH</text>
   <text x="40" y="162" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="86" font-weight="800" letter-spacing="-2" fill="#F5F5F7">410<tspan dx="18" font-size="32" font-weight="600" letter-spacing="0" fill="#A9AEBA">total stars</tspan></text>
-  <text x="40" y="203" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="500" fill="#7F8898"><tspan fill="#30D158" font-weight="700">▲ +31</tspan> in the last 30 days</text>
+  <text x="40" y="203" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="500" fill="#7F8898"><tspan fill="#30D158" font-weight="700">▲ +30</tspan> in the last 30 days</text>
   <line x1="40" y1="328.0" x2="740" y2="328.0" stroke="#FFFFFF" stroke-opacity=".07"/><line x1="40" y1="277.0" x2="740" y2="277.0" stroke="#FFFFFF" stroke-opacity=".07"/><line x1="40" y1="226.0" x2="740" y2="226.0" stroke="#FFFFFF" stroke-opacity=".07"/>
-  <path d="M40.0,307.6L49.7,305.5L59.4,302.7L69.2,302.7L78.9,301.3L88.6,301.3L98.3,299.2L108.1,296.3L117.8,294.2L127.5,292.1L137.2,291.4L146.9,289.3L156.7,289.3L166.4,289.3L176.1,288.6L185.8,287.9L195.6,285.1L205.3,280.9L215.0,279.5L224.7,278.8L234.4,278.1L244.2,273.8L253.9,273.1L263.6,273.1L273.3,272.4L283.1,271.7L292.8,271.7L302.5,271.7L312.2,271.7L321.9,271.0L331.7,271.0L341.4,270.3L351.1,268.2L360.8,266.8L370.6,264.7L380.3,264.7L390.0,262.6L399.7,262.6L409.4,264.0L419.2,261.9L428.9,259.8L438.6,259.8L448.3,252.7L458.1,252.0L467.8,251.3L477.5,250.6L487.2,249.9L496.9,249.9L506.7,249.9L516.4,249.2L526.1,247.1L535.8,247.8L545.6,247.1L555.3,246.4L565.0,245.0L574.7,244.3L584.4,242.2L594.2,240.8L603.9,240.1L613.6,239.4L623.3,239.4L633.1,236.6L642.8,236.6L652.5,235.8L662.2,233.7L671.9,233.0L681.7,231.6L691.4,231.6L701.1,231.6L710.8,231.6L720.6,230.2L730.3,226.0L740.0,226.0L740.0,328L40,328Z" fill="url(#gfill)"/>
-  <path d="M40.0,307.6L49.7,305.5L59.4,302.7L69.2,302.7L78.9,301.3L88.6,301.3L98.3,299.2L108.1,296.3L117.8,294.2L127.5,292.1L137.2,291.4L146.9,289.3L156.7,289.3L166.4,289.3L176.1,288.6L185.8,287.9L195.6,285.1L205.3,280.9L215.0,279.5L224.7,278.8L234.4,278.1L244.2,273.8L253.9,273.1L263.6,273.1L273.3,272.4L283.1,271.7L292.8,271.7L302.5,271.7L312.2,271.7L321.9,271.0L331.7,271.0L341.4,270.3L351.1,268.2L360.8,266.8L370.6,264.7L380.3,264.7L390.0,262.6L399.7,262.6L409.4,264.0L419.2,261.9L428.9,259.8L438.6,259.8L448.3,252.7L458.1,252.0L467.8,251.3L477.5,250.6L487.2,249.9L496.9,249.9L506.7,249.9L516.4,249.2L526.1,247.1L535.8,247.8L545.6,247.1L555.3,246.4L565.0,245.0L574.7,244.3L584.4,242.2L594.2,240.8L603.9,240.1L613.6,239.4L623.3,239.4L633.1,236.6L642.8,236.6L652.5,235.8L662.2,233.7L671.9,233.0L681.7,231.6L691.4,231.6L701.1,231.6L710.8,231.6L720.6,230.2L730.3,226.0L740.0,226.0" fill="none" stroke="#5E5CE6" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"
+  <path d="M40.0,307.6L49.7,305.5L59.4,302.7L69.2,302.7L78.9,301.3L88.6,301.3L98.3,299.2L108.1,296.3L117.8,294.2L127.5,292.1L137.2,291.4L146.9,289.3L156.7,289.3L166.4,289.3L176.1,288.6L185.8,287.9L195.6,285.1L205.3,280.9L215.0,278.8L224.7,278.8L234.4,278.1L244.2,273.8L253.9,273.1L263.6,273.1L273.3,272.4L283.1,271.7L292.8,271.7L302.5,271.7L312.2,271.7L321.9,271.0L331.7,271.0L341.4,270.3L351.1,268.2L360.8,265.4L370.6,264.7L380.3,264.7L390.0,262.6L399.7,262.6L409.4,264.0L419.2,261.2L428.9,259.8L438.6,256.2L448.3,252.7L458.1,252.0L467.8,251.3L477.5,250.6L487.2,249.9L496.9,249.9L506.7,249.9L516.4,248.5L526.1,247.1L535.8,247.1L545.6,246.4L555.3,246.4L565.0,244.3L574.7,244.3L584.4,240.8L594.2,240.1L603.9,240.1L613.6,239.4L623.3,238.7L633.1,236.6L642.8,236.6L652.5,235.8L662.2,233.0L671.9,232.3L681.7,231.6L691.4,231.6L701.1,231.6L710.8,230.2L720.6,227.4L730.3,226.0L740.0,226.0L740.0,328L40,328Z" fill="url(#gfill)"/>
+  <path d="M40.0,307.6L49.7,305.5L59.4,302.7L69.2,302.7L78.9,301.3L88.6,301.3L98.3,299.2L108.1,296.3L117.8,294.2L127.5,292.1L137.2,291.4L146.9,289.3L156.7,289.3L166.4,289.3L176.1,288.6L185.8,287.9L195.6,285.1L205.3,280.9L215.0,278.8L224.7,278.8L234.4,278.1L244.2,273.8L253.9,273.1L263.6,273.1L273.3,272.4L283.1,271.7L292.8,271.7L302.5,271.7L312.2,271.7L321.9,271.0L331.7,271.0L341.4,270.3L351.1,268.2L360.8,265.4L370.6,264.7L380.3,264.7L390.0,262.6L399.7,262.6L409.4,264.0L419.2,261.2L428.9,259.8L438.6,256.2L448.3,252.7L458.1,252.0L467.8,251.3L477.5,250.6L487.2,249.9L496.9,249.9L506.7,249.9L516.4,248.5L526.1,247.1L535.8,247.1L545.6,246.4L555.3,246.4L565.0,244.3L574.7,244.3L584.4,240.8L594.2,240.1L603.9,240.1L613.6,239.4L623.3,238.7L633.1,236.6L642.8,236.6L652.5,235.8L662.2,233.0L671.9,232.3L681.7,231.6L691.4,231.6L701.1,231.6L710.8,230.2L720.6,227.4L730.3,226.0L740.0,226.0" fill="none" stroke="#0A84FF" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"
     stroke-dasharray="4000" stroke-dashoffset="4000">
     <animate attributeName="stroke-dashoffset" values="4000;0" keyTimes="0;1" dur="2.2s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
   </path>

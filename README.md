@@ -57,7 +57,7 @@ On the side I build open-source tools across mobile, desktop, web and the edge, 
 versioned releases, installers, documentation, two languages.
 
 <!-- LIVE:PROOF -->
-<sub>**410** stars &nbsp;·&nbsp; **31** forks &nbsp;·&nbsp; **14,842+** downloads &nbsp;·&nbsp; **54** releases shipped &nbsp;·&nbsp; **2,027** contributions in the last year</sub>
+<sub>**410** stars &nbsp;·&nbsp; **31** forks &nbsp;·&nbsp; **14,956+** downloads &nbsp;·&nbsp; **54** releases shipped &nbsp;·&nbsp; **2,033** contributions in the last year</sub>
 <!-- /LIVE:PROOF -->
 
 > **Open to** remote roles, contract and freelance product builds, and technical co-founder / CTO work.
@@ -81,7 +81,7 @@ Each card is a live product you can install today. Stars, versions and release d
 </picture>
 </a>
 
-<p align="center"><sub><b><a href="https://github.com/Mahdi-mortazavi/relay">relay</a></b> &nbsp;·&nbsp; Kotlin &nbsp;·&nbsp; ★ 263 &nbsp;·&nbsp; <a href="https://github.com/Mahdi-mortazavi/relay/releases/latest"><code>v2.12.0</code></a> &nbsp;·&nbsp; 13,806 downloads &nbsp;·&nbsp; <a href="https://mahdi-mortazavi.github.io/p/relay/">Try it ↗</a></sub></p>
+<p align="center"><sub><b><a href="https://github.com/Mahdi-mortazavi/relay">relay</a></b> &nbsp;·&nbsp; Kotlin &nbsp;·&nbsp; ★ 263 &nbsp;·&nbsp; <a href="https://github.com/Mahdi-mortazavi/relay/releases/latest"><code>v2.12.0</code></a> &nbsp;·&nbsp; 13,918 downloads &nbsp;·&nbsp; <a href="https://mahdi-mortazavi.github.io/p/relay/">Try it ↗</a></sub></p>
 
 <details>
 <summary><b>What is inside relay</b></summary>
@@ -376,7 +376,7 @@ All of them are free and open source. Each repository carries its own licence fi
 
 <p align="center">
 <!-- LIVE:UPDATED -->
-<sub>This page rebuilds itself every 6 hours from the GitHub API · last run <b>10 Dec 2026, 17:46</b> Tehran time</sub>
+<sub>This page rebuilds itself every 6 hours from the GitHub API · last run <b>11 Dec 2026, 12:36</b> Tehran time</sub>
 <!-- /LIVE:UPDATED -->
 </p>
 
