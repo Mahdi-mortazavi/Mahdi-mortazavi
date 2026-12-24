@@ -23,63 +23,63 @@ The GitHub repositories worth knowing about right now, rebuilt every six hours: 
 
 <sub>Straight from GitHub Trending, filtered for readable, on-topic projects.</sub>
 
-- **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** <sub>· ★ 11,083 · +2,976 today · Python</sub><br/>NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-- **[google/GNM](https://github.com/google/GNM)** <sub>· ★ 8,945 · +1,059 today · Python</sub><br/>An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-- **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** <sub>· ★ 12,531 · +494 today · C++</sub><br/>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
-- **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** <sub>· ★ 8,509 · +851 today · Python</sub><br/>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-- **[google/skills](https://github.com/google/skills)** <sub>· ★ 27,145 · +430 today · Python</sub><br/>Agent Skills for Google products and technologies
-- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** <sub>· ★ 54,678 · +539 today · Python</sub><br/>3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection…
-- **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** <sub>· ★ 43,116 · +744 today · Python</sub><br/>&quot;Vibe-Trading: Your Personal Trading Agent&quot;
-- **[NVIDIA/garak](https://github.com/NVIDIA/garak)** <sub>· ★ 12,905 · +508 today · Python</sub><br/>the LLM vulnerability scanner
+- **[mlflow/mlflow](https://github.com/mlflow/mlflow)** <sub>· ★ 29,703 · +14 today · Python</sub><br/>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and…
+- **[pydantic/pydantic](https://github.com/pydantic/pydantic)** <sub>· ★ 30,272 · +34 today · Python</sub><br/>Data validation using Python type hints
+- **[apache/kafka](https://github.com/apache/kafka)** <sub>· ★ 34,490 · +17 today · Java</sub><br/>Apache Kafka - A distributed event streaming platform
+- **[solidjs/solid](https://github.com/solidjs/solid)** <sub>· ★ 37,230 · TypeScript</sub><br/>A declarative, efficient, and flexible JavaScript library for building user interfaces.
+- **[sveltejs/svelte](https://github.com/sveltejs/svelte)** <sub>· ★ 90,273 · +24 today · JavaScript</sub><br/>web development for the rest of us
+- **[golang/go](https://github.com/golang/go)** <sub>· ★ 138,441 · +45 today · Go</sub><br/>The Go programming language
+- **[dmlc/xgboost](https://github.com/dmlc/xgboost)** <sub>· ★ 29,200 · +5 today · C++</sub><br/>Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single ma…
+- **[vllm-project/vllm](https://github.com/vllm-project/vllm)** <sub>· ★ 99,457 · +55 today · Python</sub><br/>A high-throughput and memory-efficient inference and serving engine for LLMs
 
 ## Breakout on GitHub this month
 
 <sub>The most-starred repositories created in the last 30 days, in any field.</sub>
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** <sub>· ★ 41,554 · Python</sub><br/>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** <sub>· ★ 36,816 · Rust</sub><br/>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** <sub>· ★ 23,418</sub><br/>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** <sub>· ★ 19,824 · C++</sub><br/>Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
-- **[rokartur/rscode](https://github.com/rokartur/rscode)** <sub>· ★ 15,385 · Rust</sub><br/>Visual Studio Code, rebuilt in Rust
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** <sub>· ★ 15,001 · C</sub><br/>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN.
-- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** <sub>· ★ 11,536 · Python</sub><br/>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** <sub>· ★ 11,019 · C</sub><br/>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP…
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** <sub>· ★ 41,897 · Python</sub><br/>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** <sub>· ★ 37,014 · Rust</sub><br/>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** <sub>· ★ 23,635</sub><br/>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** <sub>· ★ 20,103 · C++</sub><br/>Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
+- **[rokartur/rscode](https://github.com/rokartur/rscode)** <sub>· ★ 15,587 · Rust</sub><br/>Visual Studio Code, rebuilt in Rust
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** <sub>· ★ 15,444 · C</sub><br/>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN.
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** <sub>· ★ 11,573 · Python</sub><br/>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** <sub>· ★ 11,086 · C</sub><br/>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP…
 
 ## Rising in my fields
 
 <sub>New repositories from the last 45 days, by stars, in the topics I work in.</sub>
 
-- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** <sub>· ★ 14,385 · ai-agents · Python</sub><br/>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bas…
-- **[PopostAI/popost](https://github.com/PopostAI/popost)** <sub>· ★ 9,919 · ai-agents · TypeScript</sub><br/>Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable …
-- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** <sub>· ★ 8,198 · mcp · Rust</sub><br/>Find what&apos;s slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin…
-- **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** <sub>· ★ 6,243 · mcp · TypeScript</sub><br/>Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic…
-- **[qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)** <sub>· ★ 3,696 · tauri · TypeScript</sub><br/>KuroCat — Free open-source 3D/2D desktop typing cat pet &amp; AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)
+- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** <sub>· ★ 14,436 · ai-agents · Python</sub><br/>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bas…
+- **[PopostAI/popost](https://github.com/PopostAI/popost)** <sub>· ★ 10,163 · ai-agents · TypeScript</sub><br/>Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable …
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** <sub>· ★ 8,205 · mcp · Rust</sub><br/>Find what&apos;s slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin…
+- **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** <sub>· ★ 6,259 · mcp · TypeScript</sub><br/>Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic…
+- **[qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)** <sub>· ★ 3,712 · tauri · TypeScript</sub><br/>KuroCat — Free open-source 3D/2D desktop typing cat pet &amp; AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)
 - **[rivet-dev/open-orange](https://github.com/rivet-dev/open-orange)** <sub>· ★ 978 · cloudflare-workers · TypeScript</sub><br/>Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.
 - **[ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss)** <sub>· ★ 943 · cloudflare-workers · TypeScript</sub><br/>SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.
-- **[Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller)** <sub>· ★ 723 · tauri · Rust</sub><br/>Open-source Windows uninstaller: removes programs with their leftovers, shows why each leftover was found, and can restore whatever it dele…
+- **[Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller)** <sub>· ★ 726 · tauri · Rust</sub><br/>Open-source Windows uninstaller: removes programs with their leftovers, shows why each leftover was found, and can restore whatever it dele…
 
 ## Essentials in my stack
 
 <sub>The most-starred projects in the technologies I use that shipped changes in the last month.</sub>
 
-- **[flutter/flutter](https://github.com/flutter/flutter)** <sub>· ★ 181,717 · flutter</sub><br/>Flutter makes it easy and fast to build beautiful apps for mobile and beyond
+- **[flutter/flutter](https://github.com/flutter/flutter)** <sub>· ★ 181,724 · flutter</sub><br/>Flutter makes it easy and fast to build beautiful apps for mobile and beyond
 - **[JetBrains/kotlin](https://github.com/JetBrains/kotlin)** <sub>· ★ 53,701 · kotlin</sub><br/>The Kotlin Programming Language.
-- **[morluto/rea](https://github.com/morluto/rea)** <sub>· ★ 508,910 · rust</sub><br/>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
-- **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** <sub>· ★ 163,504 · tauri</sub><br/>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** <sub>· ★ 327,464 · mcp</sub><br/>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Cod…
-- **[MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui)** <sub>· ★ 52,099 · wireguard</sub><br/>Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)
-- **[honojs/hono](https://github.com/honojs/hono)** <sub>· ★ 33,598 · cloudflare-workers</sub><br/>Web framework built on Web Standards
+- **[morluto/rea](https://github.com/morluto/rea)** <sub>· ★ 509,157 · rust</sub><br/>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
+- **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** <sub>· ★ 163,605 · tauri</sub><br/>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** <sub>· ★ 327,571 · mcp</sub><br/>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Cod…
+- **[MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui)** <sub>· ★ 52,121 · wireguard</sub><br/>Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)
+- **[honojs/hono](https://github.com/honojs/hono)** <sub>· ★ 33,602 · cloudflare-workers</sub><br/>Web framework built on Web Standards
 
 ## Recently starred
 
 <sub>Projects I found worth a star.</sub>
 
-- **[CluvexStudio/Aether](https://github.com/CluvexStudio/Aether)** <sub>· ★ 2,685 · Rust · 16 Nov 2026</sub><br/>A Rust userspace WARP core for censored networks, built around MASQUE over HTTP/3 and HTTP/2.
-- **[tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)** <sub>· ★ 43,302 · Rust · 7 Oct 2026</sub><br/>The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
-- **[msmahdinejad/avorythm](https://github.com/msmahdinejad/avorythm)** <sub>· ★ 102 · JavaScript · 5 Sept 2026</sub><br/>Avorythm — open-source live AI translation, dubbing, captions, and synchronized media for desktop and Chrome.
-- **[MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist)** <sub>· ★ 16,574 · Kotlin · 16 Aug 2026</sub><br/>Material Design YouTube Music client for Android, iOS and desktop
-- **[WireGuard/wireguard-go](https://github.com/WireGuard/wireguard-go)** <sub>· ★ 4,666 · Go · 15 Aug 2026</sub><br/>Mirror only. Official repository is at https://git.zx2c4.com/wireguard-go
-- **[UnboundTechCo/defyxVPN](https://github.com/UnboundTechCo/defyxVPN)** <sub>· ★ 1,017 · Dart · 7 Jul 2026</sub><br/>A modern, secure VPN application built with Flutter that provides internet freedom and privacy protection.
+- **[CluvexStudio/Aether](https://github.com/CluvexStudio/Aether)** <sub>· ★ 2,688 · Rust · 16 Nov 2026</sub><br/>A Rust userspace WARP core for censored networks, built around MASQUE over HTTP/3 and HTTP/2.
+- **[tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)** <sub>· ★ 43,303 · Rust · 7 Oct 2026</sub><br/>The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
+- **[msmahdinejad/avorythm](https://github.com/msmahdinejad/avorythm)** <sub>· ★ 103 · JavaScript · 5 Sept 2026</sub><br/>Avorythm — open-source live AI translation, dubbing, captions, and synchronized media for desktop and Chrome.
+- **[MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist)** <sub>· ★ 16,580 · Kotlin · 16 Aug 2026</sub><br/>Material Design YouTube Music client for Android, iOS and desktop
+- **[WireGuard/wireguard-go](https://github.com/WireGuard/wireguard-go)** <sub>· ★ 4,665 · Go · 15 Aug 2026</sub><br/>Mirror only. Official repository is at https://git.zx2c4.com/wireguard-go
+- **[UnboundTechCo/defyxVPN](https://github.com/UnboundTechCo/defyxVPN)** <sub>· ★ 1,019 · Dart · 7 Jul 2026</sub><br/>A modern, secure VPN application built with Flutter that provides internet freedom and privacy protection.
 
 ## Contributions to other projects
 
@@ -91,10 +91,10 @@ The GitHub repositories worth knowing about right now, rebuilt every six hours: 
 
 <sub>GitHub repositories posted to Hacker News in the last 7 days that got traction.</sub>
 
-- **[LEXUGE/robotic](https://github.com/LEXUGE/robotic)** <sub>· 1,659 points · <a href="https://news.ycombinator.com/item?id=50976255">656 comments</a></sub><br/>Block Anthropic traffic from your websites
+- **[LEXUGE/robotic](https://github.com/LEXUGE/robotic)** <sub>· 1,660 points · <a href="https://news.ycombinator.com/item?id=50976255">656 comments</a></sub><br/>Block Anthropic traffic from your websites
 - **[anthropics/rattle](https://github.com/anthropics/rattle)** <sub>· 814 points · <a href="https://news.ycombinator.com/item?id=50953345">474 comments</a></sub><br/>Anthropic&apos;s Rattle Language
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** <sub>· 596 points · <a href="https://news.ycombinator.com/item?id=51013015">307 comments</a></sub><br/>The Blood programming language
-- **[minimaxir/hacker-news-undocumented](https://github.com/minimaxir/hacker-news-undocumented)** <sub>· 511 points · <a href="https://news.ycombinator.com/item?id=51022690">156 comments</a></sub><br/>Undocumented Hacker News Features
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** <sub>· 603 points · <a href="https://news.ycombinator.com/item?id=51013015">313 comments</a></sub><br/>The Blood programming language
+- **[minimaxir/hacker-news-undocumented](https://github.com/minimaxir/hacker-news-undocumented)** <sub>· 554 points · <a href="https://news.ycombinator.com/item?id=51022690">164 comments</a></sub><br/>Undocumented Hacker News Features
 - **[V3sr/chonk.cpp](https://github.com/V3sr/chonk.cpp)** <sub>· 424 points · <a href="https://news.ycombinator.com/item?id=50956530">122 comments</a></sub><br/>107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)
 - **[emberian/swarmholler](https://github.com/emberian/swarmholler)** <sub>· 369 points · <a href="https://news.ycombinator.com/item?id=50954980">29 comments</a></sub><br/>Swarmholler: Search Anna&apos;s Archive and other book and paper catalogs offline
 
