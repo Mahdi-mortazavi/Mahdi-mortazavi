@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="372" viewBox="0 0 1600 372" role="img"
   aria-label="Star growth across Mahdi Mortazavi's open-source repositories">
-  <title>Cumulative GitHub stars — 417 total, 22 in the last 30 days</title>
+  <title>Cumulative GitHub stars — 418 total, 23 in the last 30 days</title>
   
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -9,25 +9,25 @@
       <stop offset="100%" stop-color="#10151F"/>
     </linearGradient>
     <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#30D1D0" stop-opacity=".38"/>
+      <stop offset="100%" stop-color="#30D1D0" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
     </linearGradient>
     <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF"/>
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#30D1D0"/>
     </linearGradient>
     <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#30D1D0" stop-opacity="0"/>
     </linearGradient>
     <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="26"/>
@@ -40,8 +40,8 @@
     </pattern>
   </defs>
   <linearGradient id="gfill" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-    <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#0A84FF" stop-opacity=".55"/>
+    <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
   </linearGradient>
   
   <rect width="1600" height="372" rx="22" fill="url(#bg)"/>
@@ -52,12 +52,12 @@
   <rect width="1600" height="372" rx="22" fill="url(#grid)"/>
   <rect x="0" y="0" width="1600" height="3" fill="url(#hair)"/>
   
-  <text x="64" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="2.6" fill="#0A84FF">GROWTH</text>
-  <text x="64" y="162" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-2" fill="#F5F5F7">417<tspan dx="18" font-size="34" font-weight="600" letter-spacing="0" fill="#A9AEBA">total stars</tspan></text>
-  <text x="64" y="203" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="500" fill="#7F8898"><tspan fill="#30D158" font-weight="700">▲ +22</tspan> in the last 30 days</text>
+  <text x="64" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="2.6" fill="#30D1D0">GROWTH</text>
+  <text x="64" y="162" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-2" fill="#F5F5F7">418<tspan dx="18" font-size="34" font-weight="600" letter-spacing="0" fill="#A9AEBA">total stars</tspan></text>
+  <text x="64" y="203" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="500" fill="#7F8898"><tspan fill="#30D158" font-weight="700">▲ +23</tspan> in the last 30 days</text>
   <line x1="64" y1="302.0" x2="1536" y2="302.0" stroke="#FFFFFF" stroke-opacity=".07"/><line x1="64" y1="257.0" x2="1536" y2="257.0" stroke="#FFFFFF" stroke-opacity=".07"/><line x1="64" y1="212.0" x2="1536" y2="212.0" stroke="#FFFFFF" stroke-opacity=".07"/>
-  <path d="M64.0,284.0L84.4,282.2L104.9,280.5L125.3,279.9L145.8,278.7L166.2,278.7L186.7,274.6L207.1,272.9L227.6,271.1L248.0,270.0L268.4,268.8L288.9,268.8L309.3,268.8L329.8,267.6L350.2,265.3L370.7,261.8L391.1,260.0L411.6,260.0L432.0,257.1L452.4,255.3L472.9,255.3L493.3,254.7L513.8,254.1L534.2,254.1L554.7,254.1L575.1,254.1L595.6,253.6L616.0,253.0L636.4,251.2L656.9,250.0L677.3,248.3L697.8,246.5L718.2,246.5L738.7,247.7L759.1,246.0L779.6,244.2L800.0,244.2L820.4,238.3L840.9,237.2L861.3,237.2L881.8,236.0L902.2,236.0L922.7,236.0L943.1,234.8L963.6,233.7L984.0,233.7L1004.4,233.1L1024.9,231.9L1045.3,231.3L1065.8,229.6L1086.2,227.8L1106.7,227.8L1127.1,227.2L1147.6,226.6L1168.0,224.9L1188.4,224.3L1208.9,222.5L1229.3,221.4L1249.8,220.8L1270.2,220.8L1290.7,220.8L1311.1,219.6L1331.6,216.1L1352.0,216.1L1372.4,214.3L1392.9,214.3L1413.3,213.2L1433.8,212.6L1454.2,213.2L1474.7,213.2L1495.1,213.2L1515.6,212.6L1536.0,212.0L1536.0,302L64,302Z" fill="url(#gfill)"/>
-  <path d="M64.0,284.0L84.4,282.2L104.9,280.5L125.3,279.9L145.8,278.7L166.2,278.7L186.7,274.6L207.1,272.9L227.6,271.1L248.0,270.0L268.4,268.8L288.9,268.8L309.3,268.8L329.8,267.6L350.2,265.3L370.7,261.8L391.1,260.0L411.6,260.0L432.0,257.1L452.4,255.3L472.9,255.3L493.3,254.7L513.8,254.1L534.2,254.1L554.7,254.1L575.1,254.1L595.6,253.6L616.0,253.0L636.4,251.2L656.9,250.0L677.3,248.3L697.8,246.5L718.2,246.5L738.7,247.7L759.1,246.0L779.6,244.2L800.0,244.2L820.4,238.3L840.9,237.2L861.3,237.2L881.8,236.0L902.2,236.0L922.7,236.0L943.1,234.8L963.6,233.7L984.0,233.7L1004.4,233.1L1024.9,231.9L1045.3,231.3L1065.8,229.6L1086.2,227.8L1106.7,227.8L1127.1,227.2L1147.6,226.6L1168.0,224.9L1188.4,224.3L1208.9,222.5L1229.3,221.4L1249.8,220.8L1270.2,220.8L1290.7,220.8L1311.1,219.6L1331.6,216.1L1352.0,216.1L1372.4,214.3L1392.9,214.3L1413.3,213.2L1433.8,212.6L1454.2,213.2L1474.7,213.2L1495.1,213.2L1515.6,212.6L1536.0,212.0" fill="none" stroke="#5E5CE6" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"
+  <path d="M64.0,284.0L84.4,282.3L104.9,280.5L125.3,279.9L145.8,278.8L166.2,278.8L186.7,274.7L207.1,273.0L227.6,271.2L248.0,270.1L268.4,268.9L288.9,268.9L309.3,268.3L329.8,267.7L350.2,265.4L370.7,261.9L391.1,260.2L411.6,260.2L432.0,257.3L452.4,255.5L472.9,255.5L493.3,255.0L513.8,254.4L534.2,254.4L554.7,254.4L575.1,254.4L595.6,253.8L616.0,253.2L636.4,251.5L656.9,249.2L677.3,248.6L697.8,246.8L718.2,246.8L738.7,248.0L759.1,246.3L779.6,244.5L800.0,241.6L820.4,238.7L840.9,237.5L861.3,237.5L881.8,236.4L902.2,236.4L922.7,236.4L943.1,235.2L963.6,234.1L984.0,234.1L1004.4,233.5L1024.9,232.3L1045.3,231.7L1065.8,230.0L1086.2,228.3L1106.7,228.3L1127.1,227.7L1147.6,225.4L1168.0,225.4L1188.4,224.8L1208.9,223.0L1229.3,221.9L1249.8,221.3L1270.2,221.3L1290.7,221.3L1311.1,220.1L1331.6,216.6L1352.0,216.6L1372.4,214.9L1392.9,213.7L1413.3,213.7L1433.8,213.2L1454.2,213.7L1474.7,213.7L1495.1,213.2L1515.6,213.2L1536.0,212.0L1536.0,302L64,302Z" fill="url(#gfill)"/>
+  <path d="M64.0,284.0L84.4,282.3L104.9,280.5L125.3,279.9L145.8,278.8L166.2,278.8L186.7,274.7L207.1,273.0L227.6,271.2L248.0,270.1L268.4,268.9L288.9,268.9L309.3,268.3L329.8,267.7L350.2,265.4L370.7,261.9L391.1,260.2L411.6,260.2L432.0,257.3L452.4,255.5L472.9,255.5L493.3,255.0L513.8,254.4L534.2,254.4L554.7,254.4L575.1,254.4L595.6,253.8L616.0,253.2L636.4,251.5L656.9,249.2L677.3,248.6L697.8,246.8L718.2,246.8L738.7,248.0L759.1,246.3L779.6,244.5L800.0,241.6L820.4,238.7L840.9,237.5L861.3,237.5L881.8,236.4L902.2,236.4L922.7,236.4L943.1,235.2L963.6,234.1L984.0,234.1L1004.4,233.5L1024.9,232.3L1045.3,231.7L1065.8,230.0L1086.2,228.3L1106.7,228.3L1127.1,227.7L1147.6,225.4L1168.0,225.4L1188.4,224.8L1208.9,223.0L1229.3,221.9L1249.8,221.3L1270.2,221.3L1290.7,221.3L1311.1,220.1L1331.6,216.6L1352.0,216.6L1372.4,214.9L1392.9,213.7L1413.3,213.7L1433.8,213.2L1454.2,213.7L1474.7,213.7L1495.1,213.2L1515.6,213.2L1536.0,212.0" fill="none" stroke="#0A84FF" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"
     stroke-dasharray="4000" stroke-dashoffset="4000">
     <animate attributeName="stroke-dashoffset" values="4000;0" keyTimes="0;1" dur="2.2s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
   </path>
