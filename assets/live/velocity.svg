@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="688" viewBox="0 0 780 688" role="img"
-  aria-label="54 releases shipped, one every 7 days on average">
-  <title>Shipping cadence — 54 releases across all projects</title>
+  aria-label="55 releases shipped, one every 7 days on average">
+  <title>Shipping cadence — 55 releases across all projects</title>
   
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -45,14 +45,14 @@
     <ellipse cx="60" cy="708" rx="203" ry="344" fill="url(#aura2)"/>
   </g>
   <rect width="780" height="688" rx="22" fill="url(#grid)"/>
-  <rect x="0" y="0" width="780" height="3" fill="url(#hair)"/><text x="40" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" letter-spacing="2.6" fill="#30D1D0">SHIPPING CADENCE</text><text x="36" y="164" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-3" fill="#F5F5F7">54<tspan dx="18" font-size="32" font-weight="600" letter-spacing="0" fill="#A9AEBA">releases shipped</tspan></text><text x="40" y="212" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="29" font-weight="600" fill="#A9AEBA">One every <tspan fill="#30D1D0" font-weight="800">7 days</tspan> on average</text><g>
+  <rect x="0" y="0" width="780" height="3" fill="url(#hair)"/><text x="40" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" letter-spacing="2.6" fill="#30D1D0">SHIPPING CADENCE</text><text x="36" y="164" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-3" fill="#F5F5F7">55<tspan dx="18" font-size="32" font-weight="600" letter-spacing="0" fill="#A9AEBA">releases shipped</tspan></text><text x="40" y="212" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="29" font-weight="600" fill="#A9AEBA">One every <tspan fill="#30D1D0" font-weight="800">7 days</tspan> on average</text><g>
     <rect x="40" y="562" width="700" height="78" rx="39" fill="url(#glass)"/>
     <rect x="40" y="562" width="700" height="78" rx="39" fill="none" stroke="rgba(255,255,255,.14)"/>
     <path d="M 79 562.75 H 701" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
   </g>
     <circle cx="76" cy="601" r="7" fill="#30D158"/>
     <circle cx="76" cy="601" r="7" fill="none" stroke="#30D158"><animate attributeName="r" values="7;17;7" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/></circle>
-    <text x="102" y="611" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="600" fill="#A9AEBA"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" fill="#30D158" letter-spacing="1.6">THIS WEEK</tspan><tspan dx="18" fill="#F5F5F7" font-weight="800">210</tspan> contributions · relay</text><rect x="61.0" y="318.0" width="74.7" height="170.0" rx="10" fill="url(#mark)" fill-opacity="1.00">
+    <text x="102" y="611" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="600" fill="#A9AEBA"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" fill="#30D158" letter-spacing="1.6">THIS WEEK</tspan><tspan dx="18" fill="#F5F5F7" font-weight="800">256</tspan> contributions · relay</text><rect x="61.0" y="318.0" width="74.7" height="170.0" rx="10" fill="url(#mark)" fill-opacity="1.00">
       <animate attributeName="height" values="0;170.0" keyTimes="0;1" dur="1.2s" begin="0.00s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
       <animate attributeName="y" values="488.0;318.0" keyTimes="0;1" dur="1.2s" begin="0.00s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
@@ -77,10 +77,10 @@
       <animate attributeName="y" values="488.0;461.2" keyTimes="0;1" dur="1.2s" begin="0.36s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
     <text x="565.0" y="449.2" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="800" fill="#F5F5F7">3</text>
-    <text x="565.0" y="524" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="600" fill="#7F8898">NOV</text><rect x="644.3" y="484.0" width="74.7" height="4.0" rx="10" fill="url(#mark)" fill-opacity=".18">
-      <animate attributeName="height" values="0;4.0" keyTimes="0;1" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
-      <animate attributeName="y" values="488.0;484.0" keyTimes="0;1" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+    <text x="565.0" y="524" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="600" fill="#7F8898">NOV</text><rect x="644.3" y="478.0" width="74.7" height="10.0" rx="10" fill="url(#mark)" fill-opacity="0.48">
+      <animate attributeName="height" values="0;10.0" keyTimes="0;1" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
+      <animate attributeName="y" values="488.0;478.0" keyTimes="0;1" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    
+    <text x="681.7" y="466.0" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="800" fill="#F5F5F7">1</text>
     <text x="681.7" y="524" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="600" fill="#7F8898">DEC</text>
 </svg>
