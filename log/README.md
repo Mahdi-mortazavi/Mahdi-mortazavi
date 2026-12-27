@@ -21,6 +21,8 @@ Every release I have published, newest first. This page is written by a script f
 
 ### December 2026
 
+- **[relay v2.14.0-beta.3](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.3)** <sub>· 27 Dec 2026</sub><br/>For testers. The automatic tests pass, but what is new here has not been tried on a real phone yet. If you just want Relay to work, use 2.13.1. This version is not…
+- **[relay v2.14.0-beta.2](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.2)** <sub>· 27 Dec 2026</sub><br/>For testers. The automatic tests pass, but nobody has tried this on a real phone yet. If you just want Relay to work, use 2.13.1. This version is not offered as an…
 - **[relay v2.13.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.13.1)** <sub>· 26 Dec 2026</sub><br/>Windows can connect again. In 2.13.0 every connection on Windows ended in ERRWGSTARTFAILED, with or without a VPN. Update the PC app; a phone on 2.13.0 needs nothing.
 - **[relay v2.13.0](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.13.0)** <sub>· 26 Dec 2026</sub><br/>Do not use the Windows app of this version: it cannot connect at all. Use 2.13.1. The Android app is fine.
 
@@ -74,7 +76,5 @@ Every release I have published, newest first. This page is written by a script f
 
 - **[Nava v3.1.0](https://github.com/Mahdi-mortazavi/app/releases/tag/v3.1.0)** <sub>· 22 Jul 2026</sub><br/>chore: release 3.0.0 (version bump + changelog) by @Mahdi-mortazavi in https://github.com/Mahdi-mortazavi/app/pull/89
 - **[Nava v3.0.0](https://github.com/Mahdi-mortazavi/app/releases/tag/v3.0.0)** <sub>· 20 Jul 2026</sub><br/>chore(main): release 2.1.0 by @Mahdi-mortazavi in https://github.com/Mahdi-mortazavi/app/pull/85
-- **[Flow v0.5.2](https://github.com/Mahdi-mortazavi/flow/releases/tag/v0.5.2)** <sub>· 20 Jul 2026</sub><br/>نصب روی همه‌ی گوشی‌ها · Installs on every Android phone
-- **[Sooda v1.2.0](https://github.com/Mahdi-mortazavi/sooda/releases/tag/v1.2.0)** <sub>· 14 Jul 2026</sub><br/>Basket mode (سبد محاسبه): add any result to a basket and see live totals — total cost, revenue, profit and overall margin for sales; total original/pay/saved for…
 
 <sub>Showing the latest 40 releases. Each project keeps its full history on its own releases page.</sub>
