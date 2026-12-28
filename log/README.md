@@ -21,7 +21,11 @@ Every release I have published, newest first. This page is written by a script f
 
 ### December 2026
 
-- **[relay v2.14.0-beta.3](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.3)** <sub>· 27 Dec 2026</sub><br/>For testers. The automatic tests pass, but what is new here has not been tried on a real phone yet. If you just want Relay to work, use 2.13.1. This version is not…
+- **[relay v2.14.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.1)** <sub>· 28 Dec 2026</sub><br/>Fixed: a debugging port could stay open. Turning off Keep the helper until the phone restarts could leave Android&apos;s debugging port open until the phone restarted. A…
+- **[relay v2.14.0](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0)** <sub>· 28 Dec 2026</sub><br/>Relay 2.14 has its own small helper that carries the PC&apos;s connection past the VPN. The VPN stays as it is, and the PC&apos;s traffic still goes through it. No Shizuku…
+- **[relay v2.14.0-beta.5](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.5)** <sub>· 28 Dec 2026</sub><br/>Relay&apos;s helper has an on/off switch, in Settings, &quot;VPN help&quot;, step 3, once the phone is paired. Turning it off keeps the pairing. Removing the pairing is now a button…
+- **[relay v2.14.0-beta.4](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.4)** <sub>· 27 Dec 2026</sub><br/>Some sites failed after a VPN was turned on under a connected PC, for example with ERRSSLVERSIONORCIPHERMISMATCH. The PC kept the addresses sites had been given…
+- **[relay v2.14.0-beta.3](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.3)** <sub>· 27 Dec 2026</sub><br/>A VPN turned on while a PC is connected no longer cuts it off, when Relay&apos;s helper or Shizuku is ready. The phone calls the helper in the middle of the session and…
 - **[relay v2.14.0-beta.2](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.2)** <sub>· 27 Dec 2026</sub><br/>For testers. The automatic tests pass, but nobody has tried this on a real phone yet. If you just want Relay to work, use 2.13.1. This version is not offered as an…
 - **[relay v2.13.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.13.1)** <sub>· 26 Dec 2026</sub><br/>Windows can connect again. In 2.13.0 every connection on Windows ended in ERRWGSTARTFAILED, with or without a VPN. Update the PC app; a phone on 2.13.0 needs nothing.
 - **[relay v2.13.0](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.13.0)** <sub>· 26 Dec 2026</sub><br/>Do not use the Windows app of this version: it cannot connect at all. Use 2.13.1. The Android app is fine.
@@ -69,12 +73,5 @@ Every release I have published, newest first. This page is written by a script f
 - **[Flow v0.6.1](https://github.com/Mahdi-mortazavi/flow/releases/tag/v0.6.1)** <sub>· 20 Aug 2026</sub><br/>accurate deep-work pause accounting &amp; bottom nav opacity polish (14) — 4f994e7
 - **[Flow v0.6.0](https://github.com/Mahdi-mortazavi/flow/releases/tag/v0.6.0)** <sub>· 16 Aug 2026</sub><br/>complete bilingual support, scheduled task alarms, fluid UI, and focus workflows (v0.0.10) (12) — 818fcb2
 - **[Overrun v1.0.2](https://github.com/Mahdi-mortazavi/overrun/releases/tag/v1.0.2)** <sub>· 1 Aug 2026</sub><br/>OVERRUN 1.0.2 for Android — signed with a
-- **[Overrun v1.0.1](https://github.com/Mahdi-mortazavi/overrun/releases/tag/v1.0.1)** <sub>· 1 Aug 2026</sub><br/>OVERRUN 1.0.1 for Android — signed with a
-- **[Overrun v1.0.0](https://github.com/Mahdi-mortazavi/overrun/releases/tag/v1.0.0)** <sub>· 1 Aug 2026</sub><br/>OVERRUN 1.0.0 for Android — signed with a
-
-### July 2026
-
-- **[Nava v3.1.0](https://github.com/Mahdi-mortazavi/app/releases/tag/v3.1.0)** <sub>· 22 Jul 2026</sub><br/>chore: release 3.0.0 (version bump + changelog) by @Mahdi-mortazavi in https://github.com/Mahdi-mortazavi/app/pull/89
-- **[Nava v3.0.0](https://github.com/Mahdi-mortazavi/app/releases/tag/v3.0.0)** <sub>· 20 Jul 2026</sub><br/>chore(main): release 2.1.0 by @Mahdi-mortazavi in https://github.com/Mahdi-mortazavi/app/pull/85
 
 <sub>Showing the latest 40 releases. Each project keeps its full history on its own releases page.</sub>
