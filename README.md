@@ -57,7 +57,7 @@ On the side I build open-source tools across mobile, desktop, web and the edge, 
 versioned releases, installers, documentation, two languages.
 
 <!-- LIVE:PROOF -->
-<sub>**428** stars &nbsp;·&nbsp; **33** forks &nbsp;·&nbsp; **19,319+** downloads &nbsp;·&nbsp; **63** releases shipped &nbsp;·&nbsp; **2,762** contributions in the last year</sub>
+<sub>**429** stars &nbsp;·&nbsp; **33** forks &nbsp;·&nbsp; **19,846+** downloads &nbsp;·&nbsp; **65** releases shipped &nbsp;·&nbsp; **2,804** contributions in the last year</sub>
 <!-- /LIVE:PROOF -->
 
 > **Open to** remote roles, contract and freelance product builds, and technical co-founder / CTO work.
@@ -81,7 +81,7 @@ Each card is a live product you can install today. Stars, versions and release d
 </picture>
 </a>
 
-<p align="center"><sub><b><a href="https://github.com/Mahdi-mortazavi/relay">relay</a></b> &nbsp;·&nbsp; Kotlin &nbsp;·&nbsp; ★ 279 &nbsp;·&nbsp; <a href="https://github.com/Mahdi-mortazavi/relay/releases/latest"><code>v2.14.2</code></a> &nbsp;·&nbsp; 18,213 downloads &nbsp;·&nbsp; <a href="https://mahdi-mortazavi.github.io/p/relay/">Try it ↗</a></sub></p>
+<p align="center"><sub><b><a href="https://github.com/Mahdi-mortazavi/relay">relay</a></b> &nbsp;·&nbsp; Kotlin &nbsp;·&nbsp; ★ 280 &nbsp;·&nbsp; <a href="https://github.com/Mahdi-mortazavi/relay/releases/latest"><code>v2.15.1</code></a> &nbsp;·&nbsp; 18,738 downloads &nbsp;·&nbsp; <a href="https://mahdi-mortazavi.github.io/p/relay/">Try it ↗</a></sub></p>
 
 <details>
 <summary><b>What is inside relay</b></summary>
@@ -117,7 +117,7 @@ Each card is a live product you can install today. Stars, versions and release d
 </picture>
 </a>
 
-<p align="center"><sub><b><a href="https://github.com/Mahdi-mortazavi/flow">Flow</a></b> &nbsp;·&nbsp; Dart &nbsp;·&nbsp; ★ 78 &nbsp;·&nbsp; <a href="https://github.com/Mahdi-mortazavi/flow/releases/latest"><code>v0.6.1</code></a> &nbsp;·&nbsp; 837 downloads &nbsp;·&nbsp; <a href="https://mahdi-mortazavi.github.io/p/flow/">Try it ↗</a></sub></p>
+<p align="center"><sub><b><a href="https://github.com/Mahdi-mortazavi/flow">Flow</a></b> &nbsp;·&nbsp; Dart &nbsp;·&nbsp; ★ 78 &nbsp;·&nbsp; <a href="https://github.com/Mahdi-mortazavi/flow/releases/latest"><code>v0.6.1</code></a> &nbsp;·&nbsp; 839 downloads &nbsp;·&nbsp; <a href="https://mahdi-mortazavi.github.io/p/flow/">Try it ↗</a></sub></p>
 
 <details>
 <summary><b>What is inside Flow</b></summary>
@@ -275,11 +275,11 @@ Each card is a live product you can install today. Stars, versions and release d
 **Latest releases**
 
 <!-- LIVE:SHIPPING -->
+- **[relay v2.15.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.15.1)** <sub>· released 29 Dec 2026</sub>
+- **[relay v2.15.0](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.15.0)** <sub>· released 29 Dec 2026</sub>
 - **[relay v2.14.2](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.2)** <sub>· released 29 Dec 2026</sub>
 - **[relay v2.14.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.1)** <sub>· released 28 Dec 2026</sub>
 - **[relay v2.14.0](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0)** <sub>· released 28 Dec 2026</sub>
-- **[relay v2.14.0-beta.5](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.5)** <sub>· released 28 Dec 2026</sub>
-- **[relay v2.14.0-beta.4](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.4)** <sub>· released 27 Dec 2026</sub>
 <!-- /LIVE:SHIPPING -->
 
 ## Radar
@@ -376,7 +376,7 @@ All of them are free and open source. Each repository carries its own licence fi
 
 <p align="center">
 <!-- LIVE:UPDATED -->
-<sub>This page rebuilds itself every 6 hours from the GitHub API · last run <b>29 Dec 2026, 18:23</b> Tehran time</sub>
+<sub>This page rebuilds itself every 6 hours from the GitHub API · last run <b>30 Dec 2026, 02:56</b> Tehran time</sub>
 <!-- /LIVE:UPDATED -->
 </p>
 
