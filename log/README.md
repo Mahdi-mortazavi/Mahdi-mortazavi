@@ -21,6 +21,7 @@ Every release I have published, newest first. This page is written by a script f
 
 ### December 2026
 
+- **[relay v2.14.2](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.2)** <sub>· 29 Dec 2026</sub><br/>&quot;Connected&quot; no longer lingers after the phone is cut off. This happened, for example, when the phone&apos;s VPN was changed for one that lets no PC in: the PC went on…
 - **[relay v2.14.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.1)** <sub>· 28 Dec 2026</sub><br/>Fixed: a debugging port could stay open. Turning off Keep the helper until the phone restarts could leave Android&apos;s debugging port open until the phone restarted. A…
 - **[relay v2.14.0](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0)** <sub>· 28 Dec 2026</sub><br/>Relay 2.14 has its own small helper that carries the PC&apos;s connection past the VPN. The VPN stays as it is, and the PC&apos;s traffic still goes through it. No Shizuku…
 - **[relay v2.14.0-beta.5](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.5)** <sub>· 28 Dec 2026</sub><br/>Relay&apos;s helper has an on/off switch, in Settings, &quot;VPN help&quot;, step 3, once the phone is paired. Turning it off keeps the pairing. Removing the pairing is now a button…
@@ -72,6 +73,5 @@ Every release I have published, newest first. This page is written by a script f
 - **[Overrun v1.0.3](https://github.com/Mahdi-mortazavi/overrun/releases/tag/v1.0.3)** <sub>· 21 Aug 2026</sub><br/>OVERRUN 1.0.3 for Android — signed with a
 - **[Flow v0.6.1](https://github.com/Mahdi-mortazavi/flow/releases/tag/v0.6.1)** <sub>· 20 Aug 2026</sub><br/>accurate deep-work pause accounting &amp; bottom nav opacity polish (14) — 4f994e7
 - **[Flow v0.6.0](https://github.com/Mahdi-mortazavi/flow/releases/tag/v0.6.0)** <sub>· 16 Aug 2026</sub><br/>complete bilingual support, scheduled task alarms, fluid UI, and focus workflows (v0.0.10) (12) — 818fcb2
-- **[Overrun v1.0.2](https://github.com/Mahdi-mortazavi/overrun/releases/tag/v1.0.2)** <sub>· 1 Aug 2026</sub><br/>OVERRUN 1.0.2 for Android — signed with a
 
 <sub>Showing the latest 40 releases. Each project keeps its full history on its own releases page.</sub>
