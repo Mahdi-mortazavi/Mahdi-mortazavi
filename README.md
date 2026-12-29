@@ -57,7 +57,7 @@ On the side I build open-source tools across mobile, desktop, web and the edge, 
 versioned releases, installers, documentation, two languages.
 
 <!-- LIVE:PROOF -->
-<sub>**425** stars &nbsp;·&nbsp; **33** forks &nbsp;·&nbsp; **18,440+** downloads &nbsp;·&nbsp; **62** releases shipped &nbsp;·&nbsp; **2,703** contributions in the last year</sub>
+<sub>**427** stars &nbsp;·&nbsp; **33** forks &nbsp;·&nbsp; **18,849+** downloads &nbsp;·&nbsp; **62** releases shipped &nbsp;·&nbsp; **2,724** contributions in the last year</sub>
 <!-- /LIVE:PROOF -->
 
 > **Open to** remote roles, contract and freelance product builds, and technical co-founder / CTO work.
@@ -81,7 +81,7 @@ Each card is a live product you can install today. Stars, versions and release d
 </picture>
 </a>
 
-<p align="center"><sub><b><a href="https://github.com/Mahdi-mortazavi/relay">relay</a></b> &nbsp;·&nbsp; Kotlin &nbsp;·&nbsp; ★ 276 &nbsp;·&nbsp; <a href="https://github.com/Mahdi-mortazavi/relay/releases/latest"><code>v2.14.1</code></a> &nbsp;·&nbsp; 17,338 downloads &nbsp;·&nbsp; <a href="https://mahdi-mortazavi.github.io/p/relay/">Try it ↗</a></sub></p>
+<p align="center"><sub><b><a href="https://github.com/Mahdi-mortazavi/relay">relay</a></b> &nbsp;·&nbsp; Kotlin &nbsp;·&nbsp; ★ 278 &nbsp;·&nbsp; <a href="https://github.com/Mahdi-mortazavi/relay/releases/latest"><code>v2.14.1</code></a> &nbsp;·&nbsp; 17,746 downloads &nbsp;·&nbsp; <a href="https://mahdi-mortazavi.github.io/p/relay/">Try it ↗</a></sub></p>
 
 <details>
 <summary><b>What is inside relay</b></summary>
@@ -194,7 +194,7 @@ Each card is a live product you can install today. Stars, versions and release d
 </picture>
 </a>
 
-<p align="center"><sub><b><a href="https://github.com/Mahdi-mortazavi/app">Nava</a></b> &nbsp;·&nbsp; Dart &nbsp;·&nbsp; ★ 27 &nbsp;·&nbsp; <a href="https://github.com/Mahdi-mortazavi/app/releases/latest"><code>v3.1.0</code></a> &nbsp;·&nbsp; 134 downloads &nbsp;·&nbsp; <a href="https://mahdi-mortazavi.github.io/p/nava/">Try it ↗</a></sub></p>
+<p align="center"><sub><b><a href="https://github.com/Mahdi-mortazavi/app">Nava</a></b> &nbsp;·&nbsp; Dart &nbsp;·&nbsp; ★ 27 &nbsp;·&nbsp; <a href="https://github.com/Mahdi-mortazavi/app/releases/latest"><code>v3.1.0</code></a> &nbsp;·&nbsp; 135 downloads &nbsp;·&nbsp; <a href="https://mahdi-mortazavi.github.io/p/nava/">Try it ↗</a></sub></p>
 
 <details>
 <summary><b>What is inside Nava</b></summary>
@@ -376,7 +376,7 @@ All of them are free and open source. Each repository carries its own licence fi
 
 <p align="center">
 <!-- LIVE:UPDATED -->
-<sub>This page rebuilds itself every 6 hours from the GitHub API · last run <b>28 Dec 2026, 19:50</b> Tehran time</sub>
+<sub>This page rebuilds itself every 6 hours from the GitHub API · last run <b>29 Dec 2026, 05:15</b> Tehran time</sub>
 <!-- /LIVE:UPDATED -->
 </p>
 
