@@ -39,8 +39,8 @@ I'm a CTO, product engineer and full-stack developer from Isfahan, Iran. I lead 
 
 <!-- LIVE:ARENA -->
 <picture>
-  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/board-3.svg" />
-  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/board-3-w.svg" width="100%" alt="The arena: wave 1, 6 drones left, 0 down in this run" />
+  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/board-4.svg" />
+  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/board-4-w.svg" width="100%" alt="The arena: wave 1, 6 drones left, 0 down in this run" />
 </picture>
 
 <p align="center">
@@ -60,7 +60,7 @@ I'm a CTO, product engineer and full-stack developer from Isfahan, Iran. I lead 
 <a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20jump"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-jump.svg" height="58" alt="Jump somewhere random" /></a>
 </p>
 
-Last move: <a href="https://github.com/Mahdi-mortazavi">Mahdi-mortazavi</a> played **up right**.
+Last move: <a href="https://github.com/Mahdi-mortazavi">Mahdi-mortazavi</a> played **jump**.
 <!-- /LIVE:ARENA -->
 
 Press a key, then **Create** on the page that opens. Your move plays in about a minute, and the issue closes itself. The real game has eight players and sound: [play Overrun in your browser](https://overrun.mahdi-mortazavi-135.workers.dev/landing).
