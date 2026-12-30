@@ -10,6 +10,7 @@ on:
     paths:
       - '.github/scripts/**'
       - '.github/workflows/live-profile.yml'
+      - 'docs/dots/dots.mjs'
       - 'README.md'
   issues:                    # a new question shows up under "Ask me anything"
     types: [opened, closed, reopened, edited]

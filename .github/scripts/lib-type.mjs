@@ -2,10 +2,12 @@
 // a card looks the same on every machine and never waits for a font.
 import { BOLD, REGULAR } from './lib-glyphs.mjs';
 
-import { SKY, INK, IVORY as BONE, EMBER } from './lib-sky.mjs';
-export { INK, BONE };
-// One flat colour per product for the inner pages, taken from its hour of the day.
-export const HUE = { name: EMBER, relay: SKY.noon[0], angaros: SKY.gold[0], flow: SKY.morning[0], overrun: SKY.dusk[1], sooda: SKY.dawn[0], purify: SKY.morning[1], app: SKY.gold[1] };
+export const INK = '#121110', BONE = '#F1EEE7', TOMATO = '#FF5A36';
+// One flat colour per product. Ink reads on all of them.
+export const HUE = {
+  name: TOMATO, relay: '#B9F13C', angaros: '#FFC928', flow: '#6FD0FF', overrun: '#FF86C3',
+  sooda: '#46E0A4', purify: '#BFA6FF', app: BONE,
+};
 
 export const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 export const nf = n => Intl.NumberFormat('en-US').format(n ?? 0);

@@ -32,9 +32,11 @@ export function today(d, now = Date.now()) {
   const bot = x => /\[bot\]$/.test(x.user.login), own = x => x.user.login.toLowerCase() === d.user?.login?.toLowerCase();
   const age = x => Math.floor((now - Date.parse(x.created_at)) / DAY);
   const users = open.filter(x => !x.pull_request && !own(x) && !bot(x)).sort((a, b) => a.comments - b.comments || a.created_at.localeCompare(b.created_at));
+  const prs = open.filter(x => x.pull_request && !bot(x)), unanswered = users.filter(x => !x.comments);
   return {
-    d1: k => back(k, 1), d7: k => back(k, 7), d30: k => back(k, 30), today: val(all.at(-1) ?? {}), week: sum(-7), before: sum(-14, -7), streak, goals, hours, week7: week, names, best, commits: (d.commitTimes ?? []).length,
-    unanswered: users.filter(x => !x.comments), users, prs: open.filter(x => x.pull_request && !bot(x)), bots: open.filter(x => x.pull_request && bot(x)), failing: d.ci ?? [], age, short, find: d.radar?.trending?.[0],
+    waiting: prs.length + unanswered.length,
+    d1: k => back(k, 1), d7: k => back(k, 7), d30: k => back(k, 30), last14: all.slice(-14).map(val), today: val(all.at(-1) ?? {}), week: sum(-7), before: sum(-14, -7), streak, goals, hours, week7: week, names, best, commits: (d.commitTimes ?? []).length,
+    unanswered, users, prs, bots: open.filter(x => x.pull_request && bot(x)), failing: d.ci ?? [], age, short, find: d.radar?.trending?.[0],
     clock: tehran(now, { hour: '2-digit', minute: '2-digit' }), hour: +tehran(now, { hour: '2-digit' }) + +tehran(now, { minute: '2-digit' }) / 60, date: tehran(now, { weekday: 'long', day: 'numeric', month: 'long' }),
     on: t => tehran(t, { day: 'numeric', month: 'short' }),
   };

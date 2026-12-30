@@ -3,16 +3,16 @@
 
   Everything between LIVE:X markers is rewritten by .github/workflows.
   What the page says:   .github/scripts/profile.config.mjs
-  How it looks:         .github/scripts/lib-film.mjs, lib-day.mjs, lib-dots.mjs, lib-sky.mjs
+  How it looks:         .github/scripts/lib-dots.mjs, docs/dots/dots.mjs
   Images are not crawled, so names and facts stay below as real text.
 -->
 
 <a href="https://mahdi-mortazavi.github.io">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/film-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/film-still-w.svg" />
-  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/film.svg" />
-  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/film-w.svg" width="100%" alt="A short film: what one person can ship in a year. Contributions, releases, downloads, relay, Zista Health and Senagh, drawn in 3D points from live data. By Mahdi Mortazavi, CTO and product engineer." />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hero-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hero-still-w.svg" />
+  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hero.svg" />
+  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hero-w.svg" width="100%" alt="Mahdi Mortazavi, CTO and product engineer. Every dot is one day of his year on GitHub, and the dots spell his name, his downloads and his products." />
 </picture>
 </a>
 
@@ -21,7 +21,7 @@
 I'm a CTO, product engineer and full-stack developer from Isfahan, Iran. I lead engineering and product at **[Senagh](https://senagh.ir)**, an AI-agent assistant for real-estate agents, and I'm co-founder and CTO of **Zista Health**, an AI-powered remote patient monitoring platform. In the open, I build tools for Android, Windows, the web and AI agents, in English and Persian.
 
 <!-- LIVE:PROOF -->
-**429** stars, **19,919** downloads, **65** releases and **2,831** contributions in the last year, counted from the GitHub API on every rebuild.
+**429** stars, **19,846** downloads, **65** releases and **2,804** contributions in the last year, counted from the GitHub API on every rebuild.
 <!-- /LIVE:PROOF -->
 
 <p align="center">
@@ -36,22 +36,31 @@ I'm a CTO, product engineer and full-stack developer from Isfahan, Iran. I lead 
 
 <a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/today#readme">
 <picture>
-  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/board.svg" />
-  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/board-w.svg" width="100%" alt="A departures board: what happened this week, then which milestones come next" />
+  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/tiles.svg" />
+  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/tiles-w.svg" width="100%" alt="Today: days in a row, best hour, this week against last week, and what is waiting on me" />
 </picture>
 </a>
 
 <!-- LIVE:TODAY -->
 **Shipped last:** [relay v2.15.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.15.1), 29 Dec 2026. What a tester found in 2.15.0. Update both the phone and the PC.<br/>
-**Next milestone:** 70 releases, around 1 Jan at the current pace.<br/>
+**Next milestone:** 70 releases, around 15 Jan at the current pace.<br/>
 **Worth a look today:** [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge), Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the…
 <!-- /LIVE:TODAY -->
 
 The [today page](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/today#readme) has the rest: the numbers against yesterday, what is waiting on me, and what to do first.
 
+<a href="https://github.com/Mahdi-mortazavi/relay">
+<picture>
+  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/goal.svg" />
+  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/goal-w.svg" width="100%" alt="Every star on my projects is one dot. The empty rings are the ones still missing." />
+</picture>
+</a>
+
+Every dot is a star someone gave one of my projects. [Star the one you like](#things-you-can-install-today) and a ring fills in within three hours.
+
 ## Things you can install today
 
-From dawn to night. Tap one to open it.
+Tap one to open it.
 
 <!-- LIVE:PROJECTS -->
 <details open>
@@ -206,12 +215,16 @@ From dawn to night. Tap one to open it.
 
 <!-- /LIVE:PROJECTS -->
 
-## My hours
+## Make this for your own profile
 
+<a href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/">
 <picture>
-  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hours.svg" />
-  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hours-w.svg" width="100%" alt="My commits by hour of the day in Tehran time, as a mountain range the sun crosses" />
+  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/make.svg" />
+  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/make-w.svg" width="100%" alt="Make this picture with your own name" />
 </picture>
+</a>
+
+**[Type your name](https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/)**, in English, Persian or any other alphabet, and take the animated picture for your own GitHub profile README. It is free, and the [GitHub Action](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/dots#readme) redraws it from your real contributions every day.
 
 ## Why are you here?
 
@@ -259,7 +272,7 @@ Everything above is open source, with its history in public.
 
 - [Radar](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/radar#readme): what is trending, breaking out and rising on GitHub, rebuilt all day.
 - [Ship log](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/log#readme): every release I have published.
-- This page is code as well: the film is real 3D, projected to SVG by [one script](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/blob/main/.github/scripts/lib-film.mjs), with no libraries.
+- [Dots](https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/): the picture at the top of this page, for your own profile. Type your name and take it.
 - [Ask me anything](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=question.yml). I answer in public.
 
 </details>
@@ -340,5 +353,5 @@ All of them are free and open source. Each repository carries its own licence fi
 </p>
 
 <!-- LIVE:UPDATED -->
-<sub>This page rebuilds itself every three hours. Last run: 30 Dec 2026, 05:49 in Tehran.</sub>
+<sub>This page rebuilds itself every three hours. Last run: 30 Dec 2026, 06:17 in Tehran.</sub>
 <!-- /LIVE:UPDATED -->
