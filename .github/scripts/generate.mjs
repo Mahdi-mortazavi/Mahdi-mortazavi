@@ -7,9 +7,9 @@
  */
 import { writeFile, readFile, mkdir } from 'node:fs/promises';
 import { esc, nf, HUE } from './lib-type.mjs';
-import { project, button, wall } from './lib-dots.mjs';
-import { film } from './lib-film.mjs';
-import { board, hours, strip } from './lib-day.mjs';
+import { project, button, wall, goal, tiles, strip } from './lib-dots.mjs';
+import { SCENES } from './lib-scenes.mjs';
+import { render, word, PALETTE } from '../../docs/dots/dots.mjs';
 import { today } from './lib-today.mjs';
 import { tab, velocity, diagram, radarCard } from './lib-pages.mjs';
 import { GLYPH } from './lib-icons.mjs';
@@ -451,7 +451,7 @@ function todayPage(t) {
 
 My own dashboard, in public. It rebuilds itself every three hours, last at ${t.clock} in Isfahan.
 
-${pic('board', 'What happened, and what is next')}
+${pic('tiles', 'My run of days, my best hour, this week against last, and what is waiting')}
 
 ## Do this first
 
@@ -467,6 +467,8 @@ I made ${nf(t.week)} contributions in the last seven days${cmp == null ? '' : `,
 
 ## What is coming
 
+${pic('goal', 'Stars so far, and the ones still missing')}
+
 | Milestone | To go | Expected |
 |:--|--:|--:|
 ${t.goals.map(g => `| ${nf(g.next)} ${g.name} | ${nf(g.left)} | ${g.at ? t.on(g.at) : 'needs a few more days of data'} |`).join('\n')}
@@ -474,8 +476,6 @@ ${t.goals.map(g => `| ${nf(g.next)} ${g.name} | ${nf(g.left)} | ${g.at ? t.on(g.
 ## On my desk
 ${t.failing.length ? `\n### Failing builds (${t.failing.length})\n\n${t.failing.map(x => `- **[${esc(x.name)}](${x.url})**, ${esc(x.run)}`).join('\n')}\n` : ''}${list('Nobody has answered yet', 'Reports from users with no reply, oldest first.', t.unanswered)}${list('Open conversations', 'Reports from users that have a reply and are still open.', t.users.filter(x => x.comments), true)}${list('Pull requests of mine', 'Work in progress, most recent first.', t.prs, true)}${t.bots.length ? `\nDependabot has ${t.bots.length} update${t.bots.length === 1 ? '' : 's'} waiting.\n` : ''}
 ## My hours
-
-${pic('hours', 'My commits by hour of the day in Tehran time')}
 
 My strongest stretch is ${String((t.best + 23) % 24).padStart(2, '0')}:00 to ${String((t.best + 2) % 24).padStart(2, '0')}:00. That is the time to keep free for deep work.
 
@@ -507,17 +507,34 @@ d.cfg = CFG;
 console.log(`data: ${d.repos.length} repos, ${d.stars}★, ${d.featured.length} featured, ${d.releases} releases, ${d.downloads} downloads, ${d.issues.length} issues`);
 
 const now9 = today(d);
+/** The hero: every dot is one day of my year, and the days spell what they made. */
+function hero(phone, still = false) {
+  const star = r => { const n = d.featured.find(f => f.p.repo === r)?.r.stargazers_count; return n > 9 ? ` ${nf(n)} stars.` : ''; }, shape = k => ({ pitch: SCENES[k][0], points: SCENES[k][1] });
+  return render({ title: CFG.name, corner: CFG.status.open ? CFG.status.short : CFG.zone, phone, still, label: `${CFG.name}, ${CFG.nameFa}. ${CFG.tagline}`,
+    days: d.cal.weeks.flatMap(w => w.contributionDays).filter(x => x?.date).map(x => ({ date: x.date, count: d.cal.levelsOnly ? x.level : x.contributionCount })),
+    scenes: [
+      { color: PALETTE.tomato, line: CFG.tagline, ...word('MAHDI') },
+      { color: PALETTE.bone, line: `One dot for every day of my year. ${nf(d.cal.totalContributions)} contributions.`, year: true },
+      { color: PALETTE.mint, line: 'downloads of the software I build, counted by GitHub.', ...word(nf(d.downloads)) },
+      { color: PALETTE.lime, line: `relay puts your phone’s internet on your PC.${star('relay')}`, ...shape('relay') },
+      { color: PALETTE.yellow, line: `Angaros lets AI agents use your phone, sealed end to end.${star('angaros')}`, ...shape('angaros') },
+      { color: PALETTE.sky, line: `Flow asks for one decision a day, then helps you keep it.${star('flow')}`, ...shape('flow') },
+      { color: PALETTE.pink, line: `Overrun is an arena shooter in a browser tab.${star('overrun')}`, ...shape('overrun') },
+    ] });
+}
 await mkdir(OUT, { recursive: true });
 // Every card is drawn twice: 780 wide for phones and 1600 wide for desktops,
 // picked by a media query in the README. A failed calendar fetch keeps the old hero.
 for (const [mode, sfx] of [['m', ''], ['w', '-w']]) {
   if (d.cal) {
-    await writeFile(`${OUT}/film${sfx}.svg`, film(d, mode));
-    await writeFile(`${OUT}/film-still${sfx}.svg`, film(d, mode, true));
-    await writeFile(`${OUT}/board${sfx}.svg`, board(d, now9, mode));
-  } else console.warn('  ! no calendar this run: keeping the existing film');
-  if (d.commitTimes?.length > 20) await writeFile(`${OUT}/hours${sfx}.svg`, hours(d, now9, mode));
-  for (const v of CFG.visitors) await writeFile(`${OUT}/v-${v.id}${sfx}.svg`, strip(v.label, v.sky, mode));
+    const phone = mode === 'm';
+    await writeFile(`${OUT}/hero${sfx}.svg`, hero(phone));
+    await writeFile(`${OUT}/hero-still${sfx}.svg`, hero(phone, true));
+    await writeFile(`${OUT}/tiles${sfx}.svg`, tiles(now9, mode));
+  } else console.warn('  ! no calendar this run: keeping the existing hero');
+  await writeFile(`${OUT}/goal${sfx}.svg`, goal(now9.goals[0], mode));
+  await writeFile(`${OUT}/make${sfx}.svg`, render({ title: 'Make one with your name', corner: 'Free, in a minute', phone: mode === 'm', scenes: [['SARA', 'sky'], ['OMID', 'pink'], ['NOOR', 'mint'], ['YOU', 'yellow']].map(([w, c]) => ({ ...word(w), color: PALETTE[c], line: 'Type your name, copy one file, and your year of GitHub draws it.' })), label: 'Make this picture with your own name' }));
+  for (const v of CFG.visitors) await writeFile(`${OUT}/v-${v.id}${sfx}.svg`, strip(v.label, HUE[v.hue], mode));
   await writeFile(`${OUT}/velocity${sfx}.svg`, velocity(d, mode));
   await writeFile(`${OUT}/radar${sfx}.svg`, radarCard(d, mode));
   await writeFile(`${OUT}/wall${sfx}.svg`, wall(d, mode));

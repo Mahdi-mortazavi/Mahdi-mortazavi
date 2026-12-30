@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Animated GitHub profile README with your name | Dots</title>
+<meta name="description" content="Type your name and get a free animated SVG header for your GitHub profile README. Every dot is one day of your real contributions. No account, no server." />
+<link rel="canonical" href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/" />
+<link rel="alternate" hreflang="en" href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/" />
+<link rel="alternate" hreflang="fa" href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/fa/" />
+<link rel="alternate" hreflang="x-default" href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Animated GitHub profile README with your name | Dots" />
+<meta property="og:description" content="Type your name and get a free animated SVG header for your GitHub profile README. Every dot is one day of your real contributions. No account, no server." />
+<meta property="og:url" content="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/" />
+<meta property="og:image" content="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#FF5A36" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="style.css" />
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Dots", "url": "https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/", "description": "Type your name and get a free animated SVG header for your GitHub profile README. Every dot is one day of your real contributions. No account, no server.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "inLanguage": "en", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Mahdi Mortazavi", "alternateName": "مهدی مرتضوی", "url": "https://mahdi-mortazavi.github.io/", "sameAs": ["https://github.com/Mahdi-mortazavi", "https://www.linkedin.com/in/mahdimortazavidev"]}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and open source. There is nothing to sign up for."}}, {"@type": "Question", "name": "Does it need a token?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Action uses the one GitHub already gives every workflow, and it can only write to your own repository."}}, {"@type": "Question", "name": "Which alphabets work?", "acceptedAnswer": {"@type": "Answer", "text": "On this page, any your device can show: Persian, Greek, Japanese, even emoji. The daily Action draws Latin letters, so for other alphabets download the file from here."}}, {"@type": "Question", "name": "Why does it move without JavaScript?", "acceptedAnswer": {"@type": "Answer", "text": "GitHub does not run scripts in a README, but it does play SVG animation. Each dot’s path is worked out in advance and written into the file."}}, {"@type": "Question", "name": "Is my username sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "To show your year here, the page asks a public contributions service (github-contributions-api.jogruber.de) for it. Leave the field empty and nothing is sent. The Action asks GitHub directly."}}, {"@type": "Question", "name": "Will it slow my profile down?", "acceptedAnswer": {"@type": "Answer", "text": "It is one SVG file, a few hundred kilobytes before compression, with no outside requests. People who prefer less motion can be shown a still version."}}]}]</script>
+</head>
+<body>
+<main>
+<div class="stage">
+  <div class="wrap top"><strong>Dots</strong><nav><a href="fa/" hreflang="fa" lang="fa">فارسی</a><a href="https://github.com/Mahdi-mortazavi">Mahdi Mortazavi</a></nav></div>
+  <div class="wrap" style="width: 100%"><h1>Your GitHub year, spelled as your name</h1><p>Every dot is one day. Type your name and push them around.</p></div>
+  <div class="wrap board" style="width: 100%"><canvas role="img" aria-label="Your GitHub year, spelled as your name"></canvas></div>
+  <form class="wrap form" autocomplete="off">
+    <div class="field"><label for="name">Your name</label><input id="name" maxlength="40" placeholder="Ada" spellcheck="false" /></div>
+    <div class="field"><label for="user">GitHub username</label><input id="user" maxlength="39" dir="ltr" placeholder="octocat" autocapitalize="none" spellcheck="false" /></div>
+    <fieldset class="hues"><legend>Colour</legend><label><input type="radio" name="color" value="tomato" aria-label="tomato" checked /><span style="--c: var(--tomato)"></span></label><label><input type="radio" name="color" value="yellow" aria-label="yellow" /><span style="--c: var(--yellow)"></span></label><label><input type="radio" name="color" value="lime" aria-label="lime" /><span style="--c: var(--lime)"></span></label><label><input type="radio" name="color" value="mint" aria-label="mint" /><span style="--c: var(--mint)"></span></label><label><input type="radio" name="color" value="sky" aria-label="sky" /><span style="--c: var(--sky)"></span></label><label><input type="radio" name="color" value="lilac" aria-label="lilac" /><span style="--c: var(--lilac)"></span></label><label><input type="radio" name="color" value="pink" aria-label="pink" /><span style="--c: var(--pink)"></span></label></fieldset>
+    <a class="btn" href="#use">Take it</a>
+    <p class="says" role="status">Add your username to use your real days.</p>
+  </form>
+</div>
+<section class="use" id="use"><div class="wrap">
+  <h2>Put it on your profile</h2><p>Your profile page is a repository named after you. If you do not have it yet, create a public repository with exactly your username and tick “Add a README”.</p>
+  <div class="ways">
+    <div><ol><li>In that repository, add a file at <b>.github/workflows/dots.yml</b> and paste the first block.</li><li>Open the <b>Actions</b> tab, choose Dots and press “Run workflow”. It makes a folder called dots.</li><li>Paste the second block at the top of your <b>README.md</b>. From now on it redraws itself every day. The picture links back here; point it anywhere you like.</li></ol><p>Only want a picture that never changes? Download the file and add it to your README like any image.</p><div class="row"><button class="btn" id="save" type="button">Download the file</button><button class="btn plain" id="link" type="button">Copy a link to this one</button></div></div>
+    <div>
+      <div class="code"><header><span>.github/workflows/dots.yml</span><button type="button" data-copy="#yml">Copy</button></header><pre id="yml" tabindex="0"></pre></div>
+      <div class="code"><header><span>README.md</span><button type="button" data-copy="#md">Copy</button></header><pre id="md" tabindex="0"></pre></div>
+    </div>
+  </div>
+</div></section>
+<section class="live"><div class="wrap">
+  <h2>This one is running right now</h2><p>It is the top of my own GitHub profile. The dots are my last year, and after my name they draw the things I made in it.</p>
+  <a href="https://github.com/Mahdi-mortazavi"><picture><source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hero.svg" /><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hero-w.svg" width="1600" height="760" loading="lazy" alt="Mahdi Mortazavi’s GitHub profile header: his name in dots, then his year, his downloads and his products" /></picture></a>
+</div></section>
+<section class="ask"><div class="wrap"><h2>Before you ask</h2><div><details><summary>Is it free?</summary><p>Yes, and open source. There is nothing to sign up for.</p></details><details><summary>Does it need a token?</summary><p>No. The Action uses the one GitHub already gives every workflow, and it can only write to your own repository.</p></details><details><summary>Which alphabets work?</summary><p>On this page, any your device can show: Persian, Greek, Japanese, even emoji. The daily Action draws Latin letters, so for other alphabets download the file from here.</p></details><details><summary>Why does it move without JavaScript?</summary><p>GitHub does not run scripts in a README, but it does play SVG animation. Each dot’s path is worked out in advance and written into the file.</p></details><details><summary>Is my username sent anywhere?</summary><p>To show your year here, the page asks a public contributions service (github-contributions-api.jogruber.de) for it. Leave the field empty and nothing is sent. The Action asks GitHub directly.</p></details><details><summary>Will it slow my profile down?</summary><p>It is one SVG file, a few hundred kilobytes before compression, with no outside requests. People who prefer less motion can be shown a still version.</p></details></div></div></section>
+</main>
+<footer><div class="wrap"><h2>Made by Mahdi Mortazavi</h2><p>CTO and product engineer in Isfahan. I build tools people install, and I give most of them away.</p><div class="row"><a class="btn" href="https://github.com/Mahdi-mortazavi">See my profile</a><a class="btn plain" href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi">Star the code</a><a class="btn plain" href="https://mahdi-mortazavi.github.io/">My portfolio</a></div></div></footer>
+<script type="application/json" id="strings">{"sample": "Ada", "hint": "Add your username to use your real days.", "bad": "That does not look like a GitHub username.", "loading": "Reading your year…", "found": "{n} contributions in the last year. The busiest days are white.", "missing": "Could not read that profile. The picture still works, and the Action will add your days.", "saved": "Saved as dots.svg.", "copied": "Copied", "select": "Select and copy", "line": "Every dot is one day of my year.", "year": "One dot for every day of my year. {n} contributions.", "count": "contributions in the last year.", "hello": "Nice to meet you."}</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

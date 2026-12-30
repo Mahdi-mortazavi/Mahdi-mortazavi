@@ -1,0 +1,25 @@
+name: Dots
+description: Draws your name with a year of your GitHub contributions, as an animated SVG for your profile README.
+author: Mahdi Mortazavi
+branding: { icon: grid, color: orange }
+inputs:
+  username: { description: Whose contributions to draw, default: "${{ github.repository_owner }}" }
+  name: { description: Shown in the corner, default: "" }
+  word: { description: Spelled in dots. The first word of the name if empty. Latin letters, default: "" }
+  line: { description: The sentence under your name, default: Every dot is one day of my year. }
+  color: { description: "tomato, yellow, lime, mint, sky, lilac, pink or bone", default: tomato }
+  out: { description: Folder to write to, default: dots }
+  token: { description: The token GitHub gives every workflow, default: "${{ github.token }}" }
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: node "$GITHUB_ACTION_PATH/make.mjs"
+      env:
+        DOTS_USER: ${{ inputs.username }}
+        DOTS_NAME: ${{ inputs.name }}
+        DOTS_WORD: ${{ inputs.word }}
+        DOTS_LINE: ${{ inputs.line }}
+        DOTS_COLOR: ${{ inputs.color }}
+        DOTS_OUT: ${{ inputs.out }}
+        DOTS_TOKEN: ${{ inputs.token }}
