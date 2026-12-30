@@ -1,63 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="372" viewBox="0 0 1600 372" role="img"
   aria-label="Star growth across Mahdi Mortazavi's open-source repositories">
-  <title>Cumulative GitHub stars — 429 total, 29 in the last 30 days</title>
+  <title>Cumulative GitHub stars — 429 total, 28 in the last 30 days</title>
   
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07090E"/>
-      <stop offset="55%" stop-color="#0B0F18"/>
-      <stop offset="100%" stop-color="#10151F"/>
-    </linearGradient>
-    <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
-    </linearGradient>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    <filter id="coreglow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+    <linearGradient id="bg"><stop stop-color="#10295C" stop-opacity="1"/></linearGradient><linearGradient id="glass"><stop stop-color="#18366F" stop-opacity="1"/></linearGradient><linearGradient id="mark"><stop stop-color="#35C2B4" stop-opacity="1"/></linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72.00 36.00L61.46 46.54L61.46 61.46L46.54 61.46L36.00 72.00L25.46 61.46L10.54 61.46L10.54 46.54L0.00 36.00L10.54 25.46L10.54 10.54L25.46 10.54L36.00 0.00L46.54 10.54L61.46 10.54L61.46 25.46Z" fill="none" stroke="#6D95EA" stroke-opacity=".13" stroke-width="1.4"/>
     </pattern>
   </defs>
   <linearGradient id="gfill" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-    <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#35C2B4" stop-opacity=".55"/>
+    <stop offset="100%" stop-color="#35C2B4" stop-opacity="0"/>
   </linearGradient>
   
-  <rect width="1600" height="372" rx="22" fill="url(#bg)"/>
-  <g filter="url(#soft)" opacity=".85">
-    <ellipse cx="1540" cy="40" rx="384" ry="186" fill="url(#aura1)"/>
-    <ellipse cx="60" cy="392" rx="416" ry="186" fill="url(#aura2)"/>
-  </g>
-  <rect width="1600" height="372" rx="22" fill="url(#grid)"/>
-  <rect x="0" y="0" width="1600" height="3" fill="url(#hair)"/>
+  <rect width="1600" height="372" rx="14" fill="#10295C"/>
+  <rect width="1600" height="372" rx="14" fill="url(#grid)"/>
+  <rect x="12" y="12" width="1576" height="348" rx="7" fill="none" stroke="#3C61A8" stroke-width="2"/>
   
-  <text x="64" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="2.6" fill="#0A84FF">GROWTH</text>
-  <text x="64" y="162" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-2" fill="#F5F5F7">429<tspan dx="18" font-size="34" font-weight="600" letter-spacing="0" fill="#A9AEBA">total stars</tspan></text>
-  <text x="64" y="203" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="500" fill="#7F8898"><tspan fill="#30D158" font-weight="700">▲ +29</tspan> in the last 30 days</text>
+  <g transform="translate(64 74) scale(0.046)" fill="#F6F1E4"><path transform="translate(0)" d="M488 -558Q446 -581 402 -596Q359 -611 321 -611Q274 -611 247 -592Q220 -573 220 -535Q220 -509 240 -488Q261 -468 294 -452Q326 -436 361 -423Q404 -407 444 -382Q484 -358 510 -316Q536 -273 536 -203Q536 -147 507 -99Q478 -51 422 -22Q366 8 284 8Q221 8 156 -11Q90 -30 32 -71L96 -184Q134 -156 183 -138Q232 -120 271 -120Q297 -120 324 -128Q350 -135 368 -153Q385 -171 385 -203Q385 -225 370 -243Q356 -261 332 -276Q307 -291 278 -302Q244 -315 208 -332Q172 -349 140 -374Q109 -398 90 -434Q70 -471 70 -524Q70 -588 98 -635Q127 -682 179 -710Q231 -737 299 -740Q388 -740 444 -719Q499 -698 543 -669Z"/><path transform="translate(583)" d="M113 -629H253V-439H359V-330H253V0H113V-330H45V-439H113Z"/><path transform="translate(977)" d="M256 12Q195 12 146 -12Q96 -37 67 -88Q38 -139 38 -218Q38 -292 68 -346Q98 -400 147 -430Q196 -459 251 -459Q316 -459 350 -438Q383 -416 405 -390L399 -373L412 -437H542V0H402V-95L413 -65Q411 -65 401 -54Q391 -42 372 -26Q352 -11 324 0Q295 12 256 12ZM296 -102Q334 -102 360 -118Q386 -135 402 -168V-275Q390 -307 360 -326Q331 -345 291 -345Q261 -345 236 -330Q210 -314 195 -287Q180 -260 180 -225Q180 -190 196 -162Q212 -134 238 -118Q265 -102 296 -102Z"/><path transform="translate(1591)" d="M198 -437 211 -317 208 -335Q227 -374 260 -402Q293 -429 326 -444Q358 -459 375 -459L368 -319Q319 -325 284 -303Q249 -281 230 -245Q211 -209 211 -171V0H72V-437Z"/><path transform="translate(2001)" d="M214 9Q160 9 114 -10Q67 -29 35 -63L93 -140Q125 -111 152 -98Q180 -86 202 -86Q228 -86 245 -94Q262 -102 262 -120Q262 -137 248 -147Q235 -157 214 -164Q193 -170 169 -177Q109 -196 82 -232Q56 -269 56 -312Q56 -345 74 -378Q91 -412 130 -434Q168 -457 229 -457Q284 -457 322 -446Q360 -435 394 -410L341 -328Q322 -343 298 -354Q275 -364 255 -365Q228 -366 213 -356Q198 -345 198 -331Q197 -312 212 -301Q228 -290 252 -284Q276 -278 299 -270Q346 -254 374 -224Q402 -195 402 -146Q402 -106 382 -70Q361 -35 320 -13Q278 9 214 9Z"/></g>
+  <g transform="translate(64 166) scale(0.104)" fill="#F6F1E4"><path transform="translate(0)" d="M10 -145V-146L433 -671H434V-255H513V-145H434V0H288V-145ZM295 -352 218 -249 204 -255H288V-359Z"/><path transform="translate(553)" d="M54 0Q116 -63 173 -122Q230 -180 276 -234Q321 -289 348 -340Q374 -391 374 -439Q374 -468 361 -488Q348 -509 326 -520Q303 -531 272 -531Q241 -531 220 -520Q198 -509 187 -492Q176 -474 176 -456Q176 -424 186 -400Q197 -375 215 -356L126 -275Q97 -289 76 -322Q56 -355 46 -392Q35 -428 35 -452Q35 -507 66 -557Q96 -607 154 -639Q213 -671 297 -671Q366 -671 417 -640Q468 -609 496 -558Q525 -508 525 -451Q525 -391 500 -336Q476 -281 437 -228Q398 -176 353 -121L287 -140H533V0Z"/><path transform="translate(1136)" d="M225 -207Q177 -207 132 -234Q88 -261 59 -310Q30 -358 30 -421Q30 -501 66 -557Q101 -613 157 -642Q213 -671 275 -671Q348 -671 406 -638Q463 -606 497 -550Q531 -493 531 -422Q531 -340 502 -274Q474 -209 426 -157Q379 -105 321 -62Q263 -20 204 17L107 -88Q187 -121 248 -164Q309 -206 343 -252Q377 -299 377 -344L413 -340Q386 -277 344 -242Q302 -207 225 -207ZM281 -329Q323 -329 352 -356Q381 -383 381 -417V-440Q381 -466 368 -489Q355 -512 332 -526Q310 -541 281 -541Q238 -541 210 -514Q181 -486 181 -433Q181 -381 210 -355Q239 -329 281 -329Z"/></g><text x="256.928" y="166" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="600" fill="#C3D0EA">across my open-source projects</text>
+  <text x="64" y="203" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="500" fill="#9DB1DA"><tspan fill="#E9B04A" font-weight="700">▲ +28</tspan> in the last 30 days</text>
   <line x1="64" y1="302.0" x2="1536" y2="302.0" stroke="#FFFFFF" stroke-opacity=".07"/><line x1="64" y1="257.0" x2="1536" y2="257.0" stroke="#FFFFFF" stroke-opacity=".07"/><line x1="64" y1="212.0" x2="1536" y2="212.0" stroke="#FFFFFF" stroke-opacity=".07"/>
-  <path d="M64.0,284.0L84.4,282.4L104.9,280.8L125.3,280.3L145.8,279.2L166.2,277.6L186.7,275.5L207.1,273.9L227.6,271.7L248.0,271.2L268.4,270.1L288.9,270.1L309.3,269.6L329.8,269.1L350.2,263.7L370.7,262.7L391.1,262.1L411.6,259.5L432.0,258.4L452.4,257.9L472.9,257.3L493.3,256.8L513.8,256.8L534.2,256.8L554.7,256.8L575.1,256.3L595.6,255.7L616.0,254.1L636.4,252.0L656.9,251.5L677.3,249.9L697.8,249.9L718.2,250.9L738.7,248.8L759.1,247.7L779.6,245.1L800.0,241.9L820.4,241.3L840.9,240.8L861.3,240.3L881.8,240.3L902.2,239.7L922.7,238.1L943.1,238.1L963.6,237.6L984.0,236.5L1004.4,236.0L1024.9,234.4L1045.3,232.8L1065.8,232.8L1086.2,232.3L1106.7,230.1L1127.1,230.1L1147.6,229.6L1168.0,227.5L1188.4,226.9L1208.9,226.4L1229.3,226.4L1249.8,226.4L1270.2,223.2L1290.7,222.1L1311.1,222.1L1331.6,220.5L1352.0,219.5L1372.4,220.0L1392.9,219.5L1413.3,219.5L1433.8,219.5L1454.2,218.9L1474.7,217.9L1495.1,217.3L1515.6,214.1L1536.0,212.0L1536.0,302L64,302Z" fill="url(#gfill)"/>
-  <path d="M64.0,284.0L84.4,282.4L104.9,280.8L125.3,280.3L145.8,279.2L166.2,277.6L186.7,275.5L207.1,273.9L227.6,271.7L248.0,271.2L268.4,270.1L288.9,270.1L309.3,269.6L329.8,269.1L350.2,263.7L370.7,262.7L391.1,262.1L411.6,259.5L432.0,258.4L452.4,257.9L472.9,257.3L493.3,256.8L513.8,256.8L534.2,256.8L554.7,256.8L575.1,256.3L595.6,255.7L616.0,254.1L636.4,252.0L656.9,251.5L677.3,249.9L697.8,249.9L718.2,250.9L738.7,248.8L759.1,247.7L779.6,245.1L800.0,241.9L820.4,241.3L840.9,240.8L861.3,240.3L881.8,240.3L902.2,239.7L922.7,238.1L943.1,238.1L963.6,237.6L984.0,236.5L1004.4,236.0L1024.9,234.4L1045.3,232.8L1065.8,232.8L1086.2,232.3L1106.7,230.1L1127.1,230.1L1147.6,229.6L1168.0,227.5L1188.4,226.9L1208.9,226.4L1229.3,226.4L1249.8,226.4L1270.2,223.2L1290.7,222.1L1311.1,222.1L1331.6,220.5L1352.0,219.5L1372.4,220.0L1392.9,219.5L1413.3,219.5L1433.8,219.5L1454.2,218.9L1474.7,217.9L1495.1,217.3L1515.6,214.1L1536.0,212.0" fill="none" stroke="#5E5CE6" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"
+  <path d="M64.0,284.0L84.4,282.4L104.9,280.8L125.3,280.3L145.8,279.2L166.2,277.6L186.7,275.5L207.1,273.9L227.6,271.7L248.0,271.2L268.4,270.1L288.9,270.1L309.3,269.6L329.8,269.1L350.2,263.7L370.7,262.7L391.1,262.1L411.6,259.5L432.0,258.4L452.4,257.9L472.9,257.3L493.3,256.8L513.8,256.8L534.2,256.8L554.7,256.8L575.1,256.3L595.6,255.7L616.0,254.1L636.4,252.0L656.9,251.5L677.3,249.9L697.8,249.9L718.2,250.9L738.7,248.8L759.1,247.7L779.6,245.1L800.0,241.9L820.4,241.3L840.9,240.8L861.3,240.3L881.8,240.3L902.2,239.7L922.7,238.1L943.1,238.1L963.6,237.6L984.0,236.5L1004.4,236.0L1024.9,234.4L1045.3,232.8L1065.8,232.3L1086.2,232.3L1106.7,230.1L1127.1,230.1L1147.6,229.6L1168.0,227.5L1188.4,226.9L1208.9,226.4L1229.3,226.4L1249.8,226.4L1270.2,223.2L1290.7,222.1L1311.1,222.1L1331.6,220.5L1352.0,219.5L1372.4,220.0L1392.9,219.5L1413.3,219.5L1433.8,219.5L1454.2,218.9L1474.7,217.9L1495.1,217.3L1515.6,214.1L1536.0,212.0L1536.0,302L64,302Z" fill="url(#gfill)"/>
+  <path d="M64.0,284.0L84.4,282.4L104.9,280.8L125.3,280.3L145.8,279.2L166.2,277.6L186.7,275.5L207.1,273.9L227.6,271.7L248.0,271.2L268.4,270.1L288.9,270.1L309.3,269.6L329.8,269.1L350.2,263.7L370.7,262.7L391.1,262.1L411.6,259.5L432.0,258.4L452.4,257.9L472.9,257.3L493.3,256.8L513.8,256.8L534.2,256.8L554.7,256.8L575.1,256.3L595.6,255.7L616.0,254.1L636.4,252.0L656.9,251.5L677.3,249.9L697.8,249.9L718.2,250.9L738.7,248.8L759.1,247.7L779.6,245.1L800.0,241.9L820.4,241.3L840.9,240.8L861.3,240.3L881.8,240.3L902.2,239.7L922.7,238.1L943.1,238.1L963.6,237.6L984.0,236.5L1004.4,236.0L1024.9,234.4L1045.3,232.8L1065.8,232.3L1086.2,232.3L1106.7,230.1L1127.1,230.1L1147.6,229.6L1168.0,227.5L1188.4,226.9L1208.9,226.4L1229.3,226.4L1249.8,226.4L1270.2,223.2L1290.7,222.1L1311.1,222.1L1331.6,220.5L1352.0,219.5L1372.4,220.0L1392.9,219.5L1413.3,219.5L1433.8,219.5L1454.2,218.9L1474.7,217.9L1495.1,217.3L1515.6,214.1L1536.0,212.0" fill="none" stroke="#35C2B4" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"
     stroke-dasharray="4000" stroke-dashoffset="4000">
     <animate attributeName="stroke-dashoffset" values="4000;0" keyTimes="0;1" dur="2.2s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
   </path>
@@ -67,7 +32,7 @@
     <animate attributeName="stroke-opacity" values=".7;0;.7" dur="2.6s" repeatCount="indefinite"/>
   </circle>
   <text x="64.0" y="355" text-anchor="start"
-      font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" fill="#7F8898">Sept 26</text><text x="800.0" y="355" text-anchor="middle"
-      font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" fill="#7F8898">Oct 26</text><text x="1536.0" y="355" text-anchor="end"
-      font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" fill="#7F8898">Dec 26</text><text x="64" y="327.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" fill="#7F8898">from 260</text>
+      font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" fill="#9DB1DA">Sept 26</text><text x="800.0" y="355" text-anchor="middle"
+      font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" fill="#9DB1DA">Oct 26</text><text x="1536.0" y="355" text-anchor="end"
+      font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" fill="#9DB1DA">Dec 26</text><text x="64" y="327.0" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" fill="#9DB1DA">from 260</text>
 </svg>

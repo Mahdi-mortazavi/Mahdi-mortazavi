@@ -1,7 +1,7 @@
 // Event-driven cards: the headline ticker and the radar. Both are written
 // from things that actually happened (a release, a star, a merged pull
 // request, a story on Hacker News), so the page changes when I do.
-import { C, esc, FONT, MONO, defs, glass, nf } from './lib-theme.mjs';
+import { C, G, esc, FONT, MONO, defs, glass, nf, panel, title } from './lib-theme.mjs';
 
 const loop = 'repeatCount="indefinite"';
 const clip = (s, n) => { s = String(s ?? '').replace(/\s+/g, ' ').trim(); return s.length > n ? `${s.slice(0, n - 1).replace(/\s\S*$/, '')}…` : s; };
@@ -10,11 +10,7 @@ const since = iso => {
   if (h < 1) return 'just now'; if (h < 24) return `${Math.floor(h)}h ago`;
   const dd = Math.floor(h / 24); return dd === 1 ? 'yesterday' : `${dd} days ago`;
 };
-const frame = (W, H, m) => `
-  <rect width="${W}" height="${H}" rx="22" fill="url(#bg)"/>
-  <g filter="url(#soft)" opacity=".8"><ellipse cx="${W - 40}" cy="20" rx="${(W * 0.22).toFixed(0)}" ry="${Math.max(120, H * 0.6).toFixed(0)}" fill="url(#aura1)"/>
-  <ellipse cx="40" cy="${H}" rx="${(W * 0.2).toFixed(0)}" ry="${Math.max(120, H * 0.6).toFixed(0)}" fill="url(#aura2)"/></g>
-  <rect width="${W}" height="${H}" rx="22" fill="url(#grid)"/><rect width="${W}" height="3" fill="url(#hair)"/>`;
+const frame = (W, H) => panel(W, H);
 
 /**
  * What is newsworthy right now, most recent or most surprising first.
@@ -46,7 +42,7 @@ export function headlines(d) {
 export function ticker(d, t, mode = 'm') {
   const wide = mode === 'w', W = wide ? 1600 : 780, PAD = wide ? 64 : 40, H = wide ? 132 : 248;
   const m = t.mood, items = headlines(d), N = items.length;
-  const tone = { hot: '#FF9F0A', go: C.green, up: m.b, calm: C.muted };
+  const tone = { hot: G.saffron, go: C.green, up: m.b, calm: C.muted };
   const SLOT = 3.4, total = (N * SLOT).toFixed(1), f = 0.035;
   const TX = wide ? 250 : PAD, TY = wide ? 78 : 132, max = wide ? 58 : 38;
   const rows = items.map((it, i) => {
@@ -73,7 +69,7 @@ export function ticker(d, t, mode = 'm') {
   <rect x="${LX}" y="${LY - 34}" width="150" height="52" rx="26" fill="${C.green}" fill-opacity=".12" stroke="${C.green}" stroke-opacity=".45" stroke-width="1.4"/>
   <circle cx="${LX + 30}" cy="${LY - 8}" r="7" fill="${C.green}"/>
   <circle cx="${LX + 30}" cy="${LY - 8}" r="7" fill="none" stroke="${C.green}"><animate attributeName="r" values="7;17;7" dur="2.4s" ${loop}/><animate attributeName="stroke-opacity" values=".8;0;.8" dur="2.4s" ${loop}/></circle>
-  <text x="${LX + 52}" y="${LY + 1}" font-family="${MONO}" font-size="24" font-weight="700" letter-spacing="3" fill="#D7FBE0">LIVE</text>
+  <text x="${LX + 52}" y="${LY + 1}" font-family="${MONO}" font-size="24" font-weight="700" letter-spacing="3" fill="${C.txt}">LIVE</text>
   ${rows}${rail}
 </svg>`;
 }
@@ -91,10 +87,10 @@ export function radarCard(d, t, mode = 'm') {
     r.hot?.[1] && { tag: 'RISING', title: r.hot[1].repo, meta: `★ ${nf(r.hot[1].stars)} · ${r.hot[1].topic}` },
     r.hn?.[0] && { tag: 'ON HN', title: r.hn[0].repo, meta: `${nf(r.hn[0].points)} points` },
   ].filter(Boolean).slice(0, 3);
-  const CXc = wide ? PAD + 150 : W - PAD - 110, CYc = wide ? 190 : 150, R = wide ? 118 : 96;
+  const CXc = wide ? PAD + 150 : W - PAD - 110, CYc = wide ? 200 : 150, R = wide ? 98 : 96;
   const blips = [[40, 0.5], [150, 0.78], [235, 0.4], [310, 0.66]].map(([a, k], i) => {
     const x = CXc + Math.cos(a * Math.PI / 180) * R * k, y = CYc + Math.sin(a * Math.PI / 180) * R * k;
-    return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" fill="${i === 0 ? '#FF9F0A' : m.b}">
+    return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6" fill="${i === 0 ? G.saffron : m.b}">
       <animate attributeName="opacity" values=".15;1;.15" dur="4s" begin="-${(4 - (a / 360) * 4).toFixed(2)}s" ${loop}/></circle>`;
   }).join('');
   const scope = `<circle cx="${CXc}" cy="${CYc}" r="${R}" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="2"/>
@@ -104,16 +100,16 @@ export function radarCard(d, t, mode = 'm') {
       <animateTransform attributeName="transform" type="rotate" from="0 ${CXc} ${CYc}" to="360 ${CXc} ${CYc}" dur="4s" ${loop}/></g>
     ${blips}<circle cx="${CXc}" cy="${CYc}" r="5" fill="#FFFFFF"/>`;
   const X0 = wide ? PAD + 340 : PAD, Y0 = wide ? 118 : 300, STEP = wide ? 66 : 112, maxT = wide ? 52 : 32;
-  let s = `<text x="${PAD}" y="66" font-family="${MONO}" font-size="${wide ? 23 : 25}" font-weight="700" letter-spacing="2.6" fill="${m.b}">RADAR</text>`;
+  let s = title(PAD, 74, 'Radar');
   if (!wide) s += `<text x="${PAD - 2}" y="150" font-family="${FONT}" font-size="46" font-weight="800" letter-spacing="-1.2" fill="${C.txt}">What I'm</text><text x="${PAD - 2}" y="204" font-family="${FONT}" font-size="46" font-weight="800" letter-spacing="-1.2" fill="${C.txt}">watching now</text>`;
   rows.forEach((it, i) => {
     const y = Y0 + i * STEP;
     s += wide
-      ? `<text x="${X0}" y="${y}" font-family="${MONO}" font-size="21" font-weight="700" letter-spacing="2.2" fill="${it.tag === 'TRENDING' ? '#FF9F0A' : m.b}">${esc(it.tag)}</text>
+      ? `<text x="${X0}" y="${y}" font-family="${MONO}" font-size="21" font-weight="700" letter-spacing="2.2" fill="${it.tag === 'TRENDING' ? G.saffron : m.b}">${esc(it.tag)}</text>
          <text x="${X0 + 250}" y="${y + 2}" font-family="${FONT}" font-size="31" font-weight="700" fill="${C.txt}">${esc(clip(it.title, maxT))}</text>
          <text x="${W - PAD}" y="${y + 1}" text-anchor="end" font-family="${FONT}" font-size="24" font-weight="600" fill="${C.dim}">${esc(it.meta)}</text>`
       : `${glass(PAD, y - 44, IW, 96, 22)}
-         <text x="${PAD + 26}" y="${y - 6}" font-family="${MONO}" font-size="22" font-weight="700" letter-spacing="2.2" fill="${it.tag === 'TRENDING' ? '#FF9F0A' : m.b}">${esc(it.tag)}<tspan dx="14" font-family="${FONT}" letter-spacing="0" font-weight="600" fill="${C.dim}">${esc(it.meta)}</tspan></text>
+         <text x="${PAD + 26}" y="${y - 6}" font-family="${MONO}" font-size="22" font-weight="700" letter-spacing="2.2" fill="${it.tag === 'TRENDING' ? G.saffron : m.b}">${esc(it.tag)}<tspan dx="14" font-family="${FONT}" letter-spacing="0" font-weight="600" fill="${C.dim}">${esc(it.meta)}</tspan></text>
          <text x="${PAD + 26}" y="${y + 34}" font-family="${FONT}" font-size="31" font-weight="700" fill="${C.txt}">${esc(clip(it.title, maxT))}</text>`;
     s += `<animate href="#none"/>`;
   });

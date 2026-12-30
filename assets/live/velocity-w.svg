@@ -3,94 +3,55 @@
   <title>Shipping cadence — 65 releases across all projects</title>
   
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07090E"/>
-      <stop offset="55%" stop-color="#0B0F18"/>
-      <stop offset="100%" stop-color="#10151F"/>
-    </linearGradient>
-    <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
-    </linearGradient>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    <filter id="coreglow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+    <linearGradient id="bg"><stop stop-color="#10295C" stop-opacity="1"/></linearGradient><linearGradient id="glass"><stop stop-color="#18366F" stop-opacity="1"/></linearGradient><linearGradient id="mark"><stop stop-color="#35C2B4" stop-opacity="1"/></linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72.00 36.00L61.46 46.54L61.46 61.46L46.54 61.46L36.00 72.00L25.46 61.46L10.54 61.46L10.54 46.54L0.00 36.00L10.54 25.46L10.54 10.54L25.46 10.54L36.00 0.00L46.54 10.54L61.46 10.54L61.46 25.46Z" fill="none" stroke="#6D95EA" stroke-opacity=".13" stroke-width="1.4"/>
     </pattern>
   </defs>
-  <rect width="1600" height="438" rx="22" fill="url(#bg)"/>
-  <g filter="url(#soft)" opacity=".8">
-    <ellipse cx="1540" cy="40" rx="384" ry="219" fill="url(#aura1)"/>
-    <ellipse cx="60" cy="458" rx="416" ry="219" fill="url(#aura2)"/>
-  </g>
-  <rect width="1600" height="438" rx="22" fill="url(#grid)"/>
-  <rect x="0" y="0" width="1600" height="3" fill="url(#hair)"/><text x="64" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="23" font-weight="700" letter-spacing="2.6" fill="#0A84FF">SHIPPING CADENCE</text><text x="60" y="172" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="104" font-weight="800" letter-spacing="-3" fill="#F5F5F7">65<tspan dx="18" font-size="34" font-weight="600" letter-spacing="0" fill="#A9AEBA">releases shipped</tspan></text><text x="64" y="220" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="600" fill="#A9AEBA">One every <tspan fill="#0A84FF" font-weight="800">6 days</tspan> on average</text><g>
-    <rect x="64" y="320" width="1472" height="72" rx="36" fill="url(#glass)"/>
-    <rect x="64" y="320" width="1472" height="72" rx="36" fill="none" stroke="rgba(255,255,255,.14)"/>
-    <path d="M 100 320.75 H 1500" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  </g>
-    <circle cx="100" cy="356" r="7" fill="#30D158"/>
-    <circle cx="100" cy="356" r="7" fill="none" stroke="#30D158"><animate attributeName="r" values="7;17;7" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/></circle>
-    <text x="126" y="366" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="600" fill="#A9AEBA"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" fill="#30D158" letter-spacing="1.6">THIS WEEK</tspan><tspan dx="18" fill="#F5F5F7" font-weight="800">448</tspan> contributions · active in relay</text><rect x="777.5" y="238.0" width="62.1" height="4.0" rx="10" fill="url(#mark)" fill-opacity=".18">
+  <rect width="1600" height="438" rx="14" fill="#10295C"/>
+  <rect width="1600" height="438" rx="14" fill="url(#grid)"/>
+  <rect x="12" y="12" width="1576" height="414" rx="7" fill="none" stroke="#3C61A8" stroke-width="2"/><g transform="translate(64 76) scale(0.046)" fill="#F6F1E4"><path transform="translate(0)" d="M714 -736V0H569V-299H240V0H95V-736H240V-439H569V-736Z"/><path transform="translate(809)" d="M38 -224Q38 -291 70 -344Q101 -397 158 -428Q215 -458 289 -458Q364 -458 419 -428Q474 -397 504 -344Q533 -291 533 -224Q533 -157 504 -104Q474 -50 419 -19Q364 12 287 12Q215 12 158 -16Q102 -44 70 -97Q38 -150 38 -224ZM179 -223Q179 -189 193 -162Q207 -134 231 -118Q255 -102 285 -102Q334 -102 363 -136Q392 -171 392 -223Q392 -275 363 -310Q334 -344 285 -344Q255 -344 231 -328Q207 -312 193 -285Q179 -258 179 -223Z"/><path transform="translate(1380)" d="M384 -437 480 -212 454 -210 538 -437H674L477 26L337 -264L209 26L10 -437H146L252 -194L204 -201L288 -387L265 -437Z"/><path transform="translate(2344)" d="M38 -224Q38 -291 70 -344Q101 -397 158 -428Q215 -458 289 -458Q364 -458 419 -428Q474 -397 504 -344Q533 -291 533 -224Q533 -157 504 -104Q474 -50 419 -19Q364 12 287 12Q215 12 158 -16Q102 -44 70 -97Q38 -150 38 -224ZM179 -223Q179 -189 193 -162Q207 -134 231 -118Q255 -102 285 -102Q334 -102 363 -136Q392 -171 392 -223Q392 -275 363 -310Q334 -344 285 -344Q255 -344 231 -328Q207 -312 193 -285Q179 -258 179 -223Z"/><path transform="translate(2915)" d="M114 0V-315H40V-439H114V-591Q114 -677 164 -732Q213 -786 307 -786Q335 -786 370 -778Q404 -769 430 -750L371 -649Q361 -662 348 -666Q334 -671 322 -671Q292 -671 273 -651Q254 -631 254 -587V-439H386V-315H254V0Z"/><path transform="translate(3350)" d="M113 -629H253V-439H359V-330H253V0H113V-330H45V-439H113Z"/><path transform="translate(3744)" d="M287 12Q207 12 152 -18Q96 -48 67 -101Q38 -154 38 -223Q38 -289 72 -342Q106 -395 163 -426Q220 -458 290 -458Q384 -458 444 -404Q505 -349 523 -246L183 -138L152 -214L398 -297L369 -284Q361 -310 340 -330Q320 -349 279 -349Q232 -349 204 -317Q176 -285 176 -231Q176 -170 209 -138Q242 -107 290 -107Q313 -107 334 -115Q356 -123 377 -136L439 -32Q404 -12 364 0Q323 12 287 12Z"/><path transform="translate(4297)" d="M199 -437 210 -359 208 -366Q231 -407 273 -432Q315 -458 376 -458Q438 -458 480 -422Q521 -385 522 -327V0H382V-275Q381 -304 366 -322Q352 -339 318 -339Q269 -339 240 -294Q212 -248 212 -178V0H72V-437Z"/><path transform="translate(5171)" d="M95 -736H240V0H95Z"/><path transform="translate(5786)" d="M214 9Q160 9 114 -10Q67 -29 35 -63L93 -140Q125 -111 152 -98Q180 -86 202 -86Q228 -86 245 -94Q262 -102 262 -120Q262 -137 248 -147Q235 -157 214 -164Q193 -170 169 -177Q109 -196 82 -232Q56 -269 56 -312Q56 -345 74 -378Q91 -412 130 -434Q168 -457 229 -457Q284 -457 322 -446Q360 -435 394 -410L341 -328Q322 -343 298 -354Q275 -364 255 -365Q228 -366 213 -356Q198 -345 198 -331Q197 -312 212 -301Q228 -290 252 -284Q276 -278 299 -270Q346 -254 374 -224Q402 -195 402 -146Q402 -106 382 -70Q361 -35 320 -13Q278 9 214 9Z"/><path transform="translate(6233)" d="M72 0V-789H209V-349L208 -366Q231 -407 273 -432Q315 -458 376 -458Q438 -458 480 -422Q521 -385 522 -327V0H382V-275Q381 -304 366 -322Q352 -339 318 -339Q269 -339 240 -294Q212 -248 212 -178V0Z"/><path transform="translate(6827)" d="M72 -437H212V0H72ZM69 -592Q69 -623 94 -643Q118 -663 146 -663Q174 -663 198 -643Q221 -623 221 -592Q221 -561 198 -542Q174 -522 146 -522Q118 -522 94 -542Q69 -561 69 -592Z"/><path transform="translate(7111)" d="M346 12Q307 12 270 -2Q232 -17 207 -44L211 -85V210H72V-447H192L212 -362L201 -392Q235 -421 277 -440Q319 -459 374 -459Q435 -459 483 -430Q531 -402 558 -348Q586 -295 586 -220Q586 -146 555 -94Q524 -42 470 -15Q416 12 346 12ZM318 -98Q352 -98 380 -113Q409 -128 426 -156Q444 -183 444 -218Q444 -255 428 -282Q413 -310 386 -326Q360 -341 328 -341Q286 -341 258 -324Q230 -308 212 -275V-168Q223 -136 252 -117Q280 -98 318 -98Z"/></g><g transform="translate(60 196) scale(0.104)" fill="#F6F1E4"><path transform="translate(0)" d="M286 8Q214 8 156 -26Q98 -60 64 -126Q30 -192 30 -287Q30 -346 52 -402Q75 -457 114 -508Q154 -558 206 -602Q258 -646 317 -681L414 -576Q334 -545 283 -496Q232 -448 208 -396Q184 -344 184 -300L148 -304Q175 -367 218 -402Q260 -437 336 -437Q384 -437 429 -410Q474 -383 502 -335Q531 -287 531 -223Q531 -149 496 -98Q460 -46 404 -19Q348 8 286 8ZM280 -122Q323 -122 352 -148Q380 -173 380 -222Q380 -269 351 -292Q322 -315 280 -315Q252 -315 230 -304Q207 -294 194 -276Q180 -259 180 -239V-215Q180 -191 193 -170Q206 -149 229 -136Q252 -122 280 -122Z"/><path transform="translate(561)" d="M242 8Q183 8 127 -14Q71 -36 40 -67L115 -183Q133 -161 166 -146Q200 -132 231 -132Q266 -132 292 -154Q318 -177 318 -221Q318 -269 290 -298Q262 -328 214 -328Q183 -328 155 -320Q127 -311 89 -291H88V-663H419V-523H213V-416L196 -446Q210 -448 223 -449Q236 -450 249 -450Q319 -450 368 -419Q416 -388 442 -337Q468 -286 468 -226Q468 -160 438 -107Q408 -54 356 -23Q305 8 242 8Z"/></g><text x="192.216" y="196" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="600" fill="#C3D0EA">releases shipped</text><text x="64" y="244" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="600" fill="#C3D0EA">One every <tspan fill="#35C2B4" font-weight="800">6 days</tspan> on average</text><rect x="64" y="320" width="1472" height="72" rx="12" fill="#18366F" stroke="#3C61A8" stroke-width="1.6"/>
+    <circle cx="100" cy="356" r="7" fill="#6FD88C"/>
+    <circle cx="100" cy="356" r="7" fill="none" stroke="#6FD88C"><animate attributeName="r" values="7;17;7" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/></circle>
+    <text x="126" y="366" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="600" fill="#C3D0EA"><tspan font-weight="700" fill="#6FD88C">This week</tspan><tspan dx="18" fill="#F6F1E4" font-weight="800">448</tspan> contributions · active in relay</text><rect x="777.5" y="238.0" width="62.1" height="4.0" rx="10" fill="url(#mark)" fill-opacity=".18">
       <animate attributeName="height" values="0;4.0" keyTimes="0;1" dur="1.2s" begin="0.00s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
       <animate attributeName="y" values="242.0;238.0" keyTimes="0;1" dur="1.2s" begin="0.00s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
     
-    <text x="808.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">MAY</text><rect x="874.5" y="238.0" width="62.1" height="4.0" rx="10" fill="url(#mark)" fill-opacity=".18">
+    <text x="808.5" y="278" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" fill="#9DB1DA">May</text><rect x="874.5" y="238.0" width="62.1" height="4.0" rx="10" fill="url(#mark)" fill-opacity=".18">
       <animate attributeName="height" values="0;4.0" keyTimes="0;1" dur="1.2s" begin="0.09s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
       <animate attributeName="y" values="242.0;238.0" keyTimes="0;1" dur="1.2s" begin="0.09s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
     
-    <text x="905.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">JUN</text><rect x="971.5" y="92.0" width="62.1" height="150.0" rx="10" fill="url(#mark)" fill-opacity="1.00">
+    <text x="905.5" y="278" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" fill="#9DB1DA">Jun</text><rect x="971.5" y="92.0" width="62.1" height="150.0" rx="10" fill="url(#mark)" fill-opacity="1.00">
       <animate attributeName="height" values="0;150.0" keyTimes="0;1" dur="1.2s" begin="0.18s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
       <animate attributeName="y" values="242.0;92.0" keyTimes="0;1" dur="1.2s" begin="0.18s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    <text x="1002.5" y="80.0" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">19</text>
-    <text x="1002.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">JUL</text><rect x="1068.5" y="139.4" width="62.1" height="102.6" rx="10" fill="url(#mark)" fill-opacity="0.83">
+    <text x="1002.5" y="80.0" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F6F1E4">19</text>
+    <text x="1002.5" y="278" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" fill="#9DB1DA">Jul</text><rect x="1068.5" y="139.4" width="62.1" height="102.6" rx="10" fill="url(#mark)" fill-opacity="0.83">
       <animate attributeName="height" values="0;102.6" keyTimes="0;1" dur="1.2s" begin="0.27s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
       <animate attributeName="y" values="242.0;139.4" keyTimes="0;1" dur="1.2s" begin="0.27s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    <text x="1099.5" y="127.4" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">13</text>
-    <text x="1099.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">AUG</text><rect x="1165.5" y="123.6" width="62.1" height="118.4" rx="10" fill="url(#mark)" fill-opacity="0.88">
+    <text x="1099.5" y="127.4" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F6F1E4">13</text>
+    <text x="1099.5" y="278" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" fill="#9DB1DA">Aug</text><rect x="1165.5" y="123.6" width="62.1" height="118.4" rx="10" fill="url(#mark)" fill-opacity="0.88">
       <animate attributeName="height" values="0;118.4" keyTimes="0;1" dur="1.2s" begin="0.36s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
       <animate attributeName="y" values="242.0;123.6" keyTimes="0;1" dur="1.2s" begin="0.36s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    <text x="1196.5" y="111.6" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">15</text>
-    <text x="1196.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">SEPT</text><rect x="1262.5" y="218.3" width="62.1" height="23.7" rx="10" fill="url(#mark)" fill-opacity="0.54">
+    <text x="1196.5" y="111.6" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F6F1E4">15</text>
+    <text x="1196.5" y="278" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" fill="#9DB1DA">Sept</text><rect x="1262.5" y="218.3" width="62.1" height="23.7" rx="10" fill="url(#mark)" fill-opacity="0.54">
       <animate attributeName="height" values="0;23.7" keyTimes="0;1" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
       <animate attributeName="y" values="242.0;218.3" keyTimes="0;1" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    <text x="1293.5" y="206.3" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">3</text>
-    <text x="1293.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">OCT</text><rect x="1359.5" y="218.3" width="62.1" height="23.7" rx="10" fill="url(#mark)" fill-opacity="0.54">
+    <text x="1293.5" y="206.3" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F6F1E4">3</text>
+    <text x="1293.5" y="278" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" fill="#9DB1DA">Oct</text><rect x="1359.5" y="218.3" width="62.1" height="23.7" rx="10" fill="url(#mark)" fill-opacity="0.54">
       <animate attributeName="height" values="0;23.7" keyTimes="0;1" dur="1.2s" begin="0.54s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
       <animate attributeName="y" values="242.0;218.3" keyTimes="0;1" dur="1.2s" begin="0.54s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    <text x="1390.5" y="206.3" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">3</text>
-    <text x="1390.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">NOV</text><rect x="1456.5" y="155.2" width="62.1" height="86.8" rx="10" fill="url(#mark)" fill-opacity="0.77">
+    <text x="1390.5" y="206.3" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F6F1E4">3</text>
+    <text x="1390.5" y="278" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" fill="#9DB1DA">Nov</text><rect x="1456.5" y="155.2" width="62.1" height="86.8" rx="10" fill="url(#mark)" fill-opacity="0.77">
       <animate attributeName="height" values="0;86.8" keyTimes="0;1" dur="1.2s" begin="0.63s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
       <animate attributeName="y" values="242.0;155.2" keyTimes="0;1" dur="1.2s" begin="0.63s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
-    <text x="1487.5" y="143.2" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F5F5F7">11</text>
-    <text x="1487.5" y="278" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="600" fill="#7F8898">DEC</text>
+    <text x="1487.5" y="143.2" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#F6F1E4">11</text>
+    <text x="1487.5" y="278" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" fill="#9DB1DA">Dec</text>
 </svg>

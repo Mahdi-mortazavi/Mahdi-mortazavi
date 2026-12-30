@@ -80,7 +80,7 @@ function flow() {
 function overrun() {
   const foe = (a, d) => {
     const r = a * Math.PI / 180, x = 150 + Math.cos(r) * 78, y = 100 + Math.sin(r) * 78;
-    return `<circle r="5" fill="#FF375F">
+    return `<circle r="5" fill="#D0694F">
       <animate attributeName="cx" values="${x.toFixed(1)};150" dur="4s" begin="-${d}s" ${loop}/>
       <animate attributeName="cy" values="${y.toFixed(1)};100" dur="4s" begin="-${d}s" ${loop}/>
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.72;.8" dur="4s" begin="-${d}s" ${loop}/>
@@ -164,47 +164,8 @@ function nava() {
 }
 
 const ART = { relay, angaros, flow, overrun, sooda, purify, nava };
-export const art = id => (ART[id] ?? flow)();
-
-/**
- * The signature mark: a cloud of scattered points is pulled through a lens
- * and comes out as an ordered grid. Problem -> first principles -> product.
- * Drawn in a 460x300 box.
- */
-export function signal(mono = false) {
-  let seed = 7;
-  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const dots = [];
-  for (let i = 0; i < 25; i++) {
-    const cx = 10 + rnd() * 140, cy = 34 + rnd() * 222;
-    const dx = cx + (rnd() - 0.5) * 34, dy = cy + (rnd() - 0.5) * 34;
-    const gx = 330 + (i % 5) * 26, gy = 98 + Math.floor(i / 5) * 26;
-    const kt = '0;.24;.44;.5;.7;.93;1', ks = '.4 0 .2 1;.5 0 .3 1;0 0 1 1;.2 .8 .2 1;0 0 1 1;.4 0 .2 1';
-    const b = (i * 0.035).toFixed(2);
-    const a = (attr, vals) => `<animate attributeName="${attr}" values="${vals.map(v => typeof v === 'number' ? v.toFixed(1) : v).join(';')}" keyTimes="${kt}" calcMode="spline" keySplines="${ks}" dur="9s" begin="${b}s" ${loop}/>`;
-    dots.push(`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="5" fill="#FFFFFF" fill-opacity=".38">
-      ${a('cx', [cx, dx, 230, 230, gx, gx, cx])}${a('cy', [cy, dy, 150, 150, gy, gy, cy])}
-      ${a('fill-opacity', ['.38', '.38', '.9', '.9', '1', '1', '.38'])}${a('r', ['5', '5', '2.5', '2.5', '6.5', '6.5', '5'])}
-    </circle>`);
-  }
-  const label = (x, s) => `<text x="${x}" y="292" text-anchor="middle" font-family="${MONO}" font-size="17" font-weight="600" letter-spacing="2.4" fill="#FFFFFF" fill-opacity=".42">${s}</text>`;
-  return `
-  <path d="M150 150 H186 M274 150 H314" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="1.6" stroke-dasharray="3 7" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" values="20;0" dur="1.4s" ${loop}/>
-  </path>
-  <rect x="312" y="80" width="140" height="140" rx="26" fill="url(#mark)" fill-opacity=".16" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5">
-    <animate attributeName="opacity" values=".25;.25;.25;.25;1;1;.25" keyTimes="0;.24;.44;.5;.7;.93;1" dur="9s" ${loop}/>
-  </rect>
-  ${dots.join('')}
-  <circle cx="230" cy="150" r="46" fill="url(#mark)" filter="url(#coreglow)" opacity=".7"/>
-  <circle cx="230" cy="150" r="34" fill="url(#mark)"/>
-  <circle cx="230" cy="150" r="34" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="1.5"/>
-  <ellipse cx="218" cy="137" rx="13" ry="8" fill="#FFFFFF" fill-opacity=".3" transform="rotate(-35 218 137)"/>
-  <circle cx="230" cy="150" r="48" fill="none" stroke="#FFFFFF" stroke-opacity=".4" stroke-width="1.6" stroke-dasharray="4 10" stroke-linecap="round">
-    <animateTransform attributeName="transform" type="rotate" from="0 230 150" to="360 230 150" dur="16s" ${loop}/>
-  </circle>
-  ${mono ? label(80, 'PROBLEM') + label(230, 'PRINCIPLES') + label(382, 'PRODUCT') : ''}`;
-}
+// "-0s" is not a clock value: browsers drop the animation and leave a stray dot.
+export const art = id => (ART[id] ?? flow)().replaceAll('begin="-0s"', 'begin="0s"');
 
 /** Small glyphs for the contact buttons, drawn in a 32x32 box. */
 export const GLYPH = {

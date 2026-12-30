@@ -1,7 +1,7 @@
 // Second-generation cards: the tab bar that turns the repository into a small
 // site, the shipping-cadence chart, the follower wall and the architecture
 // diagrams used by the case studies.
-import { C, esc, FONT, MONO, defs, glass, nf } from './lib-theme.mjs';
+import { C, G, esc, FONT, MONO, display, displayW, defs, glass, nf, panel, title } from './lib-theme.mjs';
 
 const GEO = { m: { W: 780, PAD: 40 }, w: { W: 1600, PAD: 64 } };
 const geo = mode => { const g = GEO[mode] ?? GEO.m; return { ...g, IW: g.W - g.PAD * 2, wide: mode === 'w' }; };
@@ -20,30 +20,20 @@ function wrap(text, size, max, maxLines = 3) {
   return lines.length ? lines : [''];
 }
 
-const frame = (W, H, m) => `
-  <rect width="${W}" height="${H}" rx="22" fill="url(#bg)"/>
-  <g filter="url(#soft)" opacity=".8">
-    <ellipse cx="${W - 60}" cy="40" rx="${(W * 0.24).toFixed(0)}" ry="${Math.max(150, H * 0.5).toFixed(0)}" fill="url(#aura1)"/>
-    <ellipse cx="60" cy="${H + 20}" rx="${(W * 0.26).toFixed(0)}" ry="${Math.max(150, H * 0.5).toFixed(0)}" fill="url(#aura2)"/>
-  </g>
-  <rect width="${W}" height="${H}" rx="22" fill="url(#grid)"/>
-  <rect x="0" y="0" width="${W}" height="3" fill="url(#hair)"/>`;
-const kicker = (x, y, s, m, size = 24) =>
-  `<text x="${x}" y="${y}" font-family="${MONO}" font-size="${size}" font-weight="700" letter-spacing="2.6" fill="${m.b}">${esc(s)}</text>`;
+const frame = (W, H) => panel(W, H);
+const kicker = (x, y, s) => title(x, y + 10, s);
 
 /**
  * One tab of the site navigation. Every page carries the same row of tabs,
  * with its own drawn in the "on" state, so the repository reads like an app.
  */
 export function tab(label, on, t, rtl = false) {
-  const m = t.mood, H = 84, size = 30;
+  const H = 84, size = 30;
   const W = Math.round(textW(label, size) * (rtl ? 1.05 : 0.95) + 52);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}">
   <title>${esc(label)}</title>
-  <defs><linearGradient id="u" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="${m.a}"/><stop offset="100%" stop-color="${m.b}"/></linearGradient></defs>
-  <rect x="2" y="6" width="${W - 4}" height="${H - 16}" rx="18" fill="#FFFFFF" fill-opacity="${on ? '.1' : '0'}" stroke="#FFFFFF" stroke-opacity="${on ? '.24' : '.1'}" stroke-width="1.5"/>
-  <text x="${W / 2}" y="${H / 2 + 7}" text-anchor="middle" font-family="${FONT}" font-size="${size}" font-weight="${on ? 800 : 600}" fill="${on ? '#FFFFFF' : '#9AA3B2'}">${esc(label)}</text>
-  ${on ? `<rect x="${W / 2 - 22}" y="${H - 7}" width="44" height="5" rx="2.5" fill="url(#u)"/>` : ''}
+  <rect x="2" y="6" width="${W - 4}" height="${H - 14}" rx="12" fill="${on ? G.turquoise : G.ground}" stroke="${on ? G.turquoise : G.line}" stroke-width="2"/>
+  <text x="${W / 2}" y="${H / 2 + 9}" text-anchor="middle" font-family="${FONT}" font-size="${size}" font-weight="700" fill="${on ? G.deep : C.txt}">${esc(label)}</text>
 </svg>`;
 }
 
@@ -71,7 +61,7 @@ export function velocity(d, t, mode = 'm') {
 
   const CH = wide ? 150 : 170;              // chart height
   const CX = wide ? 760 : PAD, CWd = wide ? W - PAD - 760 : IW;
-  const CY = wide ? 92 : 318;
+  const CY = wide ? 92 : 326;
   const BW = CWd / MONTHS;
   let bars = '';
   buckets.forEach((b, i) => {
@@ -81,12 +71,13 @@ export function velocity(d, t, mode = 'm') {
       <animate attributeName="y" values="${(CY + CH).toFixed(1)};${y.toFixed(1)}" keyTimes="0;1" dur="1.2s" begin="${(i * 0.09).toFixed(2)}s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
     </rect>
     ${b.n ? `<text x="${(x + w / 2).toFixed(1)}" y="${(y - 12).toFixed(1)}" text-anchor="middle" font-family="${FONT}" font-size="${wide ? 24 : 27}" font-weight="800" fill="${C.txt}">${b.n}</text>` : ''}
-    <text x="${(x + w / 2).toFixed(1)}" y="${CY + CH + 36}" text-anchor="middle" font-family="${MONO}" font-size="${wide ? 21 : 24}" font-weight="600" fill="${C.dim}">${b.label.toUpperCase()}</text>`;
+    <text x="${(x + w / 2).toFixed(1)}" y="${CY + CH + 36}" text-anchor="middle" font-family="${FONT}" font-size="${wide ? 21 : 24}" font-weight="600" fill="${C.dim}">${b.label}</text>`;
   });
 
-  const headY = wide ? 172 : 164;
-  let s = kicker(PAD, 66, 'SHIPPING CADENCE', m, wide ? 23 : 25);
-  s += `<text x="${PAD - 4}" y="${headY}" font-family="${FONT}" font-size="${wide ? 104 : 92}" font-weight="800" letter-spacing="-3" fill="${C.txt}">${nf(total)}<tspan dx="18" font-size="${wide ? 34 : 32}" font-weight="600" letter-spacing="0" fill="${C.muted}">releases shipped</tspan></text>`;
+  const headY = wide ? 196 : 184;
+  let s = kicker(PAD, 66, 'How often I ship', m, wide ? 23 : 25);
+  const BIG = wide ? 104 : 92;
+  s += `${display(PAD - 4, headY, nf(total), BIG, C.txt)}<text x="${PAD + displayW(nf(total), BIG) + 16}" y="${headY}" font-family="${FONT}" font-size="${wide ? 34 : 32}" font-weight="600" fill="${C.muted}">releases shipped</text>`;
   if (every) s += `<text x="${PAD}" y="${headY + 48}" font-family="${FONT}" font-size="${wide ? 28 : 29}" font-weight="600" fill="${C.muted}">One every <tspan fill="${m.b}" font-weight="800">${every} day${every > 1 ? 's' : ''}</tspan> on average</text>`;
 
   // This week, as a live strip.
@@ -95,7 +86,7 @@ export function velocity(d, t, mode = 'm') {
   s += `${glass(PAD, SY, IW, SH, SH / 2)}
     <circle cx="${PAD + 36}" cy="${SY + SH / 2}" r="7" fill="${C.green}"/>
     <circle cx="${PAD + 36}" cy="${SY + SH / 2}" r="7" fill="none" stroke="${C.green}"><animate attributeName="r" values="7;17;7" dur="2.4s" ${loop}/><animate attributeName="stroke-opacity" values=".8;0;.8" dur="2.4s" ${loop}/></circle>
-    <text x="${PAD + 62}" y="${SY + SH / 2 + 10}" font-family="${FONT}" font-size="${wide ? 27 : 28}" font-weight="600" fill="${C.muted}"><tspan font-family="${MONO}" font-weight="700" fill="${C.green}" letter-spacing="1.6">THIS WEEK</tspan><tspan dx="18" fill="${C.txt}" font-weight="800">${nf(wk.count ?? 0)}</tspan> contributions · ${esc(active)}</text>`;
+    <text x="${PAD + 62}" y="${SY + SH / 2 + 10}" font-family="${FONT}" font-size="${wide ? 27 : 28}" font-weight="600" fill="${C.muted}"><tspan font-weight="700" fill="${C.green}">This week</tspan><tspan dx="18" fill="${C.txt}" font-weight="800">${nf(wk.count ?? 0)}</tspan> contributions · ${esc(active)}</text>`;
   const H = SY + SH + (wide ? 46 : 48);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img"
   aria-label="${total} releases shipped${every ? `, one every ${every} days on average` : ''}">
@@ -115,8 +106,8 @@ export function wall(d, t, mode = 'm') {
   const people = d.followers ?? [];
   const COLS = wide ? 16 : 8, MAX = wide ? 48 : 32;
   const shown = people.slice(0, MAX);
-  const STEP = IW / COLS, R = STEP * 0.37, TOP = wide ? 190 : 214;
-  const tints = ['#0A84FF', '#5E5CE6', '#30D158', '#FF9F0A', '#FF375F', '#30D1D0'];
+  const STEP = IW / COLS, R = STEP * 0.37, TOP = wide ? 146 : 178;
+  const tints = [G.turquoise, G.saffron, G.sky, G.brick, G.teal];
   let cells = '', clips = '';
   shown.forEach((p, i) => {
     const cx = PAD + (i % COLS) * STEP + STEP / 2, cy = TOP + Math.floor(i / COLS) * STEP + STEP / 2;
@@ -145,11 +136,10 @@ export function wall(d, t, mode = 'm') {
   aria-label="${count} people follow Mahdi Mortazavi on GitHub">
   <title>${count} followers — follow to join the wall</title>
   ${defs(m)}<defs>${clips}</defs>${frame(W, H, m)}
-  ${kicker(PAD, 66, 'THE WALL', m, wide ? 23 : 25)}
-  <text x="${PAD - 3}" y="${wide ? 140 : 146}" font-family="${FONT}" font-size="${wide ? 60 : 58}" font-weight="800" letter-spacing="-1.6" fill="${C.txt}">${nf(count)}<tspan dx="14" font-size="${wide ? 30 : 30}" font-weight="600" letter-spacing="0" fill="${C.muted}">people follow this work</tspan></text>
+  ${display(PAD - 3, 106, `${nf(count)} people on the wall`, wide ? 60 : 54, C.txt)}
   ${wide
-    ? `<text x="${W - PAD}" y="140" text-anchor="end" font-family="${FONT}" font-size="27" font-weight="600" fill="${C.muted}">Follow, and the next seat is yours</text>`
-    : `<text x="${PAD}" y="190" font-family="${FONT}" font-size="27" font-weight="600" fill="${C.muted}">Follow, and the next seat is yours</text>`}
+    ? `<text x="${W - PAD}" y="102" text-anchor="end" font-family="${FONT}" font-size="27" font-weight="600" fill="${C.muted}">Follow, and the next seat is yours</text>`
+    : `<text x="${PAD}" y="152" font-family="${FONT}" font-size="27" font-weight="600" fill="${C.muted}">Follow, and the next seat is yours</text>`}
   ${cells}
 </svg>`;
 }
@@ -161,7 +151,7 @@ export function wall(d, t, mode = 'm') {
 export function diagram(spec, t, mode = 'm') {
   const { W, PAD, IW, wide } = geo(mode);
   const m = t.mood, N = spec.nodes.length;
-  let s = kicker(PAD, 66, spec.kicker, m, wide ? 23 : 25), H;
+  let s = kicker(PAD, 66, spec.title, m, wide ? 23 : 25), H;
   const node = (x, y, w, h, n) => `${glass(x, y, w, h, 26)}
     <text x="${x + 30}" y="${y + (wide ? 58 : 56)}" font-family="${FONT}" font-size="${wide ? (N > 3 ? 29 : 34) : 36}" font-weight="800" letter-spacing="-.5" fill="${C.txt}">${esc(n.title)}</text>
     ${n.lines.map((ln, i) => `<text x="${x + 30}" y="${y + (wide ? 100 : 100) + i * (wide ? 34 : 38)}" font-family="${i === 0 ? MONO : FONT}" font-size="${wide ? (i === 0 ? 22 : 24) : (i === 0 ? 25 : 27)}" font-weight="${i === 0 ? 700 : 500}" fill="${i === 0 ? m.b : C.muted}">${esc(ln)}</text>`).join('')}`;

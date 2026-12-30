@@ -1,54 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="648" viewBox="0 0 780 648" role="img"
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="610" viewBox="0 0 780 610" role="img"
   aria-label="Angaros — Your phone, for your AI agents: SMS, OTP codes, contacts and call log for any MCP client. End-to-end encrypted, self-hosted.">
   <title>Angaros — Your phone, for your AI agents: SMS, OTP codes, contacts and call log for any MCP client. End-to-end encrypted, self-hosted.</title>
   
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07090E"/>
-      <stop offset="55%" stop-color="#0B0F18"/>
-      <stop offset="100%" stop-color="#10151F"/>
-    </linearGradient>
-    <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
-    </linearGradient>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    <filter id="coreglow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+    <linearGradient id="bg"><stop stop-color="#10295C" stop-opacity="1"/></linearGradient><linearGradient id="glass"><stop stop-color="#18366F" stop-opacity="1"/></linearGradient><linearGradient id="mark"><stop stop-color="#35C2B4" stop-opacity="1"/></linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72.00 36.00L61.46 46.54L61.46 61.46L46.54 61.46L36.00 72.00L25.46 61.46L10.54 61.46L10.54 46.54L0.00 36.00L10.54 25.46L10.54 10.54L25.46 10.54L36.00 0.00L46.54 10.54L61.46 10.54L61.46 25.46Z" fill="none" stroke="#6D95EA" stroke-opacity=".13" stroke-width="1.4"/>
     </pattern>
   </defs>
-  <rect width="780" height="648" rx="22" fill="url(#bg)"/>
-  
-  <rect width="780" height="648" rx="22" fill="url(#grid)"/>
-  <rect x="0" y="0" width="780" height="3" fill="url(#hair)"/>
-  <g filter="url(#soft)" opacity=".55"><ellipse cx="200" cy="160" rx="230" ry="150" fill="url(#aura1)"/></g>
-  <g>
-    <rect x="40" y="44" width="700" height="240" rx="30" fill="url(#glass)"/>
-    <rect x="40" y="44" width="700" height="240" rx="30" fill="none" stroke="rgba(255,255,255,.14)"/>
-    <path d="M 70 44.75 H 710" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  </g>
+  <rect width="780" height="610" rx="14" fill="#10295C"/>
+  <rect width="780" height="610" rx="14" fill="url(#grid)"/>
+  <rect x="12" y="12" width="756" height="586" rx="7" fill="none" stroke="#3C61A8" stroke-width="2"/>
+  <rect x="40" y="44" width="700" height="240" rx="12" fill="#18366F" stroke="#3C61A8" stroke-width="1.6"/>
       <g transform="translate(74 64)">
   <rect x="34" y="62" width="122" height="54" rx="16" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="2.2"/>
   <path d="M54 116 l-6 16 20 -16" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="2.2" stroke-linejoin="round"/>
@@ -65,8 +28,8 @@
   </circle>
   <g>
     <path d="M168 100 C 190 100, 228 46, 248 46" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity=".28" stroke-width="1.8"/>
-    <circle r="4" fill="url(#mark)"><animateMotion dur="2.4s" begin="-0s" repeatCount="indefinite" path="M168 100 C 190 100, 228 46, 248 46"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="2.4s" begin="-0s" repeatCount="indefinite"/></circle>
+    <circle r="4" fill="url(#mark)"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M168 100 C 190 100, 228 46, 248 46"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle>
     <rect x="248" y="32" width="28" height="28" rx="9" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.8"/>
     <path d="M262 39 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="url(#mark)"/>
   </g><g>
@@ -82,12 +45,11 @@
     <rect x="248" y="140" width="28" height="28" rx="9" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.8"/>
     <path d="M262 147 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="url(#mark)"/>
   </g></g>
-      <g transform="translate(686 70)" stroke="#A9AEBA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <g transform="translate(686 70)" stroke="#C3D0EA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M0 22 L22 0 M4 0 H22 V18"/></g>
       
-    <text x="706" y="174" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="800" letter-spacing="-.6" fill="#F5F5F7">Python</text>
-    <text x="706" y="220" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="2" fill="#0A84FF">v3.1.0</text>
-      <text x="40" y="344" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="2.4" fill="#0A84FF">AI AGENTS · MCP SERVER</text>
-      <text x="37" y="414" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#F5F5F7">Angaros</text>
-      <text x="40" y="468" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#A9AEBA">Your phone, for your AI agents: SMS,</text><text x="40" y="512" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#A9AEBA">OTP codes, contacts and call log for</text><text x="40" y="556" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#A9AEBA">any MCP client. End-to-end encrypted,</text><text x="40" y="600" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#A9AEBA">self-hosted.</text>
+    <text x="706" y="174" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="800" letter-spacing="-.6" fill="#F6F1E4">Python</text>
+    <text x="706" y="220" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="2" fill="#35C2B4">v3.1.0</text>
+      <g transform="translate(37 370) scale(0.074)" fill="#F6F1E4"><path transform="translate(0)" d="M12 0 344 -765H352L684 0H516L304 -538L409 -610L155 0ZM239 -266H460L511 -144H194Z"/><path transform="translate(696)" d="M199 -437 210 -359 208 -366Q231 -407 273 -432Q315 -458 376 -458Q438 -458 480 -422Q521 -385 522 -327V0H382V-275Q381 -304 366 -322Q352 -339 318 -339Q269 -339 240 -294Q212 -248 212 -178V0H72V-437Z"/><path transform="translate(1290)" d="M298 220Q239 220 198 206Q158 192 130 172Q102 152 80 134L162 38Q185 59 216 78Q246 98 296 98Q346 98 384 72Q421 47 421 -2V-98L426 -73Q410 -39 368 -14Q326 12 258 12Q199 12 148 -18Q98 -49 68 -102Q38 -154 38 -221Q38 -290 70 -344Q102 -397 153 -428Q204 -459 261 -459Q318 -459 360 -442Q401 -426 422 -402L417 -389L432 -437H561V0Q561 64 525 114Q489 163 430 192Q370 220 298 220ZM179 -225Q179 -190 195 -162Q211 -134 238 -118Q266 -102 300 -102Q343 -102 372 -118Q402 -135 421 -168V-275Q407 -307 375 -326Q343 -345 300 -345Q266 -345 238 -330Q211 -314 195 -287Q179 -260 179 -225Z"/><path transform="translate(1923)" d="M256 12Q195 12 146 -12Q96 -37 67 -88Q38 -139 38 -218Q38 -292 68 -346Q98 -400 147 -430Q196 -459 251 -459Q316 -459 350 -438Q383 -416 405 -390L399 -373L412 -437H542V0H402V-95L413 -65Q411 -65 401 -54Q391 -42 372 -26Q352 -11 324 0Q295 12 256 12ZM296 -102Q334 -102 360 -118Q386 -135 402 -168V-275Q390 -307 360 -326Q331 -345 291 -345Q261 -345 236 -330Q210 -314 195 -287Q180 -260 180 -225Q180 -190 196 -162Q212 -134 238 -118Q265 -102 296 -102Z"/><path transform="translate(2537)" d="M198 -437 211 -317 208 -335Q227 -374 260 -402Q293 -429 326 -444Q358 -459 375 -459L368 -319Q319 -325 284 -303Q249 -281 230 -245Q211 -209 211 -171V0H72V-437Z"/><path transform="translate(2947)" d="M38 -224Q38 -291 70 -344Q101 -397 158 -428Q215 -458 289 -458Q364 -458 419 -428Q474 -397 504 -344Q533 -291 533 -224Q533 -157 504 -104Q474 -50 419 -19Q364 12 287 12Q215 12 158 -16Q102 -44 70 -97Q38 -150 38 -224ZM179 -223Q179 -189 193 -162Q207 -134 231 -118Q255 -102 285 -102Q334 -102 363 -136Q392 -171 392 -223Q392 -275 363 -310Q334 -344 285 -344Q255 -344 231 -328Q207 -312 193 -285Q179 -258 179 -223Z"/><path transform="translate(3518)" d="M214 9Q160 9 114 -10Q67 -29 35 -63L93 -140Q125 -111 152 -98Q180 -86 202 -86Q228 -86 245 -94Q262 -102 262 -120Q262 -137 248 -147Q235 -157 214 -164Q193 -170 169 -177Q109 -196 82 -232Q56 -269 56 -312Q56 -345 74 -378Q91 -412 130 -434Q168 -457 229 -457Q284 -457 322 -446Q360 -435 394 -410L341 -328Q322 -343 298 -354Q275 -364 255 -365Q228 -366 213 -356Q198 -345 198 -331Q197 -312 212 -301Q228 -290 252 -284Q276 -278 299 -270Q346 -254 374 -224Q402 -195 402 -146Q402 -106 382 -70Q361 -35 320 -13Q278 9 214 9Z"/></g>
+      <text x="40" y="430" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#C3D0EA">Your phone, for your AI agents: SMS,</text><text x="40" y="474" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#C3D0EA">OTP codes, contacts and call log for</text><text x="40" y="518" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#C3D0EA">any MCP client. End-to-end encrypted,</text><text x="40" y="562" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#C3D0EA">self-hosted.</text>
 </svg>
