@@ -715,17 +715,17 @@
   },
   {
     "d": "2026-12-30",
-    "stars": 429,
+    "stars": 431,
     "followers": 73,
     "repos": 12,
-    "downloads": 19933,
+    "downloads": 20242,
     "releases": 65,
     "by": {
-      "relay": 280,
+      "relay": 281,
       "angaros": 2,
       "flow": 78,
       "overrun": 1,
-      "sooda": 31,
+      "sooda": 32,
       "purify": 4,
       "app": 27
     }
