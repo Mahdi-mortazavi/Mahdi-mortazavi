@@ -13,7 +13,7 @@
 
 # Today, Wednesday 30 December
 
-My own dashboard, in public. It rebuilds itself every three hours, last at 05:46 in Isfahan.
+My own dashboard, in public. It rebuilds itself every three hours, last at 05:47 in Isfahan.
 
 <picture>
   <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/board.svg" />
@@ -22,42 +22,45 @@ My own dashboard, in public. It rebuilds itself every three hours, last at 05:46
 
 ## Do this first
 
-Answer [افزودن قابلیت اجرا بر روی برخی اپ ها و exclude , include](https://github.com/Mahdi-mortazavi/relay/issues/232). smartdeveler wrote today.
+Answer [feat:](https://github.com/Mahdi-mortazavi/purify/issues/14). iliyamo has been waiting 123 days.
 
 ## The numbers
 
 | | Now | Since yesterday | 7 days | 30 days |
 |:--|--:|--:|--:|--:|
-| **Stars** | 429 | +4 | +13 | +30 |
-| **Downloads** | 19,846 | not yet | not yet | not yet |
-| **Followers** | 73 | +2 | +5 | +9 |
+| **Stars** | 429 | 0 | +13 | +29 |
+| **Downloads** | 19,919 | not yet | not yet | not yet |
+| **Followers** | 73 | 0 | +5 | +9 |
 | **Releases** | 65 | not yet | not yet | not yet |
 
-I made 448 contributions in the last seven days, 91% more than the seven before. The current run is 10 days long.
+I made 474 contributions in the last seven days, 103% more than the seven before. The current run is 10 days long.
 
 ## What is coming
 
 | Milestone | To go | Expected |
 |:--|--:|--:|
-| 450 stars | 21 | 20 Jan |
-| 20,000 downloads | 154 | needs a few more days of data |
+| 450 stars | 21 | 19 Jan |
+| 20,000 downloads | 81 | needs a few more days of data |
 | 80 followers | 7 | 19 Jan |
-| 70 releases | 5 | 15 Jan |
+| 70 releases | 5 | 1 Jan |
 
 ## On my desk
 
-### Nobody has answered yet (1)
+### Nobody has answered yet (3)
 
 Reports from users with no reply, oldest first.
 
+- **[feat:](https://github.com/Mahdi-mortazavi/purify/issues/14)** in purify, 123 days old
+- **[Language suggestion](https://github.com/Mahdi-mortazavi/flow/issues/15)** in flow, 78 days old
 - **[افزودن قابلیت اجرا بر روی برخی اپ ها و exclude , include](https://github.com/Mahdi-mortazavi/relay/issues/232)** in relay, new today
 
 <details>
-<summary><b>Open conversations (11)</b></summary>
+<summary><b>Open conversations (13)</b></summary>
 
 Reports from users that have a reply and are still open.
 
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/180)** in relay, 58 days old
+- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/186)** in relay, 54 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/193)** in relay, 31 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/194)** in relay, 27 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/205)** in relay, 24 days old
@@ -67,6 +70,7 @@ Reports from users that have a reply and are still open.
 - **[gbug](https://github.com/Mahdi-mortazavi/relay/issues/188)** in relay, 50 days old
 - **[Connection problem  Title: No internet on Windows 11 (works on Windows 10) - tunnel connec](https://github.com/Mahdi-mortazavi/relay/issues/204)** in relay, 24 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/208)** in relay, 20 days old
+- **[نسخه ios](https://github.com/Mahdi-mortazavi/app/issues/3)** in app, 386 days old
 - **[Is it possible?](https://github.com/Mahdi-mortazavi/relay/issues/183)** in relay, 55 days old
 
 </details>
