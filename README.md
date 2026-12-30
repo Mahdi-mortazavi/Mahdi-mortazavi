@@ -22,7 +22,7 @@
 I'm a CTO, product engineer and full-stack developer from Isfahan, Iran. I lead engineering and product at **[Senagh](https://senagh.ir)**, an AI-agent assistant for real-estate agents, and I'm co-founder and CTO of **Zista Health**, an AI-powered remote patient monitoring platform. In the open, I build tools for Android, Windows, the web and AI agents, in English and Persian.
 
 <!-- LIVE:PROOF -->
-**429** stars, **19,846** downloads, **65** releases and **2,804** contributions in the last year, counted from the GitHub API on every rebuild.
+**429** stars, **19,912** downloads, **65** releases and **2,822** contributions in the last year, counted from the GitHub API on every rebuild.
 <!-- /LIVE:PROOF -->
 
 <p align="center">
@@ -330,5 +330,5 @@ All of them are free and open source. Each repository carries its own licence fi
 </p>
 
 <!-- LIVE:UPDATED -->
-<sub>This page rebuilds itself every six hours. Last run: 30 Dec 2026, 05:23 in Tehran.</sub>
+<sub>This page rebuilds itself every six hours. Last run: 30 Dec 2026, 05:24 in Tehran.</sub>
 <!-- /LIVE:UPDATED -->
