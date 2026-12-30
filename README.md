@@ -33,7 +33,7 @@
 I'm a CTO, product engineer and full-stack developer from Isfahan, Iran. I lead engineering and product at **[Senagh](https://senagh.ir)**, an AI-agent assistant for real-estate agents, and I'm co-founder and CTO of **Zista Health**, an AI-powered remote patient monitoring platform. In the open, I build tools for Android, Windows, the web and AI agents, in English and Persian.
 
 <!-- LIVE:PROOF -->
-<sub>**429** stars &nbsp;·&nbsp; **33** forks &nbsp;·&nbsp; **19,846+** downloads &nbsp;·&nbsp; **65** releases shipped &nbsp;·&nbsp; **2,804** contributions in the last year</sub>
+<sub>**429** stars &nbsp;·&nbsp; **33** forks &nbsp;·&nbsp; **19,907+** downloads &nbsp;·&nbsp; **65** releases shipped &nbsp;·&nbsp; **2,814** contributions in the last year</sub>
 <!-- /LIVE:PROOF -->
 
 <p align="center">
@@ -320,7 +320,7 @@ All of them are free and open source. Each repository carries its own licence fi
 
 <p align="center">
 <!-- LIVE:UPDATED -->
-<sub>This page rebuilds itself every 6 hours from the GitHub API · last run <b>30 Dec 2026, 04:27</b> Tehran time</sub>
+<sub>This page rebuilds itself every 6 hours from the GitHub API · last run <b>30 Dec 2026, 04:57</b> Tehran time</sub>
 <!-- /LIVE:UPDATED -->
 </p>
 

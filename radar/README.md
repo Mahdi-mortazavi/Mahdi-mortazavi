@@ -23,61 +23,61 @@ The GitHub repositories worth knowing about right now, rebuilt every six hours: 
 
 <sub>Straight from GitHub Trending, filtered for readable, on-topic projects.</sub>
 
-- **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** <sub>· ★ 12,939 · +2,028 today · Python</sub><br/>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** <sub>· ★ 30,314 · +2,514 today · Python</sub><br/>Autonomous Hacking Agent for Red Team
-- **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** <sub>· ★ 7,724 · +222 today · TypeScript</sub><br/>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU.…
-- **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)** <sub>· ★ 96,643 · +273 today · Go</sub><br/>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
-- **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** <sub>· ★ 130,194 · +1,682 today · Python</sub><br/>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, ze…
-- **[mattpocock/skills](https://github.com/mattpocock/skills)** <sub>· ★ 360,730 · +1,073 today · Shell</sub><br/>Skills for Real Engineers. Straight from my .agents directory.
-- **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** <sub>· ★ 132,971 · +528 today · Rust</sub><br/>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-- **[HeyPuter/everything](https://github.com/HeyPuter/everything)** <sub>· ★ 17,394 · +865 today · JavaScript</sub><br/>We&apos;re rebuilding and open-sourcing the world’s software from scratch.
+- **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** <sub>· ★ 13,083 · +2,086 today · Python</sub><br/>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** <sub>· ★ 30,435 · +2,508 today · Python</sub><br/>Autonomous Hacking Agent for Red Team
+- **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** <sub>· ★ 7,849 · +295 today · TypeScript</sub><br/>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU.…
+- **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)** <sub>· ★ 96,689 · +280 today · Go</sub><br/>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
+- **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** <sub>· ★ 130,301 · +1,676 today · Python</sub><br/>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, ze…
+- **[mattpocock/skills](https://github.com/mattpocock/skills)** <sub>· ★ 360,845 · +1,134 today · Shell</sub><br/>Skills for Real Engineers. Straight from my .agents directory.
+- **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** <sub>· ★ 133,047 · +561 today · Rust</sub><br/>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+- **[HeyPuter/everything](https://github.com/HeyPuter/everything)** <sub>· ★ 17,557 · +692 today · JavaScript</sub><br/>We&apos;re rebuilding and open-sourcing the world’s software from scratch.
 
 ## Breakout on GitHub this month
 
 <sub>The most-starred repositories created in the last 30 days, in any field.</sub>
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** <sub>· ★ 47,006 · Python</sub><br/>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** <sub>· ★ 41,875 · Rust</sub><br/>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** <sub>· ★ 26,100</sub><br/>MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restricti…
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** <sub>· ★ 23,332 · C++</sub><br/>Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** <sub>· ★ 23,129 · C</sub><br/>A stupidly fast language for building anything.
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** <sub>· ★ 19,933 · C</sub><br/>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN.
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** <sub>· ★ 12,348 · C</sub><br/>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP…
-- **[fursonek/smooth](https://github.com/fursonek/smooth)** <sub>· ★ 11,994 · Rust</sub><br/>A bar, home panel, Start and window switcher for Windows 11, written in Rust
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** <sub>· ★ 47,048 · Python</sub><br/>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** <sub>· ★ 41,910 · Rust</sub><br/>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** <sub>· ★ 26,116</sub><br/>MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restricti…
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** <sub>· ★ 23,486 · C</sub><br/>A stupidly fast language for building anything.
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** <sub>· ★ 23,383 · C++</sub><br/>Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** <sub>· ★ 19,994 · C</sub><br/>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN.
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** <sub>· ★ 12,354 · C</sub><br/>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP…
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** <sub>· ★ 12,078 · Rust</sub><br/>A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
 ## Rising in my fields
 
 <sub>New repositories from the last 45 days, by stars, in the topics I work in.</sub>
 
-- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** <sub>· ★ 15,181 · ai-agents · Python</sub><br/>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bas…
-- **[PopostAI/popost](https://github.com/PopostAI/popost)** <sub>· ★ 13,235 · ai-agents · TypeScript</sub><br/>Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable …
-- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** <sub>· ★ 8,540 · mcp · Rust</sub><br/>Find what&apos;s slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin…
-- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** <sub>· ★ 7,079 · mcp · Rust</sub><br/>Native Rust alternative to OpenAI Skydive (&lt;= 25 MiB) for Linux, macOS &amp; Windows. &lt;6 ms capture, MCP for coding agents, instant t…
-- **[qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)** <sub>· ★ 3,894 · tauri · TypeScript</sub><br/>KuroCat (kurocat.org) — Free open-source 3D/2D desktop typing cat &amp; AI coding companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Lin…
-- **[TargetZero1/paperbat](https://github.com/TargetZero1/paperbat)** <sub>· ★ 1,421 · tauri · Rust</sub><br/>Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.
-- **[ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss)** <sub>· ★ 937 · cloudflare-workers · TypeScript</sub><br/>SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.
+- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** <sub>· ★ 15,198 · ai-agents · Python</sub><br/>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bas…
+- **[PopostAI/popost](https://github.com/PopostAI/popost)** <sub>· ★ 13,262 · ai-agents · TypeScript</sub><br/>Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable …
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** <sub>· ★ 8,548 · mcp · Rust</sub><br/>Find what&apos;s slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin…
+- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** <sub>· ★ 7,087 · mcp · Rust</sub><br/>Native Rust alternative to OpenAI Skydive (&lt;= 25 MiB) for Linux, macOS &amp; Windows. &lt;6 ms capture, MCP for coding agents, instant t…
+- **[qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)** <sub>· ★ 3,897 · tauri · TypeScript</sub><br/>KuroCat (kurocat.org) — Free open-source 3D/2D desktop typing cat &amp; AI coding companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Lin…
+- **[TargetZero1/paperbat](https://github.com/TargetZero1/paperbat)** <sub>· ★ 1,423 · tauri · Rust</sub><br/>Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.
+- **[ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss)** <sub>· ★ 936 · cloudflare-workers · TypeScript</sub><br/>SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.
 - **[A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder)** <sub>· ★ 917 · cloudflare-workers · TypeScript</sub><br/>Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments &amp; A7s Analy…
 
 ## Essentials in my stack
 
 <sub>The most-starred projects in the technologies I use that shipped changes in the last month.</sub>
 
-- **[flutter/flutter](https://github.com/flutter/flutter)** <sub>· ★ 181,907 · flutter</sub><br/>Flutter makes it easy and fast to build beautiful apps for mobile and beyond
-- **[JetBrains/kotlin](https://github.com/JetBrains/kotlin)** <sub>· ★ 53,708 · kotlin</sub><br/>The Kotlin Programming Language.
-- **[morluto/rea](https://github.com/morluto/rea)** <sub>· ★ 515,580 · rust</sub><br/>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
-- **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** <sub>· ★ 165,012 · tauri</sub><br/>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** <sub>· ★ 331,714 · mcp</sub><br/>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Cod…
-- **[MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui)** <sub>· ★ 52,386 · wireguard</sub><br/>Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)
-- **[honojs/hono](https://github.com/honojs/hono)** <sub>· ★ 33,714 · cloudflare-workers</sub><br/>Web framework built on Web Standards
+- **[flutter/flutter](https://github.com/flutter/flutter)** <sub>· ★ 181,911 · flutter</sub><br/>Flutter makes it easy and fast to build beautiful apps for mobile and beyond
+- **[JetBrains/kotlin](https://github.com/JetBrains/kotlin)** <sub>· ★ 53,709 · kotlin</sub><br/>The Kotlin Programming Language.
+- **[morluto/rea](https://github.com/morluto/rea)** <sub>· ★ 515,690 · rust</sub><br/>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
+- **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** <sub>· ★ 165,032 · tauri</sub><br/>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** <sub>· ★ 331,757 · mcp</sub><br/>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Cod…
+- **[MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui)** <sub>· ★ 52,387 · wireguard</sub><br/>Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)
+- **[honojs/hono](https://github.com/honojs/hono)** <sub>· ★ 33,716 · cloudflare-workers</sub><br/>Web framework built on Web Standards
 
 ## Recently starred
 
 <sub>Projects I found worth a star.</sub>
 
 - **[CluvexStudio/Aether](https://github.com/CluvexStudio/Aether)** <sub>· ★ 2,737 · Rust · 16 Nov 2026</sub><br/>A Rust userspace WARP core for censored networks, built around MASQUE over HTTP/3 and HTTP/2.
-- **[tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)** <sub>· ★ 43,383 · Rust · 7 Oct 2026</sub><br/>The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
+- **[tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)** <sub>· ★ 43,385 · Rust · 7 Oct 2026</sub><br/>The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
 - **[msmahdinejad/avorythm](https://github.com/msmahdinejad/avorythm)** <sub>· ★ 105 · JavaScript · 5 Sept 2026</sub><br/>Avorythm — open-source live AI translation, dubbing, captions, and synchronized media for desktop and Chrome.
-- **[MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist)** <sub>· ★ 16,875 · Kotlin · 16 Aug 2026</sub><br/>Material Design YouTube Music client for Android, iOS and desktop
+- **[MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist)** <sub>· ★ 16,880 · Kotlin · 16 Aug 2026</sub><br/>Material Design YouTube Music client for Android, iOS and desktop
 - **[WireGuard/wireguard-go](https://github.com/WireGuard/wireguard-go)** <sub>· ★ 4,669 · Go · 15 Aug 2026</sub><br/>Mirror only. Official repository is at https://git.zx2c4.com/wireguard-go
 - **[UnboundTechCo/defyxVPN](https://github.com/UnboundTechCo/defyxVPN)** <sub>· ★ 1,040 · Dart · 7 Jul 2026</sub><br/>A modern, secure VPN application built with Flutter that provides internet freedom and privacy protection.
 
@@ -91,11 +91,11 @@ The GitHub repositories worth knowing about right now, rebuilt every six hours: 
 
 <sub>GitHub repositories posted to Hacker News in the last 7 days that got traction.</sub>
 
-- **[LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check)** <sub>· 1,125 points · <a href="https://news.ycombinator.com/item?id=51093851">382 comments</a></sub><br/>Check if Claude Desktop&apos;s hidden device check ran on your computer
-- **[fournarin/claymation](https://github.com/fournarin/claymation)** <sub>· 951 points · <a href="https://news.ycombinator.com/item?id=51090336">156 comments</a></sub><br/>Claymation with Three.js
+- **[LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check)** <sub>· 1,127 points · <a href="https://news.ycombinator.com/item?id=51093851">383 comments</a></sub><br/>Check if Claude Desktop&apos;s hidden device check ran on your computer
+- **[fournarin/claymation](https://github.com/fournarin/claymation)** <sub>· 951 points · <a href="https://news.ycombinator.com/item?id=51090336">157 comments</a></sub><br/>Claymation with Three.js
 - **[minimaxir/hacker-news-undocumented](https://github.com/minimaxir/hacker-news-undocumented)** <sub>· 616 points · <a href="https://news.ycombinator.com/item?id=51022690">172 comments</a></sub><br/>Undocumented Hacker News Features
 - **[openai/codex](https://github.com/openai/codex)** <sub>· 529 points · <a href="https://news.ycombinator.com/item?id=51042083">234 comments</a></sub><br/>OpenAI Codex now refuses to compose original music via MIDI, notation, and code
-- **[simeronAI/marlin](https://github.com/simeronAI/marlin)** <sub>· 415 points · <a href="https://news.ycombinator.com/item?id=51105330">110 comments</a></sub><br/>Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
+- **[simeronAI/marlin](https://github.com/simeronAI/marlin)** <sub>· 445 points · <a href="https://news.ycombinator.com/item?id=51105330">115 comments</a></sub><br/>Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
 - **[utmapp/UTM](https://github.com/utmapp/UTM)** <sub>· 367 points · <a href="https://news.ycombinator.com/item?id=51018472">49 comments</a></sub><br/>UTM 5 brings snapshots and disposable VMs to Apple Virtualization
 
 <sub>Topics and keywords are set in <code>.github/scripts/profile.config.mjs</code>. The links are picked by a script, not endorsed one by one.</sub>
