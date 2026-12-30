@@ -24,12 +24,12 @@ The GitHub repositories worth knowing about right now, rebuilt every three hours
 
 <sub>Straight from GitHub Trending, filtered for readable, on-topic projects.</sub>
 
-- **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** <sub>13,196 stars, +2,086 today, Python</sub><br/>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** <sub>30,515 stars, +2,508 today, Python</sub><br/>Autonomous Hacking Agent for Red Team
+- **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** <sub>13,202 stars, +2,086 today, Python</sub><br/>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** <sub>30,517 stars, +2,508 today, Python</sub><br/>Autonomous Hacking Agent for Red Team
 - **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** <sub>7,916 stars, +295 today, TypeScript</sub><br/>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU.…
 - **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)** <sub>96,719 stars, +280 today, Go</sub><br/>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
-- **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** <sub>130,377 stars, +1,676 today, Python</sub><br/>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, ze…
-- **[mattpocock/skills](https://github.com/mattpocock/skills)** <sub>360,915 stars, +1,134 today, Shell</sub><br/>Skills for Real Engineers. Straight from my .agents directory.
+- **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** <sub>130,378 stars, +1,676 today, Python</sub><br/>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, ze…
+- **[mattpocock/skills](https://github.com/mattpocock/skills)** <sub>360,917 stars, +1,134 today, Shell</sub><br/>Skills for Real Engineers. Straight from my .agents directory.
 - **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** <sub>133,087 stars, +561 today, Rust</sub><br/>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 - **[HeyPuter/everything](https://github.com/HeyPuter/everything)** <sub>17,629 stars, +692 today, JavaScript</sub><br/>We&apos;re rebuilding and open-sourcing the world’s software from scratch.
 
@@ -39,22 +39,22 @@ The GitHub repositories worth knowing about right now, rebuilt every three hours
 
 - **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** <sub>47,072 stars, Python</sub><br/>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** <sub>41,941 stars, Rust</sub><br/>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** <sub>26,121 stars</sub><br/>MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restricti…
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** <sub>23,669 stars, C</sub><br/>A stupidly fast language for building anything.
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** <sub>26,122 stars</sub><br/>MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restricti…
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** <sub>23,675 stars, C</sub><br/>A stupidly fast language for building anything.
 - **[tiann/iDroid](https://github.com/tiann/iDroid)** <sub>23,422 stars, C++</sub><br/>Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** <sub>20,018 stars, C</sub><br/>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN.
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** <sub>20,019 stars, C</sub><br/>The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN.
 - **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** <sub>12,354 stars, C</sub><br/>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP…
-- **[fursonek/smooth](https://github.com/fursonek/smooth)** <sub>12,113 stars, Rust</sub><br/>A bar, home panel, Start and window switcher for Windows 11, written in Rust
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** <sub>12,115 stars, Rust</sub><br/>A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
 ## Rising in my fields
 
 <sub>New repositories from the last 45 days, by stars, in the topics I work in.</sub>
 
-- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** <sub>15,202 stars, ai-agents, Python</sub><br/>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bas…
-- **[PopostAI/popost](https://github.com/PopostAI/popost)** <sub>13,286 stars, ai-agents, TypeScript</sub><br/>Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable …
-- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** <sub>8,554 stars, mcp, Rust</sub><br/>Find what&apos;s slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin…
+- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** <sub>15,203 stars, ai-agents, Python</sub><br/>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bas…
+- **[PopostAI/popost](https://github.com/PopostAI/popost)** <sub>13,285 stars, ai-agents, TypeScript</sub><br/>Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable …
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** <sub>8,555 stars, mcp, Rust</sub><br/>Find what&apos;s slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin…
 - **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** <sub>7,100 stars, mcp, Rust</sub><br/>Native Rust alternative to OpenAI Skydive (&lt;= 25 MiB) for Linux, macOS &amp; Windows. &lt;6 ms capture, MCP for coding agents, instant t…
-- **[qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)** <sub>3,897 stars, tauri, TypeScript</sub><br/>KuroCat (kurocat.org) — Free open-source 3D/2D desktop typing cat &amp; AI coding companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Lin…
+- **[qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)** <sub>3,898 stars, tauri, TypeScript</sub><br/>KuroCat (kurocat.org) — Free open-source 3D/2D desktop typing cat &amp; AI coding companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Lin…
 - **[TargetZero1/paperbat](https://github.com/TargetZero1/paperbat)** <sub>1,426 stars, tauri, Rust</sub><br/>Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.
 - **[ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss)** <sub>936 stars, cloudflare-workers, TypeScript</sub><br/>SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.
 - **[A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder)** <sub>918 stars, cloudflare-workers, TypeScript</sub><br/>Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments &amp; A7s Analy…
@@ -65,9 +65,9 @@ The GitHub repositories worth knowing about right now, rebuilt every three hours
 
 - **[flutter/flutter](https://github.com/flutter/flutter)** <sub>181,911 stars, flutter</sub><br/>Flutter makes it easy and fast to build beautiful apps for mobile and beyond
 - **[JetBrains/kotlin](https://github.com/JetBrains/kotlin)** <sub>53,709 stars, kotlin</sub><br/>The Kotlin Programming Language.
-- **[morluto/rea](https://github.com/morluto/rea)** <sub>515,752 stars, rust</sub><br/>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
+- **[morluto/rea](https://github.com/morluto/rea)** <sub>515,755 stars, rust</sub><br/>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 - **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** <sub>165,050 stars, tauri</sub><br/>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
-- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** <sub>331,772 stars, mcp</sub><br/>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Cod…
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** <sub>331,775 stars, mcp</sub><br/>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Cod…
 - **[MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui)** <sub>52,388 stars, wireguard</sub><br/>Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)
 - **[honojs/hono](https://github.com/honojs/hono)** <sub>33,717 stars, cloudflare-workers</sub><br/>Web framework built on Web Standards
 

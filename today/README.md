@@ -13,7 +13,7 @@
 
 # Today, Wednesday 30 December
 
-My own dashboard, in public. It rebuilds itself every three hours, last at 05:47 in Isfahan.
+My own dashboard, in public. It rebuilds itself every three hours, last at 05:49 in Isfahan.
 
 <picture>
   <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/board.svg" />
@@ -22,7 +22,7 @@ My own dashboard, in public. It rebuilds itself every three hours, last at 05:47
 
 ## Do this first
 
-Answer [feat:](https://github.com/Mahdi-mortazavi/purify/issues/14). iliyamo has been waiting 123 days.
+Answer [feat:](https://github.com/Mahdi-mortazavi/purify/issues/14) in purify. iliyamo has been waiting 123 days.
 
 ## The numbers
 
@@ -33,7 +33,7 @@ Answer [feat:](https://github.com/Mahdi-mortazavi/purify/issues/14). iliyamo has
 | **Followers** | 73 | 0 | +5 | +9 |
 | **Releases** | 65 | not yet | not yet | not yet |
 
-I made 474 contributions in the last seven days, 103% more than the seven before. The current run is 10 days long.
+I made 475 contributions in the last seven days, 103% more than the seven before. The current run is 10 days long.
 
 ## What is coming
 
