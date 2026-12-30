@@ -434,7 +434,7 @@ function todayMd(t) {
   return [
     s ? `**Shipped last:** [${esc(s.name)} ${esc(s.tag)}](${s.url}), ${day(s.at)}.${s.note ? ` ${s.note}` : ''}` : '',
     g ? `**Next milestone:** ${nf(g.next)} ${g.name}, around ${t.on(g.at)} at the current pace.` : '',
-    t.find ? `**Worth a look today:** [${esc(t.find.repo)}](${t.find.url})${t.find.desc ? `, ${esc((t.find.desc.length > 120 ? `${t.find.desc.slice(0, 120).replace(/\s\S*$/, '')}…` : t.find.desc).replace(/[.\s]+$/, ''))}` : ''}.` : '',
+    t.find ? `**Worth a look today:** [${esc(t.find.repo)}](${t.find.url})${t.find.desc ? `, ${esc((t.find.desc.length > 120 ? `${t.find.desc.slice(0, 120).replace(/\s\S*$/, '')}…` : t.find.desc).replace(/[.\s]+$/, ''))}` : ''}${t.find.desc?.length > 120 ? '' : '.'}` : '',
   ].filter(Boolean).join('<br/>\n');
 }
 
@@ -442,7 +442,7 @@ function todayPage(t) {
   const n = x => (x == null ? 'not yet' : x.by > 0 ? `+${nf(x.by)}` : nf(x.by)), item = x => `- **[${esc(x.title).slice(0, 90)}](${x.html_url})** in ${esc(x.repo)}, ${t.age(x) ? `${t.age(x)} day${t.age(x) === 1 ? '' : 's'} old` : 'new today'}`;
   const list = (title, lead, rows, fold) => (!rows.length ? '' : fold ? `\n<details>\n<summary><b>${title} (${rows.length})</b></summary>\n\n${lead}\n\n${rows.slice(0, 20).map(item).join('\n')}\n\n</details>\n` : `\n### ${title} (${rows.length})\n\n${lead}\n\n${rows.slice(0, 12).map(item).join('\n')}\n`);
   const first = t.failing.length ? `Fix the failing build in ${t.failing[0].name}: [${esc(t.failing[0].run)}](${t.failing[0].url}).`
-    : t.unanswered.length ? `Answer [${esc(t.unanswered[0].title).slice(0, 90)}](${t.unanswered[0].html_url}). ${esc(t.unanswered[0].user.login)} ${t.age(t.unanswered[0]) ? `has been waiting ${t.age(t.unanswered[0])} days` : 'wrote today'}.`
+    : t.unanswered.length ? `Answer [${esc(t.unanswered[0].title).slice(0, 90)}](${t.unanswered[0].html_url}) in ${esc(t.unanswered[0].repo)}. ${esc(t.unanswered[0].user.login)} ${t.age(t.unanswered[0]) ? `has been waiting ${t.age(t.unanswered[0])} days` : 'wrote today'}.`
       : t.prs.length ? `Finish [${esc(t.prs.at(-1).title).slice(0, 90)}](${t.prs.at(-1).html_url}).` : 'Nothing is waiting. Build something new.';
   const cmp = t.before ? Math.round((t.week / t.before - 1) * 100) : null;
   return `<!-- LIVE:NAV -->\n<!-- /LIVE:NAV -->
