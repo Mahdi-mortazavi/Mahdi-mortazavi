@@ -3,17 +3,16 @@
 
   Everything between LIVE:X markers is rewritten by .github/workflows.
   What the page says:   .github/scripts/profile.config.mjs
-  How it looks:         .github/scripts/lib-dots.mjs, lib-type.mjs
-  The game:             .github/scripts/arena.mjs, lib-arena.mjs
+  How it looks:         .github/scripts/lib-film.mjs, lib-day.mjs, lib-dots.mjs, lib-sky.mjs
   Images are not crawled, so names and facts stay below as real text.
 -->
 
 <a href="https://mahdi-mortazavi.github.io">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hero-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hero-still-w.svg" />
-  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hero.svg" />
-  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hero-w.svg" width="100%" alt="Mahdi Mortazavi, CTO and product engineer. Every day of his year is one dot, and the dots turn into his name and his products." />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/film-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/film-still-w.svg" />
+  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/film.svg" />
+  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/film-w.svg" width="100%" alt="A short film: what one person can ship in a year. Contributions, releases, downloads, relay, Zista Health and Senagh, drawn in 3D points from live data. By Mahdi Mortazavi, CTO and product engineer." />
 </picture>
 </a>
 
@@ -22,7 +21,7 @@
 I'm a CTO, product engineer and full-stack developer from Isfahan, Iran. I lead engineering and product at **[Senagh](https://senagh.ir)**, an AI-agent assistant for real-estate agents, and I'm co-founder and CTO of **Zista Health**, an AI-powered remote patient monitoring platform. In the open, I build tools for Android, Windows, the web and AI agents, in English and Persian.
 
 <!-- LIVE:PROOF -->
-**429** stars, **19,912** downloads, **65** releases and **2,822** contributions in the last year, counted from the GitHub API on every rebuild.
+**429** stars, **19,846** downloads, **65** releases and **2,804** contributions in the last year, counted from the GitHub API on every rebuild.
 <!-- /LIVE:PROOF -->
 
 <p align="center">
@@ -33,41 +32,26 @@ I'm a CTO, product engineer and full-stack developer from Isfahan, Iran. I lead 
 <a href="https://mahdi-mortazavi.github.io"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-hub.svg" height="44" alt="Mahdi Mortazavi's portfolio" /></a>
 </p>
 
-## Overrun, the README edition
+## Today
 
-**One ship, and everyone who visits this page flies it.** Drones take one step toward you after every move. Make two of them collide and they both go down.
-
-<!-- LIVE:ARENA -->
+<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/today#readme">
 <picture>
-  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/board-4.svg" />
-  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/board-4-w.svg" width="100%" alt="The arena: wave 1, 6 drones left, 0 down in this run" />
+  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/board.svg" />
+  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/board-w.svg" width="100%" alt="A departures board: what happened this week, then which milestones come next" />
 </picture>
+</a>
 
-<p align="center">
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20up-left"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-up-left.svg" height="58" alt="Move up and left" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20up"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-up.svg" height="58" alt="Move up" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20up-right"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-up-right.svg" height="58" alt="Move up and right" /></a>
-<br/>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20left"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-left.svg" height="58" alt="Move left" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20stay"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-stay.svg" height="58" alt="Hold position" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20right"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-right.svg" height="58" alt="Move right" /></a>
-<br/>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20down-left"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-down-left.svg" height="58" alt="Move down and left" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20down"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-down.svg" height="58" alt="Move down" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20down-right"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-down-right.svg" height="58" alt="Move down and right" /></a>
-<br/>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20pulse"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-pulse.svg" height="58" alt="Fire the pulse" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=arena.yml&title=arena%3A%20jump"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/arena/key-jump.svg" height="58" alt="Jump somewhere random" /></a>
-</p>
+<!-- LIVE:TODAY -->
+**Shipped last:** [relay v2.15.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.15.1), 29 Dec 2026. What a tester found in 2.15.0. Update both the phone and the PC.<br/>
+**Next milestone:** 70 releases, around 15 Jan at the current pace.<br/>
+**Worth a look today:** [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge), Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the….
+<!-- /LIVE:TODAY -->
 
-Last move: <a href="https://github.com/Mahdi-mortazavi">Mahdi-mortazavi</a> played **jump**.
-<!-- /LIVE:ARENA -->
-
-Press a key, then **Create** on the page that opens. Your move plays in about a minute, and the issue closes itself. The real game has eight players and sound: [play Overrun in your browser](https://overrun.mahdi-mortazavi-135.workers.dev/landing).
+The [today page](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/today#readme) has the rest: the numbers against yesterday, what is waiting on me, and what to do first.
 
 ## Things you can install today
 
-Tap a band to open it.
+From dawn to night. Tap one to open it.
 
 <!-- LIVE:PROJECTS -->
 <details open>
@@ -222,16 +206,65 @@ Tap a band to open it.
 
 <!-- /LIVE:PROJECTS -->
 
-## Where to next
+## My hours
 
-<!-- LIVE:DOORS -->
-<p align="center">
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/hire#readme"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/door-hire.svg" width="49%" alt="Hire me. A ten-minute review" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/build#readme"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/door-build.svg" width="49%" alt="Build with me. How an engagement runs" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/work#readme"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/door-work.svg" width="49%" alt="Case studies. Three products, up close" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/radar#readme"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/door-radar.svg" width="49%" alt="Radar. What to watch today" /></a>
-</p>
-<!-- /LIVE:DOORS -->
+<picture>
+  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hours.svg" />
+  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/hours-w.svg" width="100%" alt="My commits by hour of the day in Tehran time, as a mountain range the sun crosses" />
+</picture>
+
+## Why are you here?
+
+<!-- LIVE:VISITORS -->
+<details>
+<summary><picture>
+  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/v-hire.svg" />
+  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/v-hire-w.svg" width="96%" alt="I want to hire you" />
+</picture></summary>
+
+<br/>
+
+I work remotely at UTC+3:30, with a full working day of overlap with Europe, as a senior full-stack or product engineer or as a technical lead.
+
+- **In one minute:** the [CV](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/blob/main/assets/Mahdi-Mortazavi-CV.pdf).
+- **In ten minutes:** the [hiring page](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/hire#readme), built to help you evaluate me quickly.
+- **In depth:** three [case studies](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/work#readme) with the decisions and what is still not done.
+
+</details>
+
+<details>
+<summary><picture>
+  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/v-build.svg" />
+  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/v-build-w.svg" width="96%" alt="I have a product to build" />
+</picture></summary>
+
+<br/>
+
+I take contract builds: AI agents, mobile apps, desktop tools, web apps, and the design that goes with them. If you need a technical co-founder, I'm already CTO of two products, so I know what the job takes.
+
+- [How an engagement runs](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/build#readme), step by step.
+- [Start a project](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=project.yml) in a short public form, or write on [Telegram](https://t.me/Mahdi_mortazavi1) if it is confidential.
+
+</details>
+
+<details>
+<summary><picture>
+  <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/v-code.svg" />
+  <img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/v-code-w.svg" width="96%" alt="I write code too" />
+</picture></summary>
+
+<br/>
+
+Everything above is open source, with its history in public.
+
+- [Radar](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/radar#readme): what is trending, breaking out and rising on GitHub, rebuilt all day.
+- [Ship log](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/log#readme): every release I have published.
+- This page is code as well: the film is real 3D, projected to SVG by [one script](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/blob/main/.github/scripts/lib-film.mjs), with no libraries.
+- [Ask me anything](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=question.yml). I answer in public.
+
+</details>
+
+<!-- /LIVE:VISITORS -->
 
 ## Experience
 
@@ -246,18 +279,6 @@ Tap a band to open it.
 
 **What I build with.** AI and agents: LLM agents, MCP servers, Python, TypeScript. Mobile and desktop: Flutter, Kotlin, Jetpack Compose, Rust, Tauri, .NET, WinUI 3. Web and edge: React, Astro, Node.js, NestJS, Cloudflare Workers, Supabase.
 
-## Latest releases
-
-<!-- LIVE:SHIPPING -->
-- **[relay v2.15.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.15.1)**, 29 Dec 2026
-- **[relay v2.15.0](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.15.0)**, 29 Dec 2026
-- **[relay v2.14.2](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.2)**, 29 Dec 2026
-- **[relay v2.14.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.1)**, 28 Dec 2026
-- **[relay v2.14.0](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0)**, 28 Dec 2026
-<!-- /LIVE:SHIPPING -->
-
-The [ship log](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/log#readme) has every release I have published.
-
 ## Take a seat
 
 <a href="https://github.com/Mahdi-mortazavi">
@@ -267,18 +288,7 @@ The [ship log](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/log#
 </picture>
 </a>
 
-Follow me on GitHub and your avatar takes the ringed seat the next time this page rebuilds, within six hours.
-
-## Work with me
-
-I'm most useful where the problem is still messy and the shape of the answer is not decided yet: as a senior engineer or technical lead, on a contract build, or as a technical co-founder. I work at UTC+3:30, with a full working day of overlap with Europe.
-
-<p align="center">
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=project.yml"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-hire.svg" height="44" alt="Start a project with Mahdi Mortazavi" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=question.yml"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-ask.svg" height="44" alt="Ask Mahdi Mortazavi a question" /></a>
-</p>
-
-Both buttons open a short public form here. For anything confidential, use email or Telegram.
+Follow me on GitHub and your avatar takes the ringed seat the next time this page rebuilds, within three hours.
 
 <!-- LIVE:AMA -->
 
@@ -330,5 +340,5 @@ All of them are free and open source. Each repository carries its own licence fi
 </p>
 
 <!-- LIVE:UPDATED -->
-<sub>This page rebuilds itself every six hours. Last run: 30 Dec 2026, 05:24 in Tehran.</sub>
+<sub>This page rebuilds itself every three hours. Last run: 30 Dec 2026, 05:46 in Tehran.</sub>
 <!-- /LIVE:UPDATED -->

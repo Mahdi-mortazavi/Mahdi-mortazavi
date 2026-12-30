@@ -1,6 +1,7 @@
 <!-- LIVE:NAV -->
 <p align="center">
 <a href="https://github.com/Mahdi-mortazavi"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/tab-home.svg" height="31" alt="Overview" /></a>
+<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/today#readme"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/tab-today.svg" height="31" alt="Today" /></a>
 <a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/work#readme"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/tab-work.svg" height="31" alt="Case studies" /></a>
 <a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/log#readme"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/tab-log.svg" height="31" alt="Ship log" /></a>
 <a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/radar#readme"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/tab-radar.svg" height="31" alt="Radar" /></a>
