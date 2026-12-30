@@ -6,12 +6,10 @@
  * Self-hosted on purpose: no third-party card service can break this profile.
  */
 import { writeFile, readFile, mkdir } from 'node:fs/promises';
-import { esc, tehran, nf } from './lib-theme.mjs';
-import { hero, project, journey, button, stack, growth, footer, signature } from './lib-cards.mjs';
-import { tab, velocity, wall, diagram } from './lib-more.mjs';
-import { ticker, radarCard } from './lib-live.mjs';
-import { wall as kashi } from '../../kashi/kashi.mjs';
-import { display } from './lib-font.mjs';
+import { esc, nf, HUE } from './lib-type.mjs';
+import { hero, project, button, wall, door } from './lib-dots.mjs';
+import { tab, velocity, diagram, radarCard } from './lib-pages.mjs';
+import { GLYPH } from './lib-icons.mjs';
 import CFG from './profile.config.mjs';
 
 const USER = CFG.user;
@@ -301,8 +299,8 @@ async function collect() {
   starEvents.sort();
 
   // Open issues on the profile repo power the public Q&A.
-  const issues = ((await gh(`/repos/${USER}/${USER}/issues?state=open&per_page=10`)) ?? [])
-    .filter(i => !i.pull_request);
+  const issues = ((await gh(`/repos/${USER}/${USER}/issues?state=open&per_page=50`)) ?? [])
+    .filter(i => !i.pull_request && !/^arena:/i.test(i.title));
 
   // Daily snapshot history — always available, accumulates a real curve.
   const today = new Date().toISOString().slice(0, 10);
@@ -361,69 +359,50 @@ const day = iso => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'sh
 function proofMd(d) {
   const bits = [
     `**${nf(d.stars)}** stars`,
-    `**${nf(d.forks)}** forks`,
-    d.downloads ? `**${nf(d.downloads)}+** downloads` : null,
-    d.releases ? `**${nf(d.releases)}** releases shipped` : null,
+    d.downloads ? `**${nf(d.downloads)}** downloads` : null,
+    d.releases ? `**${nf(d.releases)}** releases` : null,
     d.cal?.totalContributions ? `**${nf(d.cal.totalContributions)}** contributions in the last year` : null,
   ].filter(Boolean);
-  return `<sub>${bits.join(' &nbsp;·&nbsp; ')}</sub>`;
+  return `${bits.slice(0, -1).join(', ')} and ${bits.at(-1)}, counted from the GitHub API on every rebuild.`;
 }
 
+// Each band is a real <summary>, so a tap opens the product in place.
 function projectsMd(d) {
-  const one = f => {
-    const { p, r } = f;
-    // Stars and downloads are on the card; the caption carries what a search
-    // engine should read, which it cannot get from an image.
+  return d.featured.map((f, i) => {
+    const { p, r } = f, slug = p.repo.toLowerCase();
     const links = [
-      `<b><a href="${r.html_url}">${esc(p.name)}</a></b>: ${esc(p.seo ?? p.tagline)}`,
-      r.homepage ? `<a href="${r.homepage}"><b>Try it</b></a>` : null,
-      f.release ? `<a href="${r.html_url}/releases/latest">Get ${esc(f.release)}</a>` : null,
-    ].filter(Boolean).join(' &nbsp;·&nbsp; ');
-    const inside = p.points?.length ? `
-<details>
-<summary>How ${esc(p.name)} is built</summary>
-
-${p.points.map(x => `- ${esc(x)}`).join('\n')}
-
-</details>
-` : '';
-    return `<a href="${r.html_url}">
-${pic(`p-${p.repo.toLowerCase()}`, `${p.name} — ${p.tagline}`)}
-</a>
-
-<p>${links}</p>
-${inside}`;
-  };
-  const head = d.featured.slice(0, CFG.lead).map(one).join('\n');
-  const rest = d.featured.slice(CFG.lead);
-  if (!rest.length) return head;
-  // The fold keeps the page short on a phone; the text is still in the HTML.
-  return `${head}
-<details>
-<summary><b>${rest.length} more shipped projects</b> &nbsp;·&nbsp; <sub>${rest.map(f => esc(f.p.name)).join(' · ')}</sub></summary>
+      r.homepage ? `<a href="${r.homepage}"><b>${p.verb ?? 'Try it'}</b></a>` : null,
+      f.release ? `<a href="${r.html_url}/releases/latest"><b>Download ${esc(f.release)}</b></a>` : null,
+      `<a href="${r.html_url}"><b>Read the code</b></a>`,
+    ].filter(Boolean).join(' &nbsp;&nbsp;&nbsp; ');
+    const shot = p.shot ? `<a href="${r.homepage || r.html_url}"><img src="https://raw.githubusercontent.com/${USER}/${USER}/main/assets/screens/${p.shot}" align="right" width="${p.shotWidth ?? 150}" alt="${esc(p.name)} on screen" /></a>\n\n` : '';
+    return `<details${i === 0 ? ' open' : ''}>
+<summary><picture>
+  <source media="(max-width: 699px)" srcset="${RAW}/p-${slug}.svg" />
+  <img src="${RAW}/p-${slug}-w.svg" width="96%" alt="${esc(p.name)}, ${esc(p.seo)}" />
+</picture></summary>
 
 <br/>
 
-${rest.map(one).join('\n')}
+${shot}**[${esc(p.name)}](${r.html_url})** is ${esc(p.seo)}. ${esc(p.tagline)}
+
+${p.points.map(x => `- ${esc(x)}`).join('\n')}
+
+${links}
+
+<br clear="all"/>
+
 </details>
 `;
+  }).join('\n');
 }
 
 function shippingMd(d) {
-  if (d.shipped?.length) {
-    return d.shipped.map(s =>
-      `- **[${esc(s.name)} ${esc(s.tag)}](${s.url})** <sub>· released ${day(s.at)}</sub>`).join('\n');
-  }
-  const recent = [...d.featured].sort((a, b) => new Date(b.r.pushed_at) - new Date(a.r.pushed_at)).slice(0, 4);
-  return recent.map(f =>
-    `- **[${esc(f.p.name)}](${f.r.html_url})**${f.release ? ` · \`${esc(f.release)}\`` : ''} <sub>· updated ${ago(f.r.pushed_at)}</sub>`).join('\n');
+  return (d.shipped ?? []).map(s => `- **[${esc(s.name)} ${esc(s.tag)}](${s.url})**, ${day(s.at)}`).join('\n');
 }
 
 function amaMd(d) {
-  if (!d.issues.length) return '';
-  return d.issues.slice(0, 5).map(i =>
-    `- **[${esc(i.title).slice(0, 80)}](${i.html_url})** <sub>· @${i.user.login} · ${i.comments} replies</sub>`
-  ).join('\n');
+  return d.issues.slice(0, 5).map(i => `- **[${esc(i.title).slice(0, 80)}](${i.html_url})**, asked by @${i.user.login}, ${i.comments} replies`).join('\n');
 }
 
 function replaceSection(md, key, body) {
@@ -433,29 +412,25 @@ function replaceSection(md, key, body) {
 }
 
 /* ────────────────────────────── main ────────────────────────────── */
-const t = tehran();
-console.log(`Tehran ${t.time} · mood=${t.mood.id}`);
+const now = new Date(), clock = o => new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Tehran', ...o }).format(now);
+const t = { date: clock({ day: 'numeric', month: 'short', year: 'numeric' }), time: clock({ hour: '2-digit', minute: '2-digit', hour12: false }) };
 const d = await collect();
 d.cfg = CFG;
-console.log(`data: ${d.repos.length} repos · ${d.stars}★ · ${d.featured.length} featured · ${d.releases} releases · ${d.downloads} downloads · ${d.issues.length} issues`);
+console.log(`data: ${d.repos.length} repos, ${d.stars}★, ${d.featured.length} featured, ${d.releases} releases, ${d.downloads} downloads, ${d.issues.length} issues`);
 
 await mkdir(OUT, { recursive: true });
-// Every card is drawn twice: a 900-wide portrait card for phones and a
-// 1600-wide banner for desktops, picked by a media query in the README.
+// Every card is drawn twice: 780 wide for phones and 1600 wide for desktops,
+// picked by a media query in the README. A failed calendar fetch keeps the old hero.
 for (const [mode, sfx] of [['m', ''], ['w', '-w']]) {
-  await writeFile(`${OUT}/hero${sfx}.svg`, hero(d, t, mode));
-  await writeFile(`${OUT}/journey${sfx}.svg`, journey(d, t, mode));
-  await writeFile(`${OUT}/stack${sfx}.svg`, stack(d, t, mode));
-  await writeFile(`${OUT}/growth${sfx}.svg`, growth(d, t, mode));
-  await writeFile(`${OUT}/footer${sfx}.svg`, footer(t, mode));
-  await writeFile(`${OUT}/velocity${sfx}.svg`, velocity(d, t, mode));
-  await writeFile(`${OUT}/ticker${sfx}.svg`, ticker(d, t, mode));
-  await writeFile(`${OUT}/radar${sfx}.svg`, radarCard(d, t, mode));
-  await writeFile(`${OUT}/wall${sfx}.svg`, wall(d, t, mode));
-  for (const st of CFG.studies) await writeFile(`${OUT}/d-${st.id}${sfx}.svg`, diagram(st, t, mode));
-  for (const f of d.featured) {
-    await writeFile(`${OUT}/p-${f.p.repo.toLowerCase()}${sfx}.svg`, project(f.p, f.r, f.release, t, mode, f.downloads ?? 0));
-  }
+  if (d.cal) {
+    await writeFile(`${OUT}/hero${sfx}.svg`, hero(d, mode));
+    await writeFile(`${OUT}/hero-still${sfx}.svg`, hero(d, mode, true));
+  } else console.warn('  ! no calendar this run: keeping the existing hero');
+  await writeFile(`${OUT}/velocity${sfx}.svg`, velocity(d, mode));
+  await writeFile(`${OUT}/radar${sfx}.svg`, radarCard(d, mode));
+  await writeFile(`${OUT}/wall${sfx}.svg`, wall(d, mode));
+  for (const st of CFG.studies) await writeFile(`${OUT}/d-${st.id}${sfx}.svg`, diagram(st, mode));
+  for (const f of d.featured) await writeFile(`${OUT}/p-${f.p.repo.toLowerCase()}${sfx}.svg`, project(f, mode));
 }
 for (const [file, label, glyph, primary] of [
   ['btn-email', 'Email me', 'mail', true],
@@ -464,20 +439,14 @@ for (const [file, label, glyph, primary] of [
   ['btn-hub', 'Portfolio', 'globe', false],
   ['btn-hire', 'Start a project', 'brief', true],
   ['btn-ask', 'Ask me anything', 'chat', false],
-  ['btn-cv', 'Download CV', 'doc', true],
+  ['btn-cv', 'Download CV', 'doc', false],
   ['btn-follow', 'Follow on GitHub', 'plus', true],
-]) await writeFile(`${OUT}/${file}.svg`, button(label, glyph, t, primary));
-await writeFile(`${OUT}/sig.svg`, signature(CFG, t));
+]) await writeFile(`${OUT}/${file}.svg`, button(label, GLYPH[glyph], primary));
+for (const [i, x] of CFG.doors.entries()) await writeFile(`${OUT}/door-${x.id}.svg`, door(x.label, x.line, HUE[x.hue], x.mark, i));
 for (const tb of CFG.tabs) {
-  await writeFile(`${OUT}/tab-${tb.id}.svg`, tab(tb.label, false, t, tb.rtl));
-  await writeFile(`${OUT}/tab-${tb.id}-on.svg`, tab(tb.label, true, t, tb.rtl));
+  await writeFile(`${OUT}/tab-${tb.id}.svg`, tab(tb.label, false, tb.rtl));
+  await writeFile(`${OUT}/tab-${tb.id}-on.svg`, tab(tb.label, true, tb.rtl));
 }
-
-// The contribution wall. A failed fetch must not wipe one that already works.
-if (d.cal) {
-  for (const [mode, sfx] of [['m', ''], ['w', '-w']])
-    await writeFile(`${OUT}/kashi${sfx}.svg`, kashi(d.cal, { name: CFG.name, mode, title: display }));
-} else console.warn('  ! no calendar this run: keeping the existing kashi.svg');
 
 // Every page carries the same tab bar with its own tab switched on.
 const REPO = `https://github.com/${USER}/${USER}`;
@@ -489,11 +458,11 @@ if (d.log?.length) {
   let body = '', cur = '';
   for (const s of d.log) {
     if (month(s.at) !== cur) { cur = month(s.at); body += `\n### ${cur}\n\n`; }
-    body += `- **[${esc(s.name)} ${esc(s.tag)}](${s.url})** <sub>· ${day(s.at)}</sub>${s.note ? `<br/>${s.note}` : ''}\n`;
+    body += `- **[${esc(s.name)} ${esc(s.tag)}](${s.url})** <sub>${day(s.at)}</sub>${s.note ? `<br/>${s.note}` : ''}\n`;
   }
   await mkdir('log', { recursive: true });
   await writeFile('log/README.md', `<!-- LIVE:NAV -->\n<!-- /LIVE:NAV -->\n
-# Ship log · ${CFG.name}
+# Ship log
 
 Every release I have published, newest first. This page is written by a script from the GitHub releases API, so it cannot claim more than I shipped.
 
@@ -510,12 +479,12 @@ ${body}
   const sec = (title, lead, rows, f) => rows?.length ? `\n## ${title}\n\n<sub>${lead}</sub>\n\n${li(rows, f)}\n` : '';
   await mkdir('radar', { recursive: true });
   await writeFile('radar/README.md', `<!-- LIVE:NAV -->\n<!-- /LIVE:NAV -->\n
-# Radar · ${CFG.name}
+# Radar
 
 The GitHub repositories worth knowing about right now, rebuilt every six hours: what is trending today, what broke out this month, what is rising in the fields I work in, the essentials of my stack, the repositories Hacker News is upvoting, and what I starred and contributed to.
 
-${pic('radar', `Radar — what ${CFG.name} is watching now`)}
-${sec('Mentioned on Hacker News', 'Stories that link to my work.', r.mentions, x => `- **[${short(x.title, 110)}](${x.hn})** <sub>· ${nf(x.points)} points · ${day(x.at)}</sub>`)}${sec('Trending on GitHub today', 'Straight from GitHub Trending, filtered for readable, on-topic projects.', r.trending, x => `- **[${esc(x.repo)}](${x.url})** <sub>· ★ ${nf(x.stars)}${x.today ? ` · +${nf(x.today)} today` : ''}${x.lang ? ` · ${esc(x.lang)}` : ''}</sub><br/>${short(x.desc)}`)}${sec('Breakout on GitHub this month', `The most-starred repositories created in the last ${CFG.radar.breakoutDays} days, in any field.`, r.best, x => `- **[${esc(x.repo)}](${x.url})** <sub>· ★ ${nf(x.stars)}${x.lang ? ` · ${esc(x.lang)}` : ''}</sub><br/>${short(x.desc)}`)}${sec('Rising in my fields', `New repositories from the last ${CFG.radar.window} days, by stars, in the topics I work in.`, r.hot, x => `- **[${esc(x.repo)}](${x.url})** <sub>· ★ ${nf(x.stars)} · ${esc(x.topic)}${x.lang ? ` · ${esc(x.lang)}` : ''}</sub>${x.desc ? `<br/>${short(x.desc)}` : ''}`)}${sec('Essentials in my stack', 'The most-starred projects in the technologies I use that shipped changes in the last month.', r.core, x => `- **[${esc(x.repo)}](${x.url})** <sub>· ★ ${nf(x.stars)} · ${esc(x.topic)}</sub><br/>${short(x.desc)}`)}${sec('Recently starred', 'Projects I found worth a star.', r.starred, x => `- **[${esc(x.repo)}](${x.url})** <sub>· ★ ${nf(x.stars)}${x.lang ? ` · ${esc(x.lang)}` : ''} · ${day(x.at)}</sub>${x.desc ? `<br/>${short(x.desc)}` : ''}`)}${sec('Contributions to other projects', 'Pull requests of mine that were merged outside my own repositories.', r.merged, x => `- **[${short(x.title, 110)}](${x.url})** <sub>· ${esc(x.repo)} · ${day(x.at)}</sub>`)}${sec('Repositories Hacker News is upvoting', `GitHub repositories posted to Hacker News in the last ${CFG.radar.hnDays} days that got traction.`, r.hn, x => `- **[${esc(x.repo)}](${x.url})** <sub>· ${nf(x.points)} points · <a href="${x.hn}">${nf(x.comments)} comments</a></sub><br/>${short(x.title)}`)}
+${pic('radar', `Radar: what ${CFG.name} is watching now`)}
+${sec('Mentioned on Hacker News', 'Stories that link to my work.', r.mentions, x => `- **[${short(x.title, 110)}](${x.hn})** <sub>${nf(x.points)} points, ${day(x.at)}</sub>`)}${sec('Trending on GitHub today', 'Straight from GitHub Trending, filtered for readable, on-topic projects.', r.trending, x => `- **[${esc(x.repo)}](${x.url})** <sub>${nf(x.stars)} stars${x.today ? `, +${nf(x.today)} today` : ''}${x.lang ? `, ${esc(x.lang)}` : ''}</sub><br/>${short(x.desc)}`)}${sec('Breakout on GitHub this month', `The most-starred repositories created in the last ${CFG.radar.breakoutDays} days, in any field.`, r.best, x => `- **[${esc(x.repo)}](${x.url})** <sub>${nf(x.stars)} stars${x.lang ? `, ${esc(x.lang)}` : ''}</sub><br/>${short(x.desc)}`)}${sec('Rising in my fields', `New repositories from the last ${CFG.radar.window} days, by stars, in the topics I work in.`, r.hot, x => `- **[${esc(x.repo)}](${x.url})** <sub>${nf(x.stars)} stars, ${esc(x.topic)}${x.lang ? `, ${esc(x.lang)}` : ''}</sub>${x.desc ? `<br/>${short(x.desc)}` : ''}`)}${sec('Essentials in my stack', 'The most-starred projects in the technologies I use that shipped changes in the last month.', r.core, x => `- **[${esc(x.repo)}](${x.url})** <sub>${nf(x.stars)} stars, ${esc(x.topic)}</sub><br/>${short(x.desc)}`)}${sec('Recently starred', 'Projects I found worth a star.', r.starred, x => `- **[${esc(x.repo)}](${x.url})** <sub>${nf(x.stars)} stars${x.lang ? `, ${esc(x.lang)}` : ''}, ${day(x.at)}</sub>${x.desc ? `<br/>${short(x.desc)}` : ''}`)}${sec('Contributions to other projects', 'Pull requests of mine that were merged outside my own repositories.', r.merged, x => `- **[${short(x.title, 110)}](${x.url})** <sub>${esc(x.repo)}, ${day(x.at)}</sub>`)}${sec('Repositories Hacker News is upvoting', `GitHub repositories posted to Hacker News in the last ${CFG.radar.hnDays} days that got traction.`, r.hn, x => `- **[${esc(x.repo)}](${x.url})** <sub>${nf(x.points)} points · <a href="${x.hn}">${nf(x.comments)} comments</a></sub><br/>${short(x.title)}`)}
 <sub>Topics and keywords are set in <code>.github/scripts/profile.config.mjs</code>. The links are picked by a script, not endorsed one by one.</sub>
 `);
 }
@@ -530,12 +499,12 @@ for (const tb of CFG.tabs.filter(x => x.dir)) {
 }
 
 let md = await readFile('README.md', 'utf8');
-md = replaceSection(md, 'NAV', navMd('home'));
+md = replaceSection(md, 'DOORS', `<p align="center">\n${CFG.doors.map(x => `<a href="${x.href ?? `${REPO}/tree/main/${x.dir}#readme`}"><img src="${RAW}/door-${x.id}.svg" width="49%" alt="${esc(x.label)}. ${esc(x.line)}" /></a>`).join('\n')}\n</p>`);
 md = replaceSection(md, 'PROOF', proofMd(d));
 md = replaceSection(md, 'PROJECTS', projectsMd(d));
 md = replaceSection(md, 'SHIPPING', shippingMd(d));
 md = replaceSection(md, 'AMA', amaMd(d));
 md = replaceSection(md, 'UPDATED',
-  `<sub>This page rebuilds itself every 6 hours from the GitHub API · last run <b>${t.date}, ${t.time}</b> Tehran time</sub>`);
+  `<sub>This page rebuilds itself every six hours. Last run: ${t.date}, ${t.time} in Tehran.</sub>`);
 await writeFile('README.md', md);
 console.log('✓ wrote cards, buttons + README.md');

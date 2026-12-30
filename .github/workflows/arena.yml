@@ -1,0 +1,50 @@
+# Overrun, the README edition. An issue titled "arena: up-left" is one move.
+# The title is only ever compared with a fixed list of moves, inside arena.mjs.
+name: Arena
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+concurrency:
+  group: arena
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  play:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'arena:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Play every waiting move and redraw the board
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ARENA_DONE: ${{ runner.temp }}/arena-done.json
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # The profile workflow writes the same README. If it lands first, start
+          # again from the new main and replay the moves instead of merging.
+          for attempt in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            node .github/scripts/arena.mjs plan
+            git add -A README.md assets/arena
+            if git diff --cached --quiet; then break; fi
+            git commit -qm "Arena: a move was played"
+            if git push -q origin HEAD:main; then echo "pushed on attempt $attempt"; break; fi
+            [ "$attempt" = 4 ] && { echo "::error::could not push"; exit 1; }
+            sleep 3
+          done
+      - name: Answer the players
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ARENA_DONE: ${{ runner.temp }}/arena-done.json
+        run: node .github/scripts/arena.mjs answer

@@ -1,26 +1,23 @@
-# ═══════════════════════════════════════════════════════════════
-# 🫀 Living Profile — regenerates the README's dynamic sections
-#    and the self-hosted Liquid-Glass SVG cards from real GitHub
-#    data. No third-party card service can break this profile.
-# ═══════════════════════════════════════════════════════════════
-name: 🫀 Living Profile
+# Rebuilds every live card and README section from the GitHub API. Self-hosted, so
+# no third-party card service can break this profile.
+name: Living profile
 
 on:
   schedule:
-    - cron: "7 */6 * * *"   # every 6 hours
+    - cron: "7 */6 * * *"
   push:
     branches: [main]
     paths:
       - '.github/scripts/**'
       - '.github/workflows/live-profile.yml'
-      - 'kashi/**'
       - 'README.md'
-  issues:                    # a new question shows up in "Ask Me Anything"
+  issues:                    # a new question shows up under "Ask me anything"
     types: [opened, closed, reopened, edited]
   workflow_dispatch:
 
+# Arena moves never enter the queue: they would push a waiting rebuild out of it.
 concurrency:
-  group: living-profile
+  group: ${{ startsWith(github.event.issue.title, 'arena:') && format('skip-{0}', github.run_id) || 'living-profile' }}
   cancel-in-progress: false
 
 permissions:
@@ -28,6 +25,7 @@ permissions:
 
 jobs:
   build:
+    if: ${{ !startsWith(github.event.issue.title, 'arena:') }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -37,29 +35,23 @@ jobs:
         with:
           node-version: '20'
 
-      - name: 🎨 Generate live cards + README sections
+      # If the arena or a person pushes first, start again from the new main
+      # rather than merging two generated READMEs.
+      - name: Rebuild and publish
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # Optional: a personal token with public-repo read unlocks real star
-          # history. Without it the growth curve builds from daily snapshots.
+          # Optional: a personal token with public-repo read.
           STARS_TOKEN: ${{ secrets.STARS_TOKEN }}
-        run: node .github/scripts/generate.mjs
-
-      - name: 🚀 Commit if anything actually changed
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/live work log radar hire build fa
-          if git diff --cached --quiet; then
-            echo "No changes — skipping commit."
-            exit 0
-          fi
-          git commit -m "🫀 Living profile — $(TZ=Asia/Tehran date +'%Y-%m-%d %H:%M') Tehran"
-          # Schedule, push and issue triggers can overlap; rebase onto
-          # whatever landed first rather than failing on a stale ref.
           for attempt in 1 2 3; do
-            if git push; then echo "pushed on attempt $attempt"; exit 0; fi
-            echo "push rejected — rebasing and retrying"
-            git pull --rebase --autostash origin main || exit 1
+            node .github/scripts/generate.mjs
+            git add README.md assets/live work log radar hire build fa
+            if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+            git commit -qm "Living profile, $(TZ=Asia/Tehran date +'%Y-%m-%d %H:%M') Tehran"
+            if git push -q; then echo "pushed on attempt $attempt"; exit 0; fi
+            echo "push rejected, starting again from the new tip"
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard FETCH_HEAD
           done
           echo "::error::could not push after 3 attempts"; exit 1

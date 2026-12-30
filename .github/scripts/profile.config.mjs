@@ -11,15 +11,15 @@ export default {
   nameFa: 'مهدی مرتضوی',
 
   // One sentence a recruiter should remember.
-  tagline: 'CTO and product engineer. From first principles to shipped products.',
+  tagline: 'CTO and product engineer. I ship software people actually install.',
 
   // Availability. Set `open: false` to switch the green light off everywhere.
   status: {
     open: true,
-    long: 'Open to remote roles · contract work · co-founding',
+    long: 'Open to remote roles, contract work and co-founding',
     short: 'Open to remote work',
   },
-  zone: 'UTC+3:30 · IRAN',
+  zone: 'UTC+3:30, Iran',
 
   links: {
     email: 'mahdi.mortazavi.135@gmail.com',
@@ -29,12 +29,12 @@ export default {
     community: 'https://t.me/Startup_legend',
   },
 
-  // Curated, in this order. `art` picks the animated illustration.
-  // The first `lead` projects are always visible; the rest sit behind a fold.
-  lead: 4,
+  // Curated, in this order. `line` is drawn on the band; the rest is text inside it.
+  // `shot` is a real screenshot in assets/screens.
   projects: [
     {
-      repo: 'relay', name: 'relay', art: 'relay',
+      repo: 'relay', name: 'relay', shot: 'relay.jpg',
+      line: "Your phone's internet, on your PC. Encrypted, no root, no account.",
       seo: 'reverse tethering from Android to Windows over WireGuard',
       tagline: "Share your phone's internet with your PC over an encrypted WireGuard tunnel. No root, no server, no account.",
       points: [
@@ -44,7 +44,8 @@ export default {
       ],
     },
     {
-      repo: 'angaros', name: 'Angaros', art: 'angaros',
+      repo: 'angaros', name: 'Angaros', shot: 'angaros.jpg',
+      line: 'Your phone, for your AI agents: SMS, codes and contacts, sealed end to end.',
       seo: "an MCP server that gives AI agents your phone's SMS, OTP codes and contacts",
       tagline: 'Your phone, for your AI agents: SMS, OTP codes, contacts and call log for any MCP client. End-to-end encrypted, self-hosted.',
       points: [
@@ -54,7 +55,8 @@ export default {
       ],
     },
     {
-      repo: 'flow', name: 'Flow', art: 'flow',
+      repo: 'flow', name: 'Flow', shot: 'flow.jpg',
+      line: 'One decision a day. A focus and habit app that works fully offline.',
       seo: 'an offline focus timer and habit tracker for Android',
       tagline: 'One decision a day. An offline-first focus and habit app grounded in behavioural science.',
       points: [
@@ -64,7 +66,8 @@ export default {
       ],
     },
     {
-      repo: 'overrun', name: 'Overrun', art: 'overrun',
+      repo: 'overrun', name: 'Overrun', verb: 'Play it now',
+      line: 'An arena shooter in a browser tab. Eight players online, zero asset files.',
       seo: 'a real-time multiplayer browser game on Cloudflare Durable Objects',
       tagline: 'A browser arena shooter that installs like an app, plays offline and takes eight players online. Zero asset files.',
       points: [
@@ -74,7 +77,8 @@ export default {
       ],
     },
     {
-      repo: 'sooda', name: 'Sooda', art: 'sooda',
+      repo: 'sooda', name: 'Sooda', shot: 'sooda.jpg',
+      line: 'Know your profit before you sell. A price calculator for small shops.',
       seo: 'a profit, price and discount calculator that works offline',
       tagline: 'Profit, price and discount calculator for small shops. Offline-first, bilingual, no backend.',
       points: [
@@ -84,7 +88,8 @@ export default {
       ],
     },
     {
-      repo: 'purify', name: 'purify', art: 'purify',
+      repo: 'purify', name: 'purify',
+      line: 'Clean a Windows disk without fear. Every clean can be undone.',
       seo: 'a private disk cleaner for Windows, in Rust and Tauri',
       tagline: 'Clean a Windows disk with confidence: fast, private and reversible. Built with Rust and Tauri.',
       points: [
@@ -94,7 +99,8 @@ export default {
       ],
     },
     {
-      repo: 'app', name: 'Nava', art: 'nava',
+      repo: 'app', name: 'Nava', shot: 'nava.jpg',
+      line: 'A task manager reduced to what matters, with motion that breathes.',
       seo: 'a minimalist Flutter task manager',
       tagline: 'The art of reduction: a minimal productivity app with squircle design, haptics and breathing motion.',
       points: [
@@ -103,6 +109,14 @@ export default {
         'Bilingual, with a Persian right-to-left interface.',
       ],
     },
+  ],
+
+  // Four ways in, drawn on the front page. `mark` picks the dot drawing.
+  doors: [
+    { id: 'hire', label: 'Hire me', line: 'A ten-minute review', hue: 'name', mark: 'app', dir: 'hire' },
+    { id: 'build', label: 'Build with me', line: 'How an engagement runs', hue: 'angaros', mark: 'sooda', dir: 'build' },
+    { id: 'work', label: 'Case studies', line: 'Three products, up close', hue: 'flow', mark: 'flow', dir: 'work' },
+    { id: 'radar', label: 'Radar', line: 'What to watch today', hue: 'purify', mark: 'purify', dir: 'radar' },
   ],
 
   // The tab bar. Each tab is a page in this repository, so GitHub becomes a
@@ -158,9 +172,9 @@ export default {
       id: 'relay', title: 'How relay moves a packet', both: true,
       alt: 'How relay works: the phone runs a WireGuard endpoint, the PC runs a WireGuard client, and every app on the PC goes through the encrypted tunnel',
       nodes: [
-        { title: 'Android phone', lines: ['WIREGUARD ENDPOINT', 'Kotlin · Compose · Go'] },
-        { title: 'Windows PC', lines: ['WIREGUARD CLIENT', '.NET 8 · WinUI 3 · Go'] },
-        { title: 'Every app', lines: ['WHOLE SYSTEM', 'TCP and UDP, no leaks'] },
+        { title: 'Android phone', lines: ['WireGuard endpoint', 'Kotlin, Compose, Go'] },
+        { title: 'Windows PC', lines: ['WireGuard client', '.NET 8, WinUI 3, Go'] },
+        { title: 'Every app', lines: ['The whole system', 'TCP and UDP, no leaks'] },
       ],
       links: ['encrypted tunnel', 'system route'],
       note: 'No server in the middle. Keys are made at pairing and destroyed when sharing stops.',
@@ -169,10 +183,10 @@ export default {
       id: 'angaros', title: 'What the Angaros relay can see', both: true,
       alt: 'How Angaros works: the phone seals messages with AES-256-GCM, a self-hosted Cloudflare relay stores only ciphertext, and the computer exposes them to AI agents as MCP tools',
       nodes: [
-        { title: 'Android phone', lines: ['SMS · CALLS', 'seals everything'] },
-        { title: 'Your relay', lines: ['WORKER + D1', 'ciphertext only'] },
-        { title: 'Your computer', lines: ['SQLITE + FTS', 'MCP · CLI · SDK'] },
-        { title: 'AI agents', lines: ['22 MCP TOOLS', 'any MCP client'] },
+        { title: 'Android phone', lines: ['SMS and calls', 'seals everything'] },
+        { title: 'Your relay', lines: ['Worker and D1', 'ciphertext only'] },
+        { title: 'Your computer', lines: ['SQLite search', 'MCP, CLI, SDK'] },
+        { title: 'AI agents', lines: ['22 MCP tools', 'any MCP client'] },
       ],
       links: ['AES-GCM', 'long-poll', 'MCP'],
       note: 'Both ends poll out over HTTPS, so there are no inbound connections and nothing to open.',
@@ -181,23 +195,11 @@ export default {
       id: 'overrun', title: 'One simulation, two clocks', both: true,
       alt: 'How Overrun works: the browser predicts the local player at 60 Hz while a Cloudflare Durable Object runs the same simulation at 20 Hz as the authority',
       nodes: [
-        { title: 'Browser · PWA · APK', lines: ['SIM @ 60 HZ', 'predicts you instantly'] },
-        { title: 'Durable Object', lines: ['SAME SIM @ 20 HZ', 'sole authority per match'] },
+        { title: 'Browser, PWA, APK', lines: ['Simulates at 60 Hz', 'predicts you instantly'] },
+        { title: 'Durable Object', lines: ['Same code at 20 Hz', 'sole authority per match'] },
       ],
       links: ['quantised binary WebSocket'],
       note: 'Client and server run the same file, so prediction cannot drift from the authority.',
     },
-  ],
-
-  // Career timeline. `{stars:relay}` becomes that repository's live star count.
-  journey: [
-    { when: '2023', title: 'Senagh', role: 'CTO & Head of Product',
-      text: 'AI-agent assistant for real-estate agents. I own architecture and product.' },
-    { when: '2025', title: 'Open source', role: 'First public release',
-      text: 'Started shipping my tools in the open, bilingual and free.' },
-    { when: '2026', title: 'relay', role: '{stars:relay} stars',
-      text: 'Reverse tethering over WireGuard, used on real devices every day.' },
-    { when: 'NOW', title: 'Zista Health', role: 'Co-founder & CTO',
-      text: 'AI-powered remote patient monitoring, from the wearable to the apps.' },
   ],
 };
