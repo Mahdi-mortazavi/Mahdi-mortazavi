@@ -4,7 +4,7 @@ name: Living profile
 
 on:
   schedule:
-    - cron: "7 */6 * * *"
+    - cron: "7 */3 * * *"
   push:
     branches: [main]
     paths:
@@ -15,9 +15,8 @@ on:
     types: [opened, closed, reopened, edited]
   workflow_dispatch:
 
-# Arena moves never enter the queue: they would push a waiting rebuild out of it.
 concurrency:
-  group: ${{ startsWith(github.event.issue.title, 'arena:') && format('skip-{0}', github.run_id) || 'living-profile' }}
+  group: living-profile
   cancel-in-progress: false
 
 permissions:
@@ -25,7 +24,6 @@ permissions:
 
 jobs:
   build:
-    if: ${{ !startsWith(github.event.issue.title, 'arena:') }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -35,7 +33,7 @@ jobs:
         with:
           node-version: '20'
 
-      # If the arena or a person pushes first, start again from the new main
+      # If a person or another run pushes first, start again from the new main
       # rather than merging two generated READMEs.
       - name: Rebuild and publish
         env:
@@ -47,7 +45,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
             node .github/scripts/generate.mjs
-            git add README.md assets/live work log radar hire build fa
+            git add README.md assets/live today work log radar hire build fa
             if git diff --cached --quiet; then echo "No changes"; exit 0; fi
             git commit -qm "Living profile, $(TZ=Asia/Tehran date +'%Y-%m-%d %H:%M') Tehran"
             if git push -q; then echo "pushed on attempt $attempt"; exit 0; fi

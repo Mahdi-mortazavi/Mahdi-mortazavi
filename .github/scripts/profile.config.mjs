@@ -33,7 +33,7 @@ export default {
   // `shot` is a real screenshot in assets/screens.
   projects: [
     {
-      repo: 'relay', name: 'relay', shot: 'relay.jpg',
+      repo: 'relay', name: 'relay', sky: 'dawn', shot: 'relay.jpg',
       line: "Your phone's internet, on your PC. Encrypted, no root, no account.",
       seo: 'reverse tethering from Android to Windows over WireGuard',
       tagline: "Share your phone's internet with your PC over an encrypted WireGuard tunnel. No root, no server, no account.",
@@ -44,7 +44,7 @@ export default {
       ],
     },
     {
-      repo: 'angaros', name: 'Angaros', shot: 'angaros.jpg',
+      repo: 'angaros', name: 'Angaros', sky: 'morning', shot: 'angaros.jpg',
       line: 'Your phone, for your AI agents: SMS, codes and contacts, sealed end to end.',
       seo: "an MCP server that gives AI agents your phone's SMS, OTP codes and contacts",
       tagline: 'Your phone, for your AI agents: SMS, OTP codes, contacts and call log for any MCP client. End-to-end encrypted, self-hosted.',
@@ -55,7 +55,7 @@ export default {
       ],
     },
     {
-      repo: 'flow', name: 'Flow', shot: 'flow.jpg',
+      repo: 'flow', name: 'Flow', sky: 'noon', shot: 'flow.jpg',
       line: 'One decision a day. A focus and habit app that works fully offline.',
       seo: 'an offline focus timer and habit tracker for Android',
       tagline: 'One decision a day. An offline-first focus and habit app grounded in behavioural science.',
@@ -66,7 +66,7 @@ export default {
       ],
     },
     {
-      repo: 'overrun', name: 'Overrun', verb: 'Play it now',
+      repo: 'overrun', name: 'Overrun', sky: 'gold', verb: 'Play it now',
       line: 'An arena shooter in a browser tab. Eight players online, zero asset files.',
       seo: 'a real-time multiplayer browser game on Cloudflare Durable Objects',
       tagline: 'A browser arena shooter that installs like an app, plays offline and takes eight players online. Zero asset files.',
@@ -77,7 +77,7 @@ export default {
       ],
     },
     {
-      repo: 'sooda', name: 'Sooda', shot: 'sooda.jpg',
+      repo: 'sooda', name: 'Sooda', sky: 'dusk', shot: 'sooda.jpg',
       line: 'Know your profit before you sell. A price calculator for small shops.',
       seo: 'a profit, price and discount calculator that works offline',
       tagline: 'Profit, price and discount calculator for small shops. Offline-first, bilingual, no backend.',
@@ -88,7 +88,7 @@ export default {
       ],
     },
     {
-      repo: 'purify', name: 'purify',
+      repo: 'purify', name: 'purify', sky: 'late',
       line: 'Clean a Windows disk without fear. Every clean can be undone.',
       seo: 'a private disk cleaner for Windows, in Rust and Tauri',
       tagline: 'Clean a Windows disk with confidence: fast, private and reversible. Built with Rust and Tauri.',
@@ -99,7 +99,7 @@ export default {
       ],
     },
     {
-      repo: 'app', name: 'Nava', shot: 'nava.jpg',
+      repo: 'app', name: 'Nava', sky: 'night', shot: 'nava.jpg',
       line: 'A task manager reduced to what matters, with motion that breathes.',
       seo: 'a minimalist Flutter task manager',
       tagline: 'The art of reduction: a minimal productivity app with squircle design, haptics and breathing motion.',
@@ -111,18 +111,30 @@ export default {
     },
   ],
 
-  // Four ways in, drawn on the front page. `mark` picks the dot drawing.
-  doors: [
-    { id: 'hire', label: 'Hire me', line: 'A ten-minute review', hue: 'name', mark: 'app', dir: 'hire' },
-    { id: 'build', label: 'Build with me', line: 'How an engagement runs', hue: 'angaros', mark: 'sooda', dir: 'build' },
-    { id: 'work', label: 'Case studies', line: 'Three products, up close', hue: 'flow', mark: 'flow', dir: 'work' },
-    { id: 'radar', label: 'Radar', line: 'What to watch today', hue: 'purify', mark: 'purify', dir: 'radar' },
+  // The questions visitors arrive with. Each strip opens to a short answer.
+  visitors: [
+    { id: 'hire', label: 'I want to hire you', sky: 'morning', md: `I work remotely at UTC+3:30, with a full working day of overlap with Europe, as a senior full-stack or product engineer or as a technical lead.
+
+- **In one minute:** the [CV](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/blob/main/assets/Mahdi-Mortazavi-CV.pdf).
+- **In ten minutes:** the [hiring page](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/hire#readme), built to help you evaluate me quickly.
+- **In depth:** three [case studies](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/work#readme) with the decisions and what is still not done.` },
+    { id: 'build', label: 'I have a product to build', sky: 'gold', md: `I take contract builds: AI agents, mobile apps, desktop tools, web apps, and the design that goes with them. If you need a technical co-founder, I'm already CTO of two products, so I know what the job takes.
+
+- [How an engagement runs](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/build#readme), step by step.
+- [Start a project](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=project.yml) in a short public form, or write on [Telegram](https://t.me/Mahdi_mortazavi1) if it is confidential.` },
+    { id: 'code', label: 'I write code too', sky: 'dusk', md: `Everything above is open source, with its history in public.
+
+- [Radar](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/radar#readme): what is trending, breaking out and rising on GitHub, rebuilt all day.
+- [Ship log](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/log#readme): every release I have published.
+- This page is code as well: the film is real 3D, projected to SVG by [one script](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/blob/main/.github/scripts/lib-film.mjs), with no libraries.
+- [Ask me anything](https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=question.yml). I answer in public.` },
   ],
 
   // The tab bar. Each tab is a page in this repository, so GitHub becomes a
   // small site: overview, case studies, hiring, building, Persian.
   tabs: [
     { id: 'home', label: 'Overview', href: 'https://github.com/Mahdi-mortazavi' },
+    { id: 'today', label: 'Today', dir: 'today' },
     { id: 'work', label: 'Case studies', dir: 'work' },
     { id: 'log', label: 'Ship log', dir: 'log' },
     { id: 'radar', label: 'Radar', dir: 'radar' },
