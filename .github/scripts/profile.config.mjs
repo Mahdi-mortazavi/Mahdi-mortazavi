@@ -11,7 +11,7 @@ export default {
   nameFa: 'مهدی مرتضوی',
 
   // One sentence a recruiter should remember.
-  tagline: 'CTO & product engineer — from first principles to shipped products.',
+  tagline: 'CTO and product engineer. From first principles to shipped products.',
 
   // Availability. Set `open: false` to switch the green light off everywhere.
   status: {
@@ -20,14 +20,6 @@ export default {
     short: 'Open to remote work',
   },
   zone: 'UTC+3:30 · IRAN',
-
-  // Lines the hero cycles through.
-  focus: [
-    'AI agents & MCP tooling',
-    'Mobile — Flutter · Kotlin · Compose',
-    'Desktop — Rust · Tauri · .NET',
-    'Web & edge — TypeScript · React · Workers',
-  ],
 
   links: {
     email: 'mahdi.mortazavi.135@gmail.com',
@@ -43,7 +35,7 @@ export default {
   projects: [
     {
       repo: 'relay', name: 'relay', art: 'relay',
-      kicker: 'NETWORKING · ANDROID → WINDOWS',
+      seo: 'reverse tethering from Android to Windows over WireGuard',
       tagline: "Share your phone's internet with your PC over an encrypted WireGuard tunnel. No root, no server, no account.",
       points: [
         'One WireGuard tunnel carries the whole PC, TCP and UDP, so games, calls and installers all work.',
@@ -53,7 +45,7 @@ export default {
     },
     {
       repo: 'angaros', name: 'Angaros', art: 'angaros',
-      kicker: 'AI AGENTS · MCP SERVER',
+      seo: "an MCP server that gives AI agents your phone's SMS, OTP codes and contacts",
       tagline: 'Your phone, for your AI agents: SMS, OTP codes, contacts and call log for any MCP client. End-to-end encrypted, self-hosted.',
       points: [
         'The relay only ever stores ciphertext (AES-256-GCM); the key travels by QR code and never touches it.',
@@ -63,7 +55,7 @@ export default {
     },
     {
       repo: 'flow', name: 'Flow', art: 'flow',
-      kicker: 'FLUTTER · FOCUS & HABITS',
+      seo: 'an offline focus timer and habit tracker for Android',
       tagline: 'One decision a day. An offline-first focus and habit app grounded in behavioural science.',
       points: [
         'Built around one decision a day, with a focus timer and habit tracking grounded in behavioural science.',
@@ -73,7 +65,7 @@ export default {
     },
     {
       repo: 'overrun', name: 'Overrun', art: 'overrun',
-      kicker: 'REALTIME MULTIPLAYER · EDGE',
+      seo: 'a real-time multiplayer browser game on Cloudflare Durable Objects',
       tagline: 'A browser arena shooter that installs like an app, plays offline and takes eight players online. Zero asset files.',
       points: [
         'Client and server run the same simulation file: 60 Hz prediction in the browser, 20 Hz authority in a Durable Object.',
@@ -83,7 +75,7 @@ export default {
     },
     {
       repo: 'sooda', name: 'Sooda', art: 'sooda',
-      kicker: 'PWA · SMALL BUSINESS',
+      seo: 'a profit, price and discount calculator that works offline',
       tagline: 'Profit, price and discount calculator for small shops. Offline-first, bilingual, no backend.',
       points: [
         'Profit, selling price and discount in both directions, for people who run a small shop.',
@@ -93,7 +85,7 @@ export default {
     },
     {
       repo: 'purify', name: 'purify', art: 'purify',
-      kicker: 'RUST · WINDOWS DESKTOP',
+      seo: 'a private disk cleaner for Windows, in Rust and Tauri',
       tagline: 'Clean a Windows disk with confidence: fast, private and reversible. Built with Rust and Tauri.',
       points: [
         'Shows exactly what it found before it deletes anything, and every clean is reversible.',
@@ -103,7 +95,7 @@ export default {
     },
     {
       repo: 'app', name: 'Nava', art: 'nava',
-      kicker: 'FLUTTER · INTERFACE DESIGN',
+      seo: 'a minimalist Flutter task manager',
       tagline: 'The art of reduction: a minimal productivity app with squircle design, haptics and breathing motion.',
       points: [
         'A task manager reduced to the essentials: squircle shapes, haptic feedback and breathing motion.',
@@ -163,7 +155,7 @@ export default {
   // Architecture diagrams for the case studies in work/README.md.
   studies: [
     {
-      id: 'relay', kicker: 'RELAY · DATA PATH', both: true,
+      id: 'relay', title: 'How relay moves a packet', both: true,
       alt: 'How relay works: the phone runs a WireGuard endpoint, the PC runs a WireGuard client, and every app on the PC goes through the encrypted tunnel',
       nodes: [
         { title: 'Android phone', lines: ['WIREGUARD ENDPOINT', 'Kotlin · Compose · Go'] },
@@ -174,7 +166,7 @@ export default {
       note: 'No server in the middle. Keys are made at pairing and destroyed when sharing stops.',
     },
     {
-      id: 'angaros', kicker: 'ANGAROS · ZERO-KNOWLEDGE RELAY', both: true,
+      id: 'angaros', title: 'What the Angaros relay can see', both: true,
       alt: 'How Angaros works: the phone seals messages with AES-256-GCM, a self-hosted Cloudflare relay stores only ciphertext, and the computer exposes them to AI agents as MCP tools',
       nodes: [
         { title: 'Android phone', lines: ['SMS · CALLS', 'seals everything'] },
@@ -186,7 +178,7 @@ export default {
       note: 'Both ends poll out over HTTPS, so there are no inbound connections and nothing to open.',
     },
     {
-      id: 'overrun', kicker: 'OVERRUN · ONE SIMULATION, TWO CLOCKS', both: true,
+      id: 'overrun', title: 'One simulation, two clocks', both: true,
       alt: 'How Overrun works: the browser predicts the local player at 60 Hz while a Cloudflare Durable Object runs the same simulation at 20 Hz as the authority',
       nodes: [
         { title: 'Browser · PWA · APK', lines: ['SIM @ 60 HZ', 'predicts you instantly'] },

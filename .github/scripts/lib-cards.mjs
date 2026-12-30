@@ -1,7 +1,8 @@
 // Generated profile cards. Split out of generate.mjs so the rendering can be
 // exercised with fixtures without hitting the GitHub API.
-import { C, esc, FONT, MONO, defs, glass, nf } from './lib-theme.mjs';
-import { art, signal, GLYPH } from './lib-art.mjs';
+import { C, G, esc, FONT, MONO, display, displayW, nameFa, defs, glass, nf, panel, title, khatam } from './lib-theme.mjs';
+import { art, GLYPH } from './lib-art.mjs';
+import { girih, band } from './lib-girih.mjs';
 
 /* ────────────────────────────── SVG cards ──────────────────────────────
    Mobile first. GitHub renders a README in a ~355px column on a phone and
@@ -53,105 +54,46 @@ function wrap(text, size, max, maxLines = 2) {
   return lines.length ? lines : [''];
 }
 
-// Takes its width from the caller: reading the module-level default here drew
-// a 900-wide background on the 1600 canvas, leaving a hard edge at 56%.
-// The aura radii scale too, or the blur's filter region clips into a seam.
-const card = (h, m, cw = W, aura = true) => `
-  <rect width="${cw}" height="${h}" rx="22" fill="url(#bg)"/>
-  ${aura ? `<g filter="url(#soft)" opacity=".85">
-    <ellipse cx="${cw - 60}" cy="40" rx="${(cw * 0.24).toFixed(0)}" ry="${Math.max(150, h * 0.5).toFixed(0)}" fill="url(#aura1)"/>
-    <ellipse cx="60" cy="${h + 20}" rx="${(cw * 0.26).toFixed(0)}" ry="${Math.max(150, h * 0.5).toFixed(0)}" fill="url(#aura2)"/>
-  </g>` : ''}
-  <rect width="${cw}" height="${h}" rx="22" fill="url(#grid)"/>
-  <rect x="0" y="0" width="${cw}" height="3" fill="url(#hair)"/>`;
+// Takes its width from the caller, never from the module-level default.
+const card = (h, m, cw = W) => panel(cw, h);
 
 const compact = n => n >= 10000 ? `${(n / 1000).toFixed(0)}k` : n >= 1000 ? `${(n / 1000).toFixed(1)}k` : nf(n);
 
-// A status pill with a breathing green light.
-function statusPill(x, y, label, size, open = true) {
-  const w = Math.round(textW(label, size) * 0.93 + 74), h = Math.round(size * 2.05);
-  const col = open ? C.green : C.dim;
-  return `<g>
-    <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h / 2}" fill="${col}" fill-opacity=".12" stroke="${col}" stroke-opacity=".45" stroke-width="1.4"/>
-    <circle cx="${x + 30}" cy="${y + h / 2}" r="7" fill="${col}"/>
-    ${open ? `<circle cx="${x + 30}" cy="${y + h / 2}" r="7" fill="none" stroke="${col}">
-      <animate attributeName="r" values="7;17;7" dur="2.4s" repeatCount="indefinite"/>
-      <animate attributeName="stroke-opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/>
-    </circle>` : ''}
-    <text x="${x + 52}" y="${y + h / 2 + size * 0.35}" font-family="${FONT}" font-size="${size}" font-weight="650" fill="${open ? '#D7FBE0' : C.muted}">${esc(label)}</text>
-  </g>`;
-}
-
-// One line at a time, cross-fading. SMIL keyTimes must span 0..1, so every
-// line carries the whole cycle and is transparent outside its own window.
-function rotator(lines, x, y, size, color) {
-  const N = lines.length, total = (N * 2.8).toFixed(1), fade = 0.03;
-  return lines.map((line, i) => {
-    const a = i / N, b = (i + 1) / N;
-    const kt = [0, a, Math.min(a + fade, b), Math.max(b - fade, a), b, 1].map(v => v.toFixed(4)).join(';');
-    return `<text x="${x}" y="${y}" font-family="${MONO}" font-size="${size}" font-weight="600" fill="${color}" opacity="0"><tspan fill="${C.dim}">&gt; </tspan>${esc(line)}
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="${kt}" dur="${total}s" repeatCount="indefinite"/></text>`;
-  }).join('');
-}
-
 export function hero(d, t, mode = 'm') {
-  const { W, PAD, IW, T, wide } = geo(mode);
-  const m = t.mood, P = d.cfg;
-
-  // Signature mark, top right.
-  const mark = wide
-    ? `<g transform="translate(1086 96)">${signal(true)}</g>`
-    : `<g transform="translate(${W - PAD - 290} 14) scale(.62)">${signal(false)}</g>`;
-
-  let s = statusPill(PAD, wide ? 52 : 46, wide ? P.status.long : P.status.short, wide ? 27 : 28, P.status.open);
-  if (wide) s += `<text x="${W - PAD}" y="90" text-anchor="end" font-family="${MONO}" font-size="${wide ? 22 : 23}" font-weight="600" letter-spacing="2.2" fill="${C.dim}">${esc(P.zone)}</text>`;
-
-  let y = wide ? 232 : 252;
-  s += `<text x="${PAD - 4}" y="${y}" font-family="${FONT}" font-size="${T.name}" font-weight="800" letter-spacing="${wide ? -3.2 : -2}" fill="${C.txt}">${esc(P.name)}</text>`;
-  y += wide ? 66 : 58;
-  s += `<text x="${PAD}" y="${y}" font-family="${FONT}" font-size="${wide ? 44 : 38}" font-weight="700" fill="${C.muted}">${esc(P.nameFa)}</text>`;
-  y += wide ? 62 : 58;
-  for (const ln of wrap(P.tagline, wide ? 36 : 33, wide ? 1010 : IW, 2)) {
-    s += `<text x="${PAD}" y="${y}" font-family="${FONT}" font-size="${wide ? 36 : 33}" font-weight="600" fill="${C.txt}" fill-opacity=".92">${esc(ln)}</text>`;
-    y += wide ? 46 : 43;
-  }
-  y += wide ? 12 : 10;
-  s += rotator(P.focus, PAD, y, wide ? 27 : 26, m.b);
-
-  // Proof, not adjectives: six live numbers.
-  const total = d.cal?.totalContributions;
-  const tiles = [
-    ['Stars', nf(d.stars)],
-    d.downloads ? ['Downloads', `${compact(d.downloads)}+`] : ['Public repos', nf(d.repos.length)],
-    d.releases ? [wide ? 'Releases shipped' : 'Releases', nf(d.releases)] : ['Projects', nf(P.projects.length)],
-    total ? [wide ? 'Contributions / yr' : 'Contributions', nf(total)] : ['Public repos', nf(d.repos.length)],
-    ['Followers', nf(d.user?.followers)],
-    ['Forks', nf(d.forks)],
-  ];
-  y += wide ? 40 : 38;
-  const COLS = wide ? 6 : 2, GAP = wide ? 16 : 20;
-  const PW = (IW - GAP * (COLS - 1)) / COLS, PH = wide ? 112 : 96;
-  tiles.forEach(([label, value], i) => {
-    const col = i % COLS, row = (i / COLS) | 0;
-    const x = PAD + col * (PW + GAP), py = y + row * (PH + GAP);
-    s += wide
-      ? `${glass(x, py, PW, PH, 22)}
-        <text x="${x + 24}" y="${py + 54}" font-family="${FONT}" font-size="44" font-weight="800" letter-spacing="-1" fill="${C.txt}">${esc(value)}</text>
-        <text x="${x + 24}" y="${py + 90}" font-family="${FONT}" font-size="22" font-weight="600" fill="${C.muted}">${esc(label)}</text>`
-      : `${glass(x, py, PW, PH, 22)}
-        <text x="${x + 26}" y="${py + PH / 2 + 11}" font-family="${FONT}" font-size="${T.micro}" font-weight="600" fill="${C.muted}">${esc(label)}</text>
-        <text x="${x + PW - 26}" y="${py + PH / 2 + 13}" text-anchor="end" font-family="${FONT}" font-size="35" font-weight="800" fill="${C.txt}">${esc(value)}</text>`;
-  });
-  const rows = Math.ceil(tiles.length / COLS);
-  y += rows * PH + (rows - 1) * GAP;
-
-  const H = y + (wide ? 62 : 64);
-  s += `<text x="${PAD}" y="${H - 24}" font-family="${MONO}" font-size="${wide ? 20 : 22}" font-weight="500" fill="${C.dim}">live from the GitHub API · rebuilt ${esc(t.date)}</text>`;
-
+  const { W, PAD, wide } = geo(mode);
+  const P = d.cfg;
+  // Numbers as one quiet line of evidence, not a row of tiles.
+  const proof = [
+    `${nf(d.stars)} stars`,
+    d.downloads ? `${compact(d.downloads)} downloads` : null,
+    d.releases ? `${nf(d.releases)} releases` : null,
+  ].filter(Boolean).join('  ·  ');
+  const H = wide ? 620 : 980, FS = wide ? 128 : 112;
+  // The panel is finished on the right and still being drawn on the left.
+  const tile = wide
+    ? girih({ x: 700, y: 13, w: 887, h: H - 26, d: 148.5, raw: 960, drawn: 1130, sun: [1442.5, 310], id: 'hg' })
+    : girih({ x: 13, y: 13, w: W - 26, h: 372, d: 124, raw: 130, drawn: 250, sun: [509, 199], id: 'hg' });
+  const y0 = wide ? 148 : 492;
+  const lines = wrap(P.tagline, wide ? 34 : 34, wide ? 770 : 760, 3);
+  const y1 = y0 + (wide ? 256 : 250);
+  const [first, ...rest] = P.name.split(' ');
+  const s = `
+  ${display(PAD - 6, y0, first, FS, C.txt)}
+  ${display(PAD - 6, y0 + FS * 0.92, rest.join(' '), FS, C.txt)}
+  ${nameFa(PAD, y0 + FS * 0.92 + (wide ? 74 : 70), wide ? 58 : 54, G.turquoise)}
+  ${lines.map((ln, i) => `<text x="${PAD}" y="${y1 + i * (wide ? 50 : 48)}" font-family="${FONT}" font-size="${wide ? 34 : 35}" font-weight="600" fill="${C.txt}">${esc(ln)}</text>`).join('')}
+  <text x="${PAD}" y="${H - (wide ? 98 : 108)}" font-family="${FONT}" font-size="${wide ? 28 : 30}" font-weight="600" fill="${C.muted}">${esc(proof)}</text>
+  ${P.status.open ? `<path d="${khatam(PAD + 12, H - 58, 12)}" fill="${G.saffron}"/>` : ''}
+  <text x="${PAD + (P.status.open ? 38 : 0)}" y="${H - 48}" font-family="${FONT}" font-size="${wide ? 28 : 30}" font-weight="700" fill="${G.saffron}">${esc(P.status.open ? P.status.short : P.zone)}</text>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img"
   aria-label="${esc(P.name)} — ${esc(P.tagline)}">
   <title>${esc(P.name)} · ${esc(P.nameFa)} — ${esc(P.tagline)}</title>
-  ${defs(m)}${card(H, m, W)}${mark}${s}
+  ${defs()}
+  <rect width="${W}" height="${H}" rx="14" fill="${G.ground}"/>
+  ${tile}
+  ${wide ? `<linearGradient id="fade"><stop offset="0" stop-color="${G.ground}"/><stop offset="1" stop-color="${G.ground}" stop-opacity="0"/></linearGradient><rect x="690" y="13" width="240" height="${H - 26}" fill="url(#fade)"/>` : ''}
+  <rect x="12" y="12" width="${W - 24}" height="${H - 24}" rx="7" fill="none" stroke="${C.txt}" stroke-width="2.5"/>
+  ${s}
 </svg>`;
 }
 
@@ -168,7 +110,7 @@ export function project(p, r, release, t, mode = 'm', dl = 0) {
   // Downloads say more than the language, which the kicker already implies.
   const facts = [release, dl >= 100 ? `${compact(dl)} downloads` : lang].filter(Boolean);
   const stat = (x, y, anchor) => stars >= 5 ? `
-    <text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${FONT}" font-size="${wide ? 58 : 60}" font-weight="800" letter-spacing="-1.5" fill="${C.txt}"><tspan fill="${m.b}" font-size="${wide ? 40 : 42}">★ </tspan>${nf(stars)}</text>
+    <text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${FONT}" font-size="${wide ? 58 : 60}" font-weight="800" letter-spacing="-1.5" fill="${C.txt}"><tspan fill="${G.saffron}" font-size="${wide ? 40 : 42}">★ </tspan>${nf(stars)}</text>
     ${facts.map((f, i) => `<text x="${x}" y="${y + 50 + i * 42}" text-anchor="${anchor}" font-family="${i === 0 && release ? MONO : FONT}" font-size="26" font-weight="600" fill="${i ? C.dim : C.muted}">${esc(f)}</text>`).join('')}` : `
     <text x="${x}" y="${y + 6}" text-anchor="${anchor}" font-family="${FONT}" font-size="40" font-weight="800" letter-spacing="-.6" fill="${C.txt}">${esc(lang || 'Open source')}</text>
     <text x="${x}" y="${y + 52}" text-anchor="${anchor}" font-family="${MONO}" font-size="24" font-weight="700" letter-spacing="2" fill="${m.b}">${esc(release ?? 'NEW')}</text>`;
@@ -182,9 +124,8 @@ export function project(p, r, release, t, mode = 'm', dl = 0) {
     const x0 = PAD + 330 + 46, base = lines.length === 3 ? 0 : 20;
     body = `${glass(PAD, 44, 330, 232, 28)}
       <g transform="translate(${PAD + 15} 60)">${art(p.art)}</g>
-      <text x="${x0}" y="${92 + base}" font-family="${MONO}" font-size="23" font-weight="700" letter-spacing="2.6" fill="${m.b}">${esc(p.kicker)}</text>
-      <text x="${x0 - 3}" y="${162 + base}" font-family="${FONT}" font-size="66" font-weight="800" letter-spacing="-2" fill="${C.txt}">${esc(p.name)}</text>
-      ${lines.map((ln, i) => `<text x="${x0}" y="${212 + base + i * 40}" font-family="${FONT}" font-size="30" font-weight="500" fill="${C.muted}">${esc(ln)}</text>`).join('')}
+      ${display(x0 - 3, 134 + base, p.name, 74, C.txt)}
+      ${lines.map((ln, i) => `<text x="${x0}" y="${192 + base + i * 41}" font-family="${FONT}" font-size="30" font-weight="500" fill="${C.muted}">${esc(ln)}</text>`).join('')}
       ${arrow(W - PAD - 24, 52)}
       ${stat(W - PAD, 168, 'end')}`;
   } else {
@@ -193,16 +134,14 @@ export function project(p, r, release, t, mode = 'm', dl = 0) {
       <g transform="translate(${PAD + 34} 64)">${art(p.art)}</g>
       ${arrow(W - PAD - 54, 70)}
       ${stat(W - PAD - 34, 168, 'end')}
-      <text x="${PAD}" y="344" font-family="${MONO}" font-size="24" font-weight="700" letter-spacing="2.4" fill="${m.b}">${esc(p.kicker)}</text>
-      <text x="${PAD - 3}" y="414" font-family="${FONT}" font-size="64" font-weight="800" letter-spacing="-2" fill="${C.txt}">${esc(p.name)}</text>
-      ${lines.map((ln, i) => `<text x="${PAD}" y="${468 + i * 44}" font-family="${FONT}" font-size="32" font-weight="500" fill="${C.muted}">${esc(ln)}</text>`).join('')}`;
-    H = 468 + (lines.length - 1) * 44 + 48;
+      ${display(PAD - 3, 370, p.name, 74, C.txt)}
+      ${lines.map((ln, i) => `<text x="${PAD}" y="${430 + i * 44}" font-family="${FONT}" font-size="32" font-weight="500" fill="${C.muted}">${esc(ln)}</text>`).join('')}`;
+    H = 430 + (lines.length - 1) * 44 + 48;
   }
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img"
   aria-label="${esc(p.name)} — ${esc(p.tagline)}">
   <title>${esc(p.name)} — ${esc(p.tagline)}</title>
-  ${defs(m)}${card(H, m, W, false)}
-  <g filter="url(#soft)" opacity=".55"><ellipse cx="${PAD + 160}" cy="160" rx="230" ry="150" fill="url(#aura1)"/></g>
+  ${defs(m)}${card(H, m, W)}
   ${body}
 </svg>`;
 }
@@ -219,7 +158,7 @@ export function journey(d, t, mode = 'm') {
     ${last ? `<circle cx="${x}" cy="${y}" r="10" fill="none" stroke="${C.green}">
       <animate attributeName="r" values="10;26;10" dur="2.4s" repeatCount="indefinite"/>
       <animate attributeName="stroke-opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/></circle>` : ''}`;
-  let s = `<text x="${PAD}" y="66" font-family="${MONO}" font-size="${wide ? 23 : 25}" font-weight="700" letter-spacing="2.6" fill="${m.b}">JOURNEY</text>`;
+  let s = `${title(PAD, 74, 'The road so far')}`;
   let H;
   if (wide) {
     const LY = 150, CW = IW / N;
@@ -257,19 +196,13 @@ export function journey(d, t, mode = 'm') {
 
 /** Contact button. Drawn at 2x and shown at height 44 in the README. */
 export function button(label, glyph, t, primary = false) {
-  const m = t.mood, H = 92, size = 31;
-  const W = Math.round(textW(label, size) * 0.95 + 104);
+  const H = 92, size = 31, ink = primary ? G.deep : C.txt;
+  const W = Math.round(textW(label, size) * 0.98 + 112);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}">
   <title>${esc(label)}</title>
-  <defs>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${m.a}"/><stop offset="100%" stop-color="${m.b}"/></linearGradient>
-    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity=".22"/><stop offset="60%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
-  </defs>
-  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${(H - 4) / 2}" fill="${primary ? 'url(#mark)' : '#141922'}"/>
-  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${(H - 4) / 2}" fill="url(#sheen)"/>
-  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="${(H - 4) / 2}" fill="none" stroke="#FFFFFF" stroke-opacity="${primary ? '.4' : '.22'}" stroke-width="1.6"/>
-  <g transform="translate(30 30)">${GLYPH[glyph] ?? ''}</g>
-  <text x="76" y="${H / 2 + 11}" font-family="${FONT}" font-size="${size}" font-weight="700" fill="#FFFFFF">${esc(label)}</text>
+  <rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="14" fill="${primary ? G.saffron : G.ground}" stroke="${primary ? G.saffron : G.line}" stroke-width="2"/>
+  <g transform="translate(30 30)">${(GLYPH[glyph] ?? '').replaceAll('#FFFFFF', ink)}</g>
+  <text x="76" y="${H / 2 + 11}" font-family="${FONT}" font-size="${size}" font-weight="700" fill="${ink}">${esc(label)}</text>
 </svg>`;
 }
 
@@ -278,8 +211,8 @@ export function stack(d, t, mode = 'm') {
   const m = t.mood;
   const top = Object.entries(d.langs).sort((a, b) => b[1] - a[1]).slice(0, 6);
   const total = top.reduce((s, [, v]) => s + v, 0) || 1;
-  const COLORS = ['#0A84FF', '#5E5CE6', '#30D158', '#FF9F0A', '#FF375F', '#30D1D0'];
-  const BY = wide ? 108 : 100, BH = wide ? 46 : 41;
+  const COLORS = [G.turquoise, G.saffron, G.cream, G.sky, G.brick, G.teal];
+  const BY = wide ? 112 : 112, BH = wide ? 46 : 41;
 
   let x = PAD, bar = '';
   top.forEach(([, bytes], i) => {
@@ -317,113 +250,11 @@ export function stack(d, t, mode = 'm') {
   aria-label="Language distribution across Mahdi Mortazavi's public repositories">
   <title>Real language distribution across all public repositories</title>
   ${defs(m)}${card(H, m, W)}
-  <text x="${PAD}" y="62" font-family="${MONO}" font-size="${T.kicker - 6}" font-weight="700" letter-spacing="2.6" fill="${m.b}">STACK</text>
+  ${title(PAD, 74, 'What I build with')}
   <clipPath id="barclip"><rect x="${PAD}" y="${BY}" width="${IW}" height="${BH}" rx="20"/></clipPath>
   <g clip-path="url(#barclip)">${bar}</g>
   <rect x="${PAD}" y="${BY}" width="${IW}" height="${BH}" rx="20" fill="none" stroke="${C.stroke}"/>
   ${legend}${chips}
-</svg>`;
-}
-
-/**
- * Contribution heatmap — a full year of real contribution counts, drawn from
- * the GraphQL contributionCalendar. Self-hosted, so no third-party card
- * service can take it down (the one this replaces started returning 402).
- */
-export function heat(cal, t, mode = 'm') {
-  const { W, PAD, IW, T, wide } = geo(mode);
-  const m = t.mood;
-  const LV = ['#161B22', '#0E4429', '#006D32', '#26A641', '#39D353'];
-  const GY = wide ? 168 : 162, CELL = 12.1, GAP = 2.8, STEP = CELL + GAP;
-  // The grid stretches to the canvas, so the card's height follows it.
-  const H = Math.round(GY + 7 * (IW / 53) + 66);
-
-  if (!cal) {
-    return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img"
-  aria-label="Contribution heatmap for Mahdi Mortazavi — waiting for the first sync">
-  <title>Contribution heatmap — syncing</title>
-  ${defs(m)}${card(H, m, W)}
-  <text x="${PAD}" y="62" font-family="${MONO}" font-size="${T.kicker - 6}" font-weight="700" letter-spacing="2.6" fill="${m.b}">CONTRIBUTIONS</text>
-  <text x="${PAD}" y="84" font-family="${FONT}" font-size="${T.small}" fill="${C.dim}">The heatmap fills in on the next scheduled sync.</text>
-  ${Array.from({ length: 53 * 7 }, (_, i) => {
-    const c = (i / 7) | 0, r = i % 7;
-    return `<rect x="${(PAD + c * STEP).toFixed(1)}" y="${(GY + r * STEP).toFixed(1)}" width="${CELL}" height="${CELL}" rx="2.8" fill="${LV[0]}"/>`;
-  }).join('')}
-</svg>`;
-  }
-
-  // Position every cell from its own date. The GraphQL payload is already
-  // grouped by week, but the HTML fallback lists days weekday-major, and
-  // trusting the array order transposes the whole grid.
-  const days = (cal.weeks ?? []).flatMap(w => w.contributionDays)
-    .filter(d => d?.date).sort((a, b) => a.date.localeCompare(b.date));
-  const at = d => Date.parse(`${d}T00:00:00Z`);
-  const counts = days.map(d => d.contributionCount ?? 0);
-  const peak = Math.max(...counts, 1);
-  // GraphQL gives counts, the HTML fallback gives GitHub's own shade levels.
-  const level = d => cal.levelsOnly
-    ? (d.level ?? 0)
-    : (d.contributionCount ?? 0) === 0 ? 0
-      : d.contributionCount >= peak * 0.6 ? 4
-      : d.contributionCount >= peak * 0.3 ? 3
-      : d.contributionCount >= peak * 0.12 ? 2 : 1;
-
-  // Anchor on the Sunday of the first week so columns line up with GitHub's.
-  const firstRow = new Date(at(days[0].date));
-  const anchor = at(days[0].date) - firstRow.getUTCDay() * 86400000;
-  const colOf = d => Math.floor((at(d.date) - anchor) / (7 * 86400000));
-  const rowOf = d => new Date(at(d.date)).getUTCDay();
-  const nCols = colOf(days[days.length - 1]) + 1;
-  const STEP2 = IW / nCols, CELL2 = Math.max(5, STEP2 - 2.8);
-
-  let cells = '', months = '', lastMonth = -1;
-  for (const day of days) {
-    const c = colOf(day), r = rowOf(day), lv = level(day);
-    cells += `<rect x="${(PAD + c * STEP2).toFixed(1)}" y="${(GY + r * STEP2).toFixed(1)}" width="${CELL2.toFixed(1)}" height="${CELL2.toFixed(1)}" rx="2.8" fill="${LV[lv]}">`
-      + (lv >= 3 ? `<animate attributeName="opacity" values="1;.72;1" dur="3.4s" begin="-${((c * 7 + r) % 34) / 10}s" repeatCount="indefinite"/>` : '')
-      + `<title>${day.date}${cal.levelsOnly ? '' : `: ${day.contributionCount}`}</title></rect>`;
-    // One label per month, on the column where that month first appears.
-    const mo = new Date(at(day.date)).getUTCMonth();
-    if (r === 0 && mo !== lastMonth && c < nCols - 2) {
-      lastMonth = mo;
-      months += `<text x="${(PAD + c * STEP2).toFixed(1)}" y="${GY - 16}" font-family="${FONT}" font-size="24" font-weight="600" fill="${C.dim}">${
-        ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][mo]}</text>`;
-    }
-  }
-
-  // Streaks, computed from the same calendar — no second service needed.
-  // "Today" is the last day the calendar carries, so a timezone gap at the
-  // edge of the year cannot silently zero a live streak.
-  const active = d => (cal.levelsOnly ? (d.level ?? 0) : (d.contributionCount ?? 0)) > 0;
-  let best = 0, run = 0;
-  for (const d of days) { run = active(d) ? run + 1 : 0; if (run > best) best = run; }
-  let current = 0;
-  for (let i = days.length - 1; i >= 0; i--) {
-    if (active(days[i])) current++;
-    else if (i === days.length - 1) continue;   // today may simply not have started
-    else break;
-  }
-  const bestDay = cal.levelsOnly ? 0 : Math.max(...counts, 0);
-
-  const LGY = GY + 7 * STEP2 + 32;
-  const legend = LV.map((c, i) =>
-    `<rect x="${PAD + 60 + i * 21}" y="${LGY - 13}" width="14" height="14" rx="3" fill="${c}"/>`).join('');
-  const total = cal.totalContributions ?? counts.reduce((a, b) => a + b, 0);
-  const totalLine = total ? `${nf(total)}<tspan dx="9" font-size="${T.small}" font-weight="500" fill="${C.dim}">in the last year</tspan>` : `<tspan font-size="${T.small}" font-weight="500" fill="${C.dim}">the last year of contributions</tspan>`;
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img"
-  aria-label="${total ? `Mahdi Mortazavi made ${total} contributions in the last year` : `A year of GitHub contributions by Mahdi Mortazavi`}">
-  <title>${total ? `${total} contributions in the last year` : `A year of contributions`}</title>
-  ${defs(m)}${card(H, m, W)}
-  <text x="${PAD}" y="48" font-family="${MONO}" font-size="${T.kicker - 6}" font-weight="700" letter-spacing="2.6" fill="${m.b}">CONTRIBUTIONS</text>
-  <text x="${PAD}" y="108" font-family="${FONT}" font-size="${T.body}" font-weight="700" fill="${C.txt}">${totalLine}</text>
-  <text x="${W - PAD}" y="108" text-anchor="end" font-family="${FONT}" font-size="${T.small}" font-weight="700" fill="${m.a}">${current > 0 ? `🔥 ${current}-day streak` : `longest streak ${best}d`}</text>
-  ${months}${cells}
-  <text x="${PAD}" y="${LGY}" font-family="${FONT}" font-size="${T.micro}" fill="${C.dim}">less</text>
-  ${legend}
-  <text x="${PAD + 172}" y="${LGY}" font-family="${FONT}" font-size="${T.micro}" fill="${C.dim}">more</text>
-  <text x="${W - PAD}" y="${LGY}" text-anchor="end" font-family="${FONT}" font-size="${T.micro}" fill="${C.dim}">${
-    bestDay ? `longest ${best}d · best day ${bestDay}` : `longest streak ${best}d`}</text>
 </svg>`;
 }
 
@@ -441,8 +272,8 @@ export function growth(d, t, mode = 'm') {
   const series = ev.length >= 2 ? null : hist.map(h => ({ t: new Date(h.d).getTime(), v: h.stars }));
 
   const head = (sub, raw) => `
-  <text x="${PAD}" y="62" font-family="${MONO}" font-size="${T.kicker - 6}" font-weight="700" letter-spacing="2.6" fill="${m.b}">GROWTH</text>
-  <text x="${PAD}" y="162" font-family="${FONT}" font-size="${T.huge}" font-weight="800" letter-spacing="-2" fill="${C.txt}">${d.stars}<tspan dx="18" font-size="${T.body}" font-weight="600" letter-spacing="0" fill="${C.muted}">total stars</tspan></text>
+  ${title(PAD, 74, 'Stars')}
+  ${display(PAD, 166, nf(d.stars), T.huge, C.txt)}<text x="${PAD + displayW(nf(d.stars), T.huge) + 18}" y="166" font-family="${FONT}" font-size="${T.body}" font-weight="600" fill="${C.muted}">across my open-source projects</text>
   ${(raw ? wrap(raw, T.micro, IW, 2) : [sub]).map((ln, i) =>
     `<text x="${PAD}" y="${203 + i * 35}" font-family="${FONT}" font-size="${T.micro}" font-weight="500" fill="${C.dim}">${ln}</text>`).join('')}`;
 
@@ -514,7 +345,7 @@ export function growth(d, t, mode = 'm') {
     <stop offset="100%" stop-color="${m.a}" stop-opacity="0"/>
   </linearGradient>
   ${card(H, m, W)}
-  ${head(last30 > 0 ? `<tspan fill="#30D158" font-weight="700">▲ +${last30}</tspan> in the last 30 days` : 'tracking growth from here')}
+  ${head(last30 > 0 ? `<tspan fill="${G.saffron}" font-weight="700">▲ +${last30}</tspan> in the last 30 days` : 'tracking growth from here')}
   ${grid}
   <path d="${area}" fill="url(#gfill)"/>
   <path d="${line}" fill="none" stroke="${m.a}" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"
@@ -530,37 +361,13 @@ export function growth(d, t, mode = 'm') {
 </svg>`;
 }
 
-/**
- * Footer wave. Replaces capsule-render.vercel.app, which has started
- * answering 403 intermittently.
- */
+/** Footer: one course of finished tile. */
 export function footer(t, mode = 'm') {
-  const { W } = geo(mode);
-  const m = t.mood, H = mode === 'w' ? 118 : 128;
-  // Three layers, each a full period wider than the canvas and drifting
-  // sideways, so the crests never sit still or line up.
-  const layer = (y, op, dur, amp, shift) => {
-    const w = W * 1.5;
-    const d = `M${-W / 2},${y} ` +
-      `C ${-W / 4},${y - amp} ${0},${y + amp} ${W / 4},${y} ` +
-      `C ${W / 2},${y - amp} ${(W * 3) / 4},${y + amp} ${W},${y} ` +
-      `C ${(W * 5) / 4},${y - amp} ${(W * 3) / 2},${y + amp} ${w},${y} ` +
-      `L${w},${H} L${-W / 2},${H} Z`;
-    return `<path fill="url(#wave)" fill-opacity="${op}" d="${d}">
-      <animateTransform attributeName="transform" type="translate"
-        values="${shift} 0;${shift - W / 2} 0" dur="${dur}s" repeatCount="indefinite"/>
-    </path>`;
-  };
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img"
-  aria-label="Decorative footer">
+  const { W, wide } = geo(mode), H = wide ? 92 : 84, s = wide ? 64 : 60;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Tile border">
   <title>Mahdi Mortazavi · مهدی مرتضوی</title>
-  ${defs(m)}
-  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="${m.a}"/><stop offset="100%" stop-color="${m.b}"/>
-  </linearGradient>
-  <rect width="${W}" height="${H}" fill="${C.bg}"/>
-  ${layer(54, .16, 19, 32, 0)}${layer(74, .26, 13, 24, 150)}${layer(93, .46, 9, 16, 300)}
-  <rect x="0" y="0" width="${W}" height="2.5" fill="url(#hair)"/>
+  <rect width="${W}" height="${H}" rx="14" fill="${G.ground}"/>
+  ${band(14, (H - s) / 2, W - 28, s)}
 </svg>`;
 }
 
@@ -574,15 +381,9 @@ export function signature(cfg, t) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img"
   aria-label="Built by ${esc(cfg.name)} — ${esc(cfg.tagline)}">
   <title>Built by ${esc(cfg.name)} · ${esc(cfg.nameFa)}</title>
-  ${defs(m)}${card(H, m, W, false)}
-  <g filter="url(#soft)" opacity=".6"><ellipse cx="90" cy="84" rx="200" ry="110" fill="url(#aura1)"/></g>
-  <circle cx="92" cy="84" r="34" fill="url(#mark)"/>
-  <circle cx="92" cy="84" r="34" fill="none" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/>
-  <circle cx="92" cy="84" r="46" fill="none" stroke="#FFFFFF" stroke-opacity=".4" stroke-width="1.6" stroke-dasharray="4 10" stroke-linecap="round">
-    <animateTransform attributeName="transform" type="rotate" from="0 92 84" to="360 92 84" dur="16s" repeatCount="indefinite"/></circle>
-  <text x="92" y="97" text-anchor="middle" font-family="${FONT}" font-size="34" font-weight="800" fill="#FFFFFF">M</text>
-  <text x="166" y="58" font-family="${MONO}" font-size="21" font-weight="700" letter-spacing="2.6" fill="${m.b}">BUILT BY</text>
-  <text x="164" y="104" font-family="${FONT}" font-size="42" font-weight="800" letter-spacing="-1" fill="${C.txt}">${esc(cfg.name)}</text>
+  ${defs(m)}${card(H, m, W)}
+  <path d="${khatam(92, 84, 52)}" fill="${G.turquoise}"/><path d="${khatam(92, 84, 24)}" fill="${G.saffron}"/><path d="${khatam(92, 84, 10)}" fill="${C.txt}"/>
+  ${display(164, 92, `Built by ${cfg.name}`, 48, C.txt)}
   <circle cx="174" cy="134" r="6.5" fill="${open ? C.green : C.dim}"/>
   ${open ? `<circle cx="174" cy="134" r="6.5" fill="none" stroke="${C.green}"><animate attributeName="r" values="6.5;15;6.5" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/></circle>` : ''}
   <text x="192" y="142" font-family="${FONT}" font-size="25" font-weight="600" fill="${C.muted}">${esc(open ? cfg.status.short : 'CTO & product engineer')} · see my other work</text>

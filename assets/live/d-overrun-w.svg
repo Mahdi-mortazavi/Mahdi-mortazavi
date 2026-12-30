@@ -2,55 +2,16 @@
   <title>How Overrun works: the browser predicts the local player at 60 Hz while a Cloudflare Durable Object runs the same simulation at 20 Hz as the authority</title>
   
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07090E"/>
-      <stop offset="55%" stop-color="#0B0F18"/>
-      <stop offset="100%" stop-color="#10151F"/>
-    </linearGradient>
-    <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
-    </linearGradient>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    <filter id="coreglow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+    <linearGradient id="bg"><stop stop-color="#10295C" stop-opacity="1"/></linearGradient><linearGradient id="glass"><stop stop-color="#18366F" stop-opacity="1"/></linearGradient><linearGradient id="mark"><stop stop-color="#35C2B4" stop-opacity="1"/></linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72.00 36.00L61.46 46.54L61.46 61.46L46.54 61.46L36.00 72.00L25.46 61.46L10.54 61.46L10.54 46.54L0.00 36.00L10.54 25.46L10.54 10.54L25.46 10.54L36.00 0.00L46.54 10.54L61.46 10.54L61.46 25.46Z" fill="none" stroke="#6D95EA" stroke-opacity=".13" stroke-width="1.4"/>
     </pattern>
   </defs>
-  <rect width="1600" height="400" rx="22" fill="url(#bg)"/>
-  <g filter="url(#soft)" opacity=".8">
-    <ellipse cx="1540" cy="40" rx="384" ry="200" fill="url(#aura1)"/>
-    <ellipse cx="60" cy="420" rx="416" ry="200" fill="url(#aura2)"/>
-  </g>
-  <rect width="1600" height="400" rx="22" fill="url(#grid)"/>
-  <rect x="0" y="0" width="1600" height="3" fill="url(#hair)"/><text x="64" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="23" font-weight="700" letter-spacing="2.6" fill="#0A84FF">OVERRUN · ONE SIMULATION, TWO CLOCKS</text><g>
-    <rect x="64" y="112" width="571" height="196" rx="26" fill="url(#glass)"/>
-    <rect x="64" y="112" width="571" height="196" rx="26" fill="none" stroke="rgba(255,255,255,.14)"/>
-    <path d="M 90 112.75 H 609" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  </g>
-    <text x="94" y="170" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="-.5" fill="#F5F5F7">Browser · PWA · APK</text>
-    <text x="94" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#0A84FF">SIM @ 60 HZ</text><text x="94" y="246" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="500" fill="#A9AEBA">predicts you instantly</text><path d="M645 210 H955" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="2" stroke-dasharray="5 8" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="26;0" dur="1.2s" repeatCount="indefinite"/></path>
+  <rect width="1600" height="400" rx="14" fill="#10295C"/>
+  <rect width="1600" height="400" rx="14" fill="url(#grid)"/>
+  <rect x="12" y="12" width="1576" height="376" rx="7" fill="none" stroke="#3C61A8" stroke-width="2"/><g transform="translate(64 76) scale(0.046)" fill="#F6F1E4"><path transform="translate(0)" d="M50 -367Q50 -443 79 -511Q108 -579 159 -632Q211 -684 279 -714Q347 -744 424 -744Q502 -744 570 -714Q638 -684 690 -632Q743 -579 772 -511Q802 -443 802 -367Q802 -289 772 -221Q743 -153 690 -102Q638 -50 570 -21Q502 8 425 8Q347 8 279 -21Q211 -50 160 -102Q108 -153 79 -221Q50 -289 50 -367ZM200 -367Q200 -302 230 -249Q261 -195 313 -164Q365 -132 430 -132Q493 -132 544 -164Q594 -195 623 -248Q652 -302 652 -367Q652 -434 622 -488Q592 -541 541 -572Q490 -604 426 -604Q362 -604 311 -572Q260 -541 230 -488Q200 -434 200 -367Z"/><path transform="translate(852)" d="M199 -437 210 -359 208 -366Q231 -407 273 -432Q315 -458 376 -458Q438 -458 480 -422Q521 -385 522 -327V0H382V-275Q381 -304 366 -322Q352 -339 318 -339Q269 -339 240 -294Q212 -248 212 -178V0H72V-437Z"/><path transform="translate(1446)" d="M287 12Q207 12 152 -18Q96 -48 67 -101Q38 -154 38 -223Q38 -289 72 -342Q106 -395 163 -426Q220 -458 290 -458Q384 -458 444 -404Q505 -349 523 -246L183 -138L152 -214L398 -297L369 -284Q361 -310 340 -330Q320 -349 279 -349Q232 -349 204 -317Q176 -285 176 -231Q176 -170 209 -138Q242 -107 290 -107Q313 -107 334 -115Q356 -123 377 -136L439 -32Q404 -12 364 0Q323 12 287 12Z"/><path transform="translate(2279)" d="M214 9Q160 9 114 -10Q67 -29 35 -63L93 -140Q125 -111 152 -98Q180 -86 202 -86Q228 -86 245 -94Q262 -102 262 -120Q262 -137 248 -147Q235 -157 214 -164Q193 -170 169 -177Q109 -196 82 -232Q56 -269 56 -312Q56 -345 74 -378Q91 -412 130 -434Q168 -457 229 -457Q284 -457 322 -446Q360 -435 394 -410L341 -328Q322 -343 298 -354Q275 -364 255 -365Q228 -366 213 -356Q198 -345 198 -331Q197 -312 212 -301Q228 -290 252 -284Q276 -278 299 -270Q346 -254 374 -224Q402 -195 402 -146Q402 -106 382 -70Q361 -35 320 -13Q278 9 214 9Z"/><path transform="translate(2726)" d="M72 -437H212V0H72ZM69 -592Q69 -623 94 -643Q118 -663 146 -663Q174 -663 198 -643Q221 -623 221 -592Q221 -561 198 -542Q174 -522 146 -522Q118 -522 94 -542Q69 -561 69 -592Z"/><path transform="translate(3010)" d="M199 -437 210 -360 208 -366Q234 -410 273 -434Q312 -459 367 -459Q420 -459 456 -437Q492 -415 503 -369L498 -368Q526 -409 566 -434Q605 -459 648 -459Q713 -459 752 -422Q790 -386 791 -328V0H652V-270Q651 -299 643 -318Q635 -336 606 -338Q572 -338 548 -314Q525 -291 514 -254Q502 -218 502 -179V0H362V-270Q361 -299 352 -318Q342 -336 313 -338Q280 -338 258 -314Q235 -291 224 -255Q212 -219 212 -181V0H72V-437Z"/><path transform="translate(3873)" d="M213 21Q154 21 114 -16Q74 -52 72 -110V-437H212V-162Q214 -133 227 -116Q240 -98 271 -98Q302 -98 324 -119Q347 -140 360 -176Q372 -213 372 -259V-437H512V0H385L374 -80L376 -71Q354 -30 313 -4Q272 21 213 21Z"/><path transform="translate(4457)" d="M72 -789H212V0H72Z"/><path transform="translate(4741)" d="M256 12Q195 12 146 -12Q96 -37 67 -88Q38 -139 38 -218Q38 -292 68 -346Q98 -400 147 -430Q196 -459 251 -459Q316 -459 350 -438Q383 -416 405 -390L399 -373L412 -437H542V0H402V-95L413 -65Q411 -65 401 -54Q391 -42 372 -26Q352 -11 324 0Q295 12 256 12ZM296 -102Q334 -102 360 -118Q386 -135 402 -168V-275Q390 -307 360 -326Q331 -345 291 -345Q261 -345 236 -330Q210 -314 195 -287Q180 -260 180 -225Q180 -190 196 -162Q212 -134 238 -118Q265 -102 296 -102Z"/><path transform="translate(5355)" d="M113 -629H253V-439H359V-330H253V0H113V-330H45V-439H113Z"/><path transform="translate(5749)" d="M72 -437H212V0H72ZM69 -592Q69 -623 94 -643Q118 -663 146 -663Q174 -663 198 -643Q221 -623 221 -592Q221 -561 198 -542Q174 -522 146 -522Q118 -522 94 -542Q69 -561 69 -592Z"/><path transform="translate(6033)" d="M38 -224Q38 -291 70 -344Q101 -397 158 -428Q215 -458 289 -458Q364 -458 419 -428Q474 -397 504 -344Q533 -291 533 -224Q533 -157 504 -104Q474 -50 419 -19Q364 12 287 12Q215 12 158 -16Q102 -44 70 -97Q38 -150 38 -224ZM179 -223Q179 -189 193 -162Q207 -134 231 -118Q255 -102 285 -102Q334 -102 363 -136Q392 -171 392 -223Q392 -275 363 -310Q334 -344 285 -344Q255 -344 231 -328Q207 -312 193 -285Q179 -258 179 -223Z"/><path transform="translate(6604)" d="M199 -437 210 -359 208 -366Q231 -407 273 -432Q315 -458 376 -458Q438 -458 480 -422Q521 -385 522 -327V0H382V-275Q381 -304 366 -322Q352 -339 318 -339Q269 -339 240 -294Q212 -248 212 -178V0H72V-437Z"/><path transform="translate(7198)" d="M188 -88Q166 -35 144 17Q122 69 100 122H-12Q8 69 28 17Q47 -35 67 -88Z"/><path transform="translate(7683)" d="M113 -629H253V-439H359V-330H253V0H113V-330H45V-439H113Z"/><path transform="translate(8077)" d="M384 -437 480 -212 454 -210 538 -437H674L477 26L337 -264L209 26L10 -437H146L252 -194L204 -201L288 -387L265 -437Z"/><path transform="translate(8761)" d="M38 -224Q38 -291 70 -344Q101 -397 158 -428Q215 -458 289 -458Q364 -458 419 -428Q474 -397 504 -344Q533 -291 533 -224Q533 -157 504 -104Q474 -50 419 -19Q364 12 287 12Q215 12 158 -16Q102 -44 70 -97Q38 -150 38 -224ZM179 -223Q179 -189 193 -162Q207 -134 231 -118Q255 -102 285 -102Q334 -102 363 -136Q392 -171 392 -223Q392 -275 363 -310Q334 -344 285 -344Q255 -344 231 -328Q207 -312 193 -285Q179 -258 179 -223Z"/><path transform="translate(9612)" d="M443 -39Q414 -16 370 -2Q327 12 285 12Q210 12 154 -16Q99 -43 68 -94Q38 -146 38 -219Q38 -292 71 -344Q104 -395 158 -422Q211 -449 270 -449Q329 -449 372 -433Q416 -417 447 -391L379 -301Q365 -312 340 -324Q316 -335 283 -335Q254 -335 230 -320Q206 -305 192 -279Q178 -253 178 -219Q178 -187 193 -160Q208 -133 234 -118Q261 -102 297 -102Q320 -102 340 -108Q359 -115 373 -127Z"/><path transform="translate(10091)" d="M72 -789H212V0H72Z"/><path transform="translate(10375)" d="M38 -224Q38 -291 70 -344Q101 -397 158 -428Q215 -458 289 -458Q364 -458 419 -428Q474 -397 504 -344Q533 -291 533 -224Q533 -157 504 -104Q474 -50 419 -19Q364 12 287 12Q215 12 158 -16Q102 -44 70 -97Q38 -150 38 -224ZM179 -223Q179 -189 193 -162Q207 -134 231 -118Q255 -102 285 -102Q334 -102 363 -136Q392 -171 392 -223Q392 -275 363 -310Q334 -344 285 -344Q255 -344 231 -328Q207 -312 193 -285Q179 -258 179 -223Z"/><path transform="translate(10946)" d="M443 -39Q414 -16 370 -2Q327 12 285 12Q210 12 154 -16Q99 -43 68 -94Q38 -146 38 -219Q38 -292 71 -344Q104 -395 158 -422Q211 -449 270 -449Q329 -449 372 -433Q416 -417 447 -391L379 -301Q365 -312 340 -324Q316 -335 283 -335Q254 -335 230 -320Q206 -305 192 -279Q178 -253 178 -219Q178 -187 193 -160Q208 -133 234 -118Q261 -102 297 -102Q320 -102 340 -108Q359 -115 373 -127Z"/><path transform="translate(11425)" d="M72 0V-789H212V0ZM323 -297 521 0H358L231 -217ZM170 -121 156 -254 420 -448 505 -373Z"/><path transform="translate(11971)" d="M214 9Q160 9 114 -10Q67 -29 35 -63L93 -140Q125 -111 152 -98Q180 -86 202 -86Q228 -86 245 -94Q262 -102 262 -120Q262 -137 248 -147Q235 -157 214 -164Q193 -170 169 -177Q109 -196 82 -232Q56 -269 56 -312Q56 -345 74 -378Q91 -412 130 -434Q168 -457 229 -457Q284 -457 322 -446Q360 -435 394 -410L341 -328Q322 -343 298 -354Q275 -364 255 -365Q228 -366 213 -356Q198 -345 198 -331Q197 -312 212 -301Q228 -290 252 -284Q276 -278 299 -270Q346 -254 374 -224Q402 -195 402 -146Q402 -106 382 -70Q361 -35 320 -13Q278 9 214 9Z"/></g><rect x="64" y="112" width="571" height="196" rx="12" fill="#18366F" stroke="#3C61A8" stroke-width="1.6"/>
+    <text x="94" y="170" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="-.5" fill="#F6F1E4">Browser · PWA · APK</text>
+    <text x="94" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#35C2B4">SIM @ 60 HZ</text><text x="94" y="246" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="500" fill="#C3D0EA">predicts you instantly</text><path d="M645 210 H955" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="2" stroke-dasharray="5 8" stroke-linecap="round"><animate attributeName="stroke-dashoffset" values="26;0" dur="1.2s" repeatCount="indefinite"/></path>
           <circle r="5.5" fill="url(#mark)">
       <animateMotion dur="2.4s" begin="-0.00s" repeatCount="indefinite" path="M645 210 H955" />
     </circle><circle r="5.5" fill="url(#mark)">
@@ -58,11 +19,7 @@
     </circle><circle r="5.5" fill="url(#mark)">
       <animateMotion dur="2.4s" begin="-1.60s" repeatCount="indefinite" path="M645 210 H955" />
     </circle>
-          <text x="800" y="188" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" fill="#7F8898">quantised binary WebSocket</text><g>
-    <rect x="965" y="112" width="571" height="196" rx="26" fill="url(#glass)"/>
-    <rect x="965" y="112" width="571" height="196" rx="26" fill="none" stroke="rgba(255,255,255,.14)"/>
-    <path d="M 991 112.75 H 1510" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  </g>
-    <text x="995" y="170" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="-.5" fill="#F5F5F7">Durable Object</text>
-    <text x="995" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#0A84FF">SAME SIM @ 20 HZ</text><text x="995" y="246" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="500" fill="#A9AEBA">sole authority per match</text><text x="64" y="362" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="600" fill="#A9AEBA">Client and server run the same file, so prediction cannot drift from the authority.</text>
+          <text x="800" y="188" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="600" fill="#9DB1DA">quantised binary WebSocket</text><rect x="965" y="112" width="571" height="196" rx="12" fill="#18366F" stroke="#3C61A8" stroke-width="1.6"/>
+    <text x="995" y="170" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="-.5" fill="#F6F1E4">Durable Object</text>
+    <text x="995" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#35C2B4">SAME SIM @ 20 HZ</text><text x="995" y="246" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="500" fill="#C3D0EA">sole authority per match</text><text x="64" y="362" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="600" fill="#C3D0EA">Client and server run the same file, so prediction cannot drift from the authority.</text>
 </svg>

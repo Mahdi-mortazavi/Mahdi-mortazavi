@@ -3,52 +3,15 @@
   <title>Overrun — A browser arena shooter that installs like an app, plays offline and takes eight players online. Zero asset files.</title>
   
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07090E"/>
-      <stop offset="55%" stop-color="#0B0F18"/>
-      <stop offset="100%" stop-color="#10151F"/>
-    </linearGradient>
-    <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
-    </linearGradient>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    <filter id="coreglow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+    <linearGradient id="bg"><stop stop-color="#10295C" stop-opacity="1"/></linearGradient><linearGradient id="glass"><stop stop-color="#18366F" stop-opacity="1"/></linearGradient><linearGradient id="mark"><stop stop-color="#35C2B4" stop-opacity="1"/></linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72.00 36.00L61.46 46.54L61.46 61.46L46.54 61.46L36.00 72.00L25.46 61.46L10.54 61.46L10.54 46.54L0.00 36.00L10.54 25.46L10.54 10.54L25.46 10.54L36.00 0.00L46.54 10.54L61.46 10.54L61.46 25.46Z" fill="none" stroke="#6D95EA" stroke-opacity=".13" stroke-width="1.4"/>
     </pattern>
   </defs>
-  <rect width="1600" height="320" rx="22" fill="url(#bg)"/>
-  
-  <rect width="1600" height="320" rx="22" fill="url(#grid)"/>
-  <rect x="0" y="0" width="1600" height="3" fill="url(#hair)"/>
-  <g filter="url(#soft)" opacity=".55"><ellipse cx="224" cy="160" rx="230" ry="150" fill="url(#aura1)"/></g>
-  <g>
-    <rect x="64" y="44" width="330" height="232" rx="28" fill="url(#glass)"/>
-    <rect x="64" y="44" width="330" height="232" rx="28" fill="none" stroke="rgba(255,255,255,.14)"/>
-    <path d="M 92 44.75 H 366" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  </g>
+  <rect width="1600" height="320" rx="14" fill="#10295C"/>
+  <rect width="1600" height="320" rx="14" fill="url(#grid)"/>
+  <rect x="12" y="12" width="1576" height="296" rx="7" fill="none" stroke="#3C61A8" stroke-width="2"/>
+  <rect x="64" y="44" width="330" height="232" rx="12" fill="#18366F" stroke="#3C61A8" stroke-width="1.6"/>
       <g transform="translate(79 60)">
   <circle cx="150" cy="100" r="82" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="2"/>
   <circle cx="150" cy="100" r="52" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity=".16" stroke-width="1.5"/>
@@ -58,34 +21,33 @@
     <path d="M150 100 L150 18 A82 82 0 0 1 221 59 Z" fill="url(#mark)" fill-opacity=".3"/>
     <animateTransform attributeName="transform" type="rotate" from="0 150 100" to="360 150 100" dur="4s" repeatCount="indefinite"/>
   </g>
-  <circle r="5" fill="#FF375F">
-      <animate attributeName="cx" values="223.3;150" dur="4s" begin="-0s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="126.7;100" dur="4s" begin="-0s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.72;.8" dur="4s" begin="-0s" repeatCount="indefinite"/>
-    </circle><circle r="5" fill="#FF375F">
+  <circle r="5" fill="#D0694F">
+      <animate attributeName="cx" values="223.3;150" dur="4s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="126.7;100" dur="4s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.72;.8" dur="4s" begin="0s" repeatCount="indefinite"/>
+    </circle><circle r="5" fill="#D0694F">
       <animate attributeName="cx" values="123.3;150" dur="4s" begin="-0.9s" repeatCount="indefinite"/>
       <animate attributeName="cy" values="173.3;100" dur="4s" begin="-0.9s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.72;.8" dur="4s" begin="-0.9s" repeatCount="indefinite"/>
-    </circle><circle r="5" fill="#FF375F">
+    </circle><circle r="5" fill="#D0694F">
       <animate attributeName="cx" values="74.7;150" dur="4s" begin="-1.8s" repeatCount="indefinite"/>
       <animate attributeName="cy" values="79.8;100" dur="4s" begin="-1.8s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.72;.8" dur="4s" begin="-1.8s" repeatCount="indefinite"/>
-    </circle><circle r="5" fill="#FF375F">
+    </circle><circle r="5" fill="#D0694F">
       <animate attributeName="cx" values="123.3;150" dur="4s" begin="-2.6s" repeatCount="indefinite"/>
       <animate attributeName="cy" values="26.7;100" dur="4s" begin="-2.6s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.72;.8" dur="4s" begin="-2.6s" repeatCount="indefinite"/>
-    </circle><circle r="5" fill="#FF375F">
+    </circle><circle r="5" fill="#D0694F">
       <animate attributeName="cx" values="209.8;150" dur="4s" begin="-3.3s" repeatCount="indefinite"/>
       <animate attributeName="cy" values="49.9;100" dur="4s" begin="-3.3s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.72;.8" dur="4s" begin="-3.3s" repeatCount="indefinite"/>
     </circle>
   <path d="M150 88 l10 20 -10 -5 -10 5z" fill="#FFFFFF"/></g>
-      <text x="440" y="92" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="23" font-weight="700" letter-spacing="2.6" fill="#0A84FF">REALTIME MULTIPLAYER · EDGE</text>
-      <text x="437" y="162" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="-2" fill="#F5F5F7">Overrun</text>
-      <text x="440" y="212" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="500" fill="#A9AEBA">A browser arena shooter that installs like an</text><text x="440" y="252" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="500" fill="#A9AEBA">app, plays offline and takes eight players</text><text x="440" y="292" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="500" fill="#A9AEBA">online. Zero asset files.</text>
-      <g transform="translate(1512 52)" stroke="#A9AEBA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <g transform="translate(437 134) scale(0.074)" fill="#F6F1E4"><path transform="translate(0)" d="M50 -367Q50 -443 79 -511Q108 -579 159 -632Q211 -684 279 -714Q347 -744 424 -744Q502 -744 570 -714Q638 -684 690 -632Q743 -579 772 -511Q802 -443 802 -367Q802 -289 772 -221Q743 -153 690 -102Q638 -50 570 -21Q502 8 425 8Q347 8 279 -21Q211 -50 160 -102Q108 -153 79 -221Q50 -289 50 -367ZM200 -367Q200 -302 230 -249Q261 -195 313 -164Q365 -132 430 -132Q493 -132 544 -164Q594 -195 623 -248Q652 -302 652 -367Q652 -434 622 -488Q592 -541 541 -572Q490 -604 426 -604Q362 -604 311 -572Q260 -541 230 -488Q200 -434 200 -367Z"/><path transform="translate(852)" d="M272 9 10 -437H176L325 -135L239 -138L368 -437H524L276 9Z"/><path transform="translate(1386)" d="M287 12Q207 12 152 -18Q96 -48 67 -101Q38 -154 38 -223Q38 -289 72 -342Q106 -395 163 -426Q220 -458 290 -458Q384 -458 444 -404Q505 -349 523 -246L183 -138L152 -214L398 -297L369 -284Q361 -310 340 -330Q320 -349 279 -349Q232 -349 204 -317Q176 -285 176 -231Q176 -170 209 -138Q242 -107 290 -107Q313 -107 334 -115Q356 -123 377 -136L439 -32Q404 -12 364 0Q323 12 287 12Z"/><path transform="translate(1939)" d="M198 -437 211 -317 208 -335Q227 -374 260 -402Q293 -429 326 -444Q358 -459 375 -459L368 -319Q319 -325 284 -303Q249 -281 230 -245Q211 -209 211 -171V0H72V-437Z"/><path transform="translate(2349)" d="M198 -437 211 -317 208 -335Q227 -374 260 -402Q293 -429 326 -444Q358 -459 375 -459L368 -319Q319 -325 284 -303Q249 -281 230 -245Q211 -209 211 -171V0H72V-437Z"/><path transform="translate(2759)" d="M213 21Q154 21 114 -16Q74 -52 72 -110V-437H212V-162Q214 -133 227 -116Q240 -98 271 -98Q302 -98 324 -119Q347 -140 360 -176Q372 -213 372 -259V-437H512V0H385L374 -80L376 -71Q354 -30 313 -4Q272 21 213 21Z"/><path transform="translate(3343)" d="M199 -437 210 -359 208 -366Q231 -407 273 -432Q315 -458 376 -458Q438 -458 480 -422Q521 -385 522 -327V0H382V-275Q381 -304 366 -322Q352 -339 318 -339Q269 -339 240 -294Q212 -248 212 -178V0H72V-437Z"/></g>
+      <text x="440" y="192" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="500" fill="#C3D0EA">A browser arena shooter that installs like an</text><text x="440" y="233" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="500" fill="#C3D0EA">app, plays offline and takes eight players</text><text x="440" y="274" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="500" fill="#C3D0EA">online. Zero asset files.</text>
+      <g transform="translate(1512 52)" stroke="#C3D0EA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M0 22 L22 0 M4 0 H22 V18"/></g>
       
-    <text x="1536" y="174" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="800" letter-spacing="-.6" fill="#F5F5F7">JavaScript</text>
-    <text x="1536" y="220" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="2" fill="#0A84FF">NEW</text>
+    <text x="1536" y="174" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="800" letter-spacing="-.6" fill="#F6F1E4">JavaScript</text>
+    <text x="1536" y="220" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="2" fill="#35C2B4">NEW</text>
 </svg>

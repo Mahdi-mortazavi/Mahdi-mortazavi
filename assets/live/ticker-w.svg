@@ -1,75 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="132" viewBox="0 0 1600 132" role="img" aria-label="Latest: SHIPPED relay v2.15.1 · 3h ago. STARS +13 stars this week · 429 in total. FOLLOWERS +5 new followers this week. THIS WEEK 448 contributions · relay. STARRED CluvexStudio/Aether · 43 days ago. DOWNLOADS 19,846 installs of my releases so far">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="132" viewBox="0 0 1600 132" role="img" aria-label="Latest: SHIPPED relay v2.15.1 · 12h ago. STARS +13 stars this week · 429 in total. FOLLOWERS +5 new followers this week. THIS WEEK 448 contributions · relay. DOWNLOADS 19,846 installs of my releases so far. RELEASES 65 versions shipped across 7 projects">
   <title>Live headlines from Mahdi Mortazavi's GitHub activity</title>
   
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07090E"/>
-      <stop offset="55%" stop-color="#0B0F18"/>
-      <stop offset="100%" stop-color="#10151F"/>
-    </linearGradient>
-    <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
-    </linearGradient>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    <filter id="coreglow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+    <linearGradient id="bg"><stop stop-color="#10295C" stop-opacity="1"/></linearGradient><linearGradient id="glass"><stop stop-color="#18366F" stop-opacity="1"/></linearGradient><linearGradient id="mark"><stop stop-color="#35C2B4" stop-opacity="1"/></linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72.00 36.00L61.46 46.54L61.46 61.46L46.54 61.46L36.00 72.00L25.46 61.46L10.54 61.46L10.54 46.54L0.00 36.00L10.54 25.46L10.54 10.54L25.46 10.54L36.00 0.00L46.54 10.54L61.46 10.54L61.46 25.46Z" fill="none" stroke="#6D95EA" stroke-opacity=".13" stroke-width="1.4"/>
     </pattern>
   </defs>
-  <rect width="1600" height="132" rx="22" fill="url(#bg)"/>
-  <g filter="url(#soft)" opacity=".8"><ellipse cx="1560" cy="20" rx="352" ry="120" fill="url(#aura1)"/>
-  <ellipse cx="40" cy="132" rx="320" ry="120" fill="url(#aura2)"/></g>
-  <rect width="1600" height="132" rx="22" fill="url(#grid)"/><rect width="1600" height="3" fill="url(#hair)"/>
-  <rect x="64" y="32" width="150" height="52" rx="26" fill="#30D158" fill-opacity=".12" stroke="#30D158" stroke-opacity=".45" stroke-width="1.4"/>
-  <circle cx="94" cy="58" r="7" fill="#30D158"/>
-  <circle cx="94" cy="58" r="7" fill="none" stroke="#30D158"><animate attributeName="r" values="7;17;7" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/></circle>
-  <text x="116" y="67" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="3" fill="#D7FBE0">LIVE</text>
+  <rect width="1600" height="132" rx="14" fill="#10295C"/>
+  <rect width="1600" height="132" rx="14" fill="url(#grid)"/>
+  <rect x="12" y="12" width="1576" height="108" rx="7" fill="none" stroke="#3C61A8" stroke-width="2"/>
+  <rect x="64" y="32" width="150" height="52" rx="26" fill="#6FD88C" fill-opacity=".12" stroke="#6FD88C" stroke-opacity=".45" stroke-width="1.4"/>
+  <circle cx="94" cy="58" r="7" fill="#6FD88C"/>
+  <circle cx="94" cy="58" r="7" fill="none" stroke="#6FD88C"><animate attributeName="r" values="7;17;7" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/></circle>
+  <text x="116" y="67" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="3" fill="#F6F1E4">LIVE</text>
   <g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.0000;0.0350;0.1317;0.1667;1.0000" dur="20.4s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="0 26;0 26;0 0;0 0;0 -26;0 -26" keyTimes="0.0000;0.0000;0.0350;0.1317;0.1667;1.0000" dur="20.4s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.6 0 .8 .2;0 0 1 1"/>
-      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F5F5F7"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#30D158">SHIPPED</tspan><tspan dx="20">relay v2.15.1 · 3h ago</tspan></text>
+      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F6F1E4"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#6FD88C">SHIPPED</tspan><tspan dx="20">relay v2.15.1 · 12h ago</tspan></text>
     </g><g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1667;0.2017;0.2983;0.3333;1.0000" dur="20.4s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="0 26;0 26;0 0;0 0;0 -26;0 -26" keyTimes="0.0000;0.1667;0.2017;0.2983;0.3333;1.0000" dur="20.4s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.6 0 .8 .2;0 0 1 1"/>
-      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F5F5F7"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#0A84FF">STARS</tspan><tspan dx="20">+13 stars this week · 429 in total</tspan></text>
+      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F6F1E4"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#35C2B4">STARS</tspan><tspan dx="20">+13 stars this week · 429 in total</tspan></text>
     </g><g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.3333;0.3683;0.4650;0.5000;1.0000" dur="20.4s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="0 26;0 26;0 0;0 0;0 -26;0 -26" keyTimes="0.0000;0.3333;0.3683;0.4650;0.5000;1.0000" dur="20.4s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.6 0 .8 .2;0 0 1 1"/>
-      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F5F5F7"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#0A84FF">FOLLOWERS</tspan><tspan dx="20">+5 new followers this week</tspan></text>
+      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F6F1E4"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#35C2B4">FOLLOWERS</tspan><tspan dx="20">+5 new followers this week</tspan></text>
     </g><g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.5000;0.5350;0.6317;0.6667;1.0000" dur="20.4s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="0 26;0 26;0 0;0 0;0 -26;0 -26" keyTimes="0.0000;0.5000;0.5350;0.6317;0.6667;1.0000" dur="20.4s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.6 0 .8 .2;0 0 1 1"/>
-      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F5F5F7"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#30D158">THIS WEEK</tspan><tspan dx="20">448 contributions · relay</tspan></text>
+      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F6F1E4"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#6FD88C">THIS WEEK</tspan><tspan dx="20">448 contributions · relay</tspan></text>
     </g><g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.6667;0.7017;0.7983;0.8333;1.0000" dur="20.4s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="0 26;0 26;0 0;0 0;0 -26;0 -26" keyTimes="0.0000;0.6667;0.7017;0.7983;0.8333;1.0000" dur="20.4s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.6 0 .8 .2;0 0 1 1"/>
-      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F5F5F7"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#A9AEBA">STARRED</tspan><tspan dx="20">CluvexStudio/Aether · 43 days ago</tspan></text>
+      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F6F1E4"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#C3D0EA">DOWNLOADS</tspan><tspan dx="20">19,846 installs of my releases so far</tspan></text>
     </g><g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.8333;0.8683;0.9650;1.0000;1.0000" dur="20.4s" repeatCount="indefinite"/>
       <animateTransform attributeName="transform" type="translate" values="0 26;0 26;0 0;0 0;0 -26;0 -26" keyTimes="0.0000;0.8333;0.8683;0.9650;1.0000;1.0000" dur="20.4s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.6 0 .8 .2;0 0 1 1"/>
-      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F5F5F7"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#A9AEBA">DOWNLOADS</tspan><tspan dx="20">19,846 installs of my releases so far</tspan></text>
+      <text x="250" y="78" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#F6F1E4"><tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#C3D0EA">RELEASES</tspan><tspan dx="20">65 versions shipped across 7 projects</tspan></text>
     </g><rect x="1292" y="62" width="34" height="6" rx="3" fill="#FFFFFF" fill-opacity=".14"/>
       <rect x="1292" y="62" width="0" height="6" rx="3" fill="url(#mark)">
         <animate attributeName="width" values="0;0;34;0;0" keyTimes="0;0.0000;0.1667;0.1668;1" dur="20.4s" repeatCount="indefinite"/></rect><rect x="1334" y="62" width="34" height="6" rx="3" fill="#FFFFFF" fill-opacity=".14"/>

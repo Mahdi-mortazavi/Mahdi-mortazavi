@@ -1,18 +1,17 @@
-// Brand + time-aware theming (Tehran clock) for all generated SVGs.
+// One material for every generated SVG: Isfahan haft-rang tile. Lapis ground,
+// turquoise and saffron glaze, cream line. See kashi/kashi.mjs for the palette.
+import { GLAZE as G } from '../../kashi/kashi.mjs';
+import { khatam } from '../../kashi/kashi.mjs';
+import { display, displayW, nameFa } from './lib-font.mjs';
+export { display, displayW, nameFa, G, khatam };
 export const C = {
-  bg: '#07090E', bg2: '#0B0F18', panel: '#141922',
-  txt: '#F5F5F7', muted: '#A9AEBA', dim: '#7F8898',
-  stroke: 'rgba(255,255,255,.14)', accent: '#0A84FF', green: '#30D158',
+  bg: G.deep, bg2: G.ground, panel: G.niche,
+  txt: G.cream, muted: G.muted, dim: G.dim,
+  stroke: G.line, accent: G.turquoise, green: '#6FD88C',
 };
 
-// Four moods, keyed to the hour in Tehran.
-const MOODS = [
-  { id:'night', from:0,  to:5,  a:'#5E5CE6', b:'#0A84FF', fa:'شب بخیر',    en:'Good night',    icon:'🌙' },
-  { id:'dawn',  from:5,  to:9,  a:'#FF9F0A', b:'#FF375F', fa:'صبح بخیر',   en:'Good morning',  icon:'🌅' },
-  { id:'day',   from:9,  to:17, a:'#0A84FF', b:'#30D1D0', fa:'روز بخیر',   en:'Good afternoon',icon:'☀️' },
-  { id:'dusk',  from:17, to:21, a:'#5E5CE6', b:'#FF375F', fa:'عصر بخیر',   en:'Good evening',  icon:'🌇' },
-  { id:'night2',from:21, to:24, a:'#5E5CE6', b:'#0A84FF', fa:'شب بخیر',    en:'Good night',    icon:'🌙' },
-];
+// The glaze every card is drawn in: `a` fills, `b` marks.
+const GLAZED = { id: 'kashi', a: G.turquoise, b: G.turquoise };
 
 export function tehran() {
   const f = new Intl.DateTimeFormat('en-GB', {
@@ -24,7 +23,7 @@ export function tehran() {
   return {
     hour, time: `${g('hour')}:${g('minute')}`,
     date: `${g('day')} ${g('month')} ${g('year')}`,
-    mood: MOODS.find(m => hour >= m.from && hour < m.to) ?? MOODS[2],
+    mood: GLAZED,
   };
 }
 
@@ -39,53 +38,30 @@ export const MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liber
 
 export const FONT = "system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif";
 
-// Shared <defs>: ambient light field, glass gradients, glow + grid pattern.
-export function defs(mood) {
+// Shared <defs>: flat glazes under the ids the illustrations expect, plus the
+// khatam lattice every card carries faintly in its ground.
+export function defs() {
+  const flat = (id, c, o = 1) => `<linearGradient id="${id}"><stop stop-color="${c}" stop-opacity="${o}"/></linearGradient>`;
   return `
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="${C.bg}"/>
-      <stop offset="55%" stop-color="${C.bg2}"/>
-      <stop offset="100%" stop-color="#10151F"/>
-    </linearGradient>
-    <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="${mood.a}" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="${mood.a}" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="${mood.b}" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="${mood.b}" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
-    </linearGradient>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="${mood.a}"/>
-      <stop offset="100%" stop-color="${mood.b}"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${mood.a}" stop-opacity="0"/>
-      <stop offset="50%" stop-color="${mood.a}"/>
-      <stop offset="100%" stop-color="${mood.b}" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    <filter id="coreglow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+    ${flat('bg', G.ground)}${flat('glass', G.niche)}${flat('mark', G.turquoise)}
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="${khatam(36, 36, 36)}" fill="none" stroke="${G.sky}" stroke-opacity=".13" stroke-width="1.4"/>
     </pattern>
   </defs>`;
 }
 
-// A rounded "glass" panel.
+// The ground and border of a tile panel.
+export const panel = (W, H) => `
+  <rect width="${W}" height="${H}" rx="14" fill="${G.ground}"/>
+  <rect width="${W}" height="${H}" rx="14" fill="url(#grid)"/>
+  <rect x="12" y="12" width="${W - 24}" height="${H - 24}" rx="7" fill="none" stroke="${G.line}" stroke-width="2"/>`;
+
+// A card's title. Set in the display face, in sentence case.
+export const title = (x, y, s, size = 46) => display(x, y, s, size, C.txt);
+
+// A recessed niche inside a panel.
 export function glass(x, y, w, h, r = 18) {
-  return `<g>
-    <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="url(#glass)"/>
-    <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="none" stroke="${C.stroke}"/>
-    <path d="M ${x+r} ${y+0.75} H ${x+w-r}" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  </g>`;
+  r = Math.min(r, 12, h / 2);
+  return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${G.niche}" stroke="${G.line}" stroke-width="1.6"/>`;
 }

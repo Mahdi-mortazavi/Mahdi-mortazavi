@@ -7,9 +7,11 @@
  */
 import { writeFile, readFile, mkdir } from 'node:fs/promises';
 import { esc, tehran, nf } from './lib-theme.mjs';
-import { hero, project, journey, button, stack, growth, heat, footer, signature } from './lib-cards.mjs';
+import { hero, project, journey, button, stack, growth, footer, signature } from './lib-cards.mjs';
 import { tab, velocity, wall, diagram } from './lib-more.mjs';
 import { ticker, radarCard } from './lib-live.mjs';
+import { wall as kashi } from '../../kashi/kashi.mjs';
+import { display } from './lib-font.mjs';
 import CFG from './profile.config.mjs';
 
 const USER = CFG.user;
@@ -370,17 +372,16 @@ function proofMd(d) {
 function projectsMd(d) {
   const one = f => {
     const { p, r } = f;
+    // Stars and downloads are on the card; the caption carries what a search
+    // engine should read, which it cannot get from an image.
     const links = [
-      `<b><a href="${r.html_url}">${esc(p.name)}</a></b>`,
-      r.language ? esc(r.language) : null,
-      r.stargazers_count >= 5 ? `★ ${nf(r.stargazers_count)}` : null,
-      f.release ? `<a href="${r.html_url}/releases/latest"><code>${esc(f.release)}</code></a>` : null,
-      f.downloads >= 100 ? `${nf(f.downloads)} downloads` : null,
-      r.homepage ? `<a href="${r.homepage}">Try it ↗</a>` : null,
+      `<b><a href="${r.html_url}">${esc(p.name)}</a></b>: ${esc(p.seo ?? p.tagline)}`,
+      r.homepage ? `<a href="${r.homepage}"><b>Try it</b></a>` : null,
+      f.release ? `<a href="${r.html_url}/releases/latest">Get ${esc(f.release)}</a>` : null,
     ].filter(Boolean).join(' &nbsp;·&nbsp; ');
     const inside = p.points?.length ? `
 <details>
-<summary><b>What is inside ${esc(p.name)}</b></summary>
+<summary>How ${esc(p.name)} is built</summary>
 
 ${p.points.map(x => `- ${esc(x)}`).join('\n')}
 
@@ -390,7 +391,7 @@ ${p.points.map(x => `- ${esc(x)}`).join('\n')}
 ${pic(`p-${p.repo.toLowerCase()}`, `${p.name} — ${p.tagline}`)}
 </a>
 
-<p align="center"><sub>${links}</sub></p>
+<p>${links}</p>
 ${inside}`;
   };
   const head = d.featured.slice(0, CFG.lead).map(one).join('\n');
@@ -472,17 +473,11 @@ for (const tb of CFG.tabs) {
   await writeFile(`${OUT}/tab-${tb.id}-on.svg`, tab(tb.label, true, t, tb.rtl));
 }
 
+// The contribution wall. A failed fetch must not wipe one that already works.
 if (d.cal) {
-  await writeFile(`${OUT}/heat.svg`, heat(d.cal, t, 'm'));
-  await writeFile(`${OUT}/heat-w.svg`, heat(d.cal, t, 'w'));
-} else {
-  // A transient fetch failure must not wipe a heatmap that already works.
-  try { await readFile(`${OUT}/heat.svg`, 'utf8'); console.warn('  ! keeping the existing heat.svg'); }
-  catch {
-    await writeFile(`${OUT}/heat.svg`, heat(null, t, 'm'));
-    await writeFile(`${OUT}/heat-w.svg`, heat(null, t, 'w'));
-  }
-}
+  for (const [mode, sfx] of [['m', ''], ['w', '-w']])
+    await writeFile(`${OUT}/kashi${sfx}.svg`, kashi(d.cal, { name: CFG.name, mode, title: display }));
+} else console.warn('  ! no calendar this run: keeping the existing kashi.svg');
 
 // Every page carries the same tab bar with its own tab switched on.
 const REPO = `https://github.com/${USER}/${USER}`;

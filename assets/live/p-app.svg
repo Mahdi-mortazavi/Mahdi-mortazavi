@@ -1,54 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="604" viewBox="0 0 780 604" role="img"
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="566" viewBox="0 0 780 566" role="img"
   aria-label="Nava — The art of reduction: a minimal productivity app with squircle design, haptics and breathing motion.">
   <title>Nava — The art of reduction: a minimal productivity app with squircle design, haptics and breathing motion.</title>
   
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07090E"/>
-      <stop offset="55%" stop-color="#0B0F18"/>
-      <stop offset="100%" stop-color="#10151F"/>
-    </linearGradient>
-    <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
-    </linearGradient>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    <filter id="coreglow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+    <linearGradient id="bg"><stop stop-color="#10295C" stop-opacity="1"/></linearGradient><linearGradient id="glass"><stop stop-color="#18366F" stop-opacity="1"/></linearGradient><linearGradient id="mark"><stop stop-color="#35C2B4" stop-opacity="1"/></linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72.00 36.00L61.46 46.54L61.46 61.46L46.54 61.46L36.00 72.00L25.46 61.46L10.54 61.46L10.54 46.54L0.00 36.00L10.54 25.46L10.54 10.54L25.46 10.54L36.00 0.00L46.54 10.54L61.46 10.54L61.46 25.46Z" fill="none" stroke="#6D95EA" stroke-opacity=".13" stroke-width="1.4"/>
     </pattern>
   </defs>
-  <rect width="780" height="604" rx="22" fill="url(#bg)"/>
-  
-  <rect width="780" height="604" rx="22" fill="url(#grid)"/>
-  <rect x="0" y="0" width="780" height="3" fill="url(#hair)"/>
-  <g filter="url(#soft)" opacity=".55"><ellipse cx="200" cy="160" rx="230" ry="150" fill="url(#aura1)"/></g>
-  <g>
-    <rect x="40" y="44" width="700" height="240" rx="30" fill="url(#glass)"/>
-    <rect x="40" y="44" width="700" height="240" rx="30" fill="none" stroke="rgba(255,255,255,.14)"/>
-    <path d="M 70 44.75 H 710" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  </g>
+  <rect width="780" height="566" rx="14" fill="#10295C"/>
+  <rect width="780" height="566" rx="14" fill="url(#grid)"/>
+  <rect x="12" y="12" width="756" height="542" rx="7" fill="none" stroke="#3C61A8" stroke-width="2"/>
+  <rect x="40" y="44" width="700" height="240" rx="12" fill="#18366F" stroke="#3C61A8" stroke-width="1.6"/>
       <g transform="translate(74 64)">
   <g>
     <rect x="34" y="44" width="112" height="112" rx="38" fill="url(#mark)" fill-opacity=".9"/>
@@ -82,12 +45,11 @@
       <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.56;0.66;.92;1" dur="7s" repeatCount="indefinite"/>
     </path>
   </g></g>
-      <g transform="translate(686 70)" stroke="#A9AEBA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <g transform="translate(686 70)" stroke="#C3D0EA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M0 22 L22 0 M4 0 H22 V18"/></g>
       
-    <text x="706" y="168" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5" fill="#F5F5F7"><tspan fill="#0A84FF" font-size="42">★ </tspan>27</text>
-    <text x="706" y="218" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="26" font-weight="600" fill="#A9AEBA">v3.1.0</text><text x="706" y="260" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="600" fill="#7F8898">135 downloads</text>
-      <text x="40" y="344" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="2.4" fill="#0A84FF">FLUTTER · INTERFACE DESIGN</text>
-      <text x="37" y="414" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#F5F5F7">Nava</text>
-      <text x="40" y="468" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#A9AEBA">The art of reduction: a minimal</text><text x="40" y="512" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#A9AEBA">productivity app with squircle</text><text x="40" y="556" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#A9AEBA">design, haptics and breathing motion.</text>
+    <text x="706" y="168" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5" fill="#F6F1E4"><tspan fill="#E9B04A" font-size="42">★ </tspan>27</text>
+    <text x="706" y="218" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="26" font-weight="600" fill="#C3D0EA">v3.1.0</text><text x="706" y="260" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="600" fill="#9DB1DA">135 downloads</text>
+      <g transform="translate(37 370) scale(0.074)" fill="#F6F1E4"><path transform="translate(0)" d="M754 30 196 -474 239 -450 242 0H95V-765H101L647 -263L615 -277L612 -736H758V30Z"/><path transform="translate(853)" d="M256 12Q195 12 146 -12Q96 -37 67 -88Q38 -139 38 -218Q38 -292 68 -346Q98 -400 147 -430Q196 -459 251 -459Q316 -459 350 -438Q383 -416 405 -390L399 -373L412 -437H542V0H402V-95L413 -65Q411 -65 401 -54Q391 -42 372 -26Q352 -11 324 0Q295 12 256 12ZM296 -102Q334 -102 360 -118Q386 -135 402 -168V-275Q390 -307 360 -326Q331 -345 291 -345Q261 -345 236 -330Q210 -314 195 -287Q180 -260 180 -225Q180 -190 196 -162Q212 -134 238 -118Q265 -102 296 -102Z"/><path transform="translate(1467)" d="M272 9 10 -437H176L325 -135L239 -138L368 -437H524L276 9Z"/><path transform="translate(2001)" d="M256 12Q195 12 146 -12Q96 -37 67 -88Q38 -139 38 -218Q38 -292 68 -346Q98 -400 147 -430Q196 -459 251 -459Q316 -459 350 -438Q383 -416 405 -390L399 -373L412 -437H542V0H402V-95L413 -65Q411 -65 401 -54Q391 -42 372 -26Q352 -11 324 0Q295 12 256 12ZM296 -102Q334 -102 360 -118Q386 -135 402 -168V-275Q390 -307 360 -326Q331 -345 291 -345Q261 -345 236 -330Q210 -314 195 -287Q180 -260 180 -225Q180 -190 196 -162Q212 -134 238 -118Q265 -102 296 -102Z"/></g>
+      <text x="40" y="430" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#C3D0EA">The art of reduction: a minimal</text><text x="40" y="474" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#C3D0EA">productivity app with squircle</text><text x="40" y="518" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#C3D0EA">design, haptics and breathing motion.</text>
 </svg>

@@ -1,54 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="780" height="648" viewBox="0 0 780 648" role="img"
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="610" viewBox="0 0 780 610" role="img"
   aria-label="relay — Share your phone&apos;s internet with your PC over an encrypted WireGuard tunnel. No root, no server, no account.">
   <title>relay — Share your phone&apos;s internet with your PC over an encrypted WireGuard tunnel. No root, no server, no account.</title>
   
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07090E"/>
-      <stop offset="55%" stop-color="#0B0F18"/>
-      <stop offset="100%" stop-color="#10151F"/>
-    </linearGradient>
-    <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
-    </linearGradient>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    <filter id="coreglow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+    <linearGradient id="bg"><stop stop-color="#10295C" stop-opacity="1"/></linearGradient><linearGradient id="glass"><stop stop-color="#18366F" stop-opacity="1"/></linearGradient><linearGradient id="mark"><stop stop-color="#35C2B4" stop-opacity="1"/></linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72.00 36.00L61.46 46.54L61.46 61.46L46.54 61.46L36.00 72.00L25.46 61.46L10.54 61.46L10.54 46.54L0.00 36.00L10.54 25.46L10.54 10.54L25.46 10.54L36.00 0.00L46.54 10.54L61.46 10.54L61.46 25.46Z" fill="none" stroke="#6D95EA" stroke-opacity=".13" stroke-width="1.4"/>
     </pattern>
   </defs>
-  <rect width="780" height="648" rx="22" fill="url(#bg)"/>
-  
-  <rect width="780" height="648" rx="22" fill="url(#grid)"/>
-  <rect x="0" y="0" width="780" height="3" fill="url(#hair)"/>
-  <g filter="url(#soft)" opacity=".55"><ellipse cx="200" cy="160" rx="230" ry="150" fill="url(#aura1)"/></g>
-  <g>
-    <rect x="40" y="44" width="700" height="240" rx="30" fill="url(#glass)"/>
-    <rect x="40" y="44" width="700" height="240" rx="30" fill="none" stroke="rgba(255,255,255,.14)"/>
-    <path d="M 70 44.75 H 710" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  </g>
+  <rect width="780" height="610" rx="14" fill="#10295C"/>
+  <rect width="780" height="610" rx="14" fill="url(#grid)"/>
+  <rect x="12" y="12" width="756" height="586" rx="7" fill="none" stroke="#3C61A8" stroke-width="2"/>
+  <rect x="40" y="44" width="700" height="240" rx="12" fill="#18366F" stroke="#3C61A8" stroke-width="1.6"/>
       <g transform="translate(74 64)">
   <rect x="26" y="42" width="62" height="116" rx="13" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity=".85" stroke-width="2.4"/>
   <rect x="48" y="50" width="18" height="4" rx="2" fill="#FFFFFF" fill-opacity=".5"/>
@@ -61,8 +24,8 @@
     <animate attributeName="stroke-dashoffset" values="24;0" dur="1.2s" repeatCount="indefinite"/>
   </rect>
   <circle r="5" cy="100" fill="url(#mark)">
-    <animate attributeName="cx" values="92;206" dur="2.4s" begin="-0s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="2.4s" begin="-0s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="92;206" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="2.4s" begin="0s" repeatCount="indefinite"/>
   </circle><circle r="4" cy="100" fill="url(#mark)">
     <animate attributeName="cx" values="92;206" dur="2.4s" begin="-0.8s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="2.4s" begin="-0.8s" repeatCount="indefinite"/>
@@ -79,12 +42,11 @@
   <rect x="222" y="74" width="44" height="26" rx="4" fill="url(#mark)" fill-opacity=".22">
     <animate attributeName="fill-opacity" values=".12;.5;.12" dur="2.4s" begin="-.3s" repeatCount="indefinite"/>
   </rect></g>
-      <g transform="translate(686 70)" stroke="#A9AEBA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <g transform="translate(686 70)" stroke="#C3D0EA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M0 22 L22 0 M4 0 H22 V18"/></g>
       
-    <text x="706" y="168" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5" fill="#F5F5F7"><tspan fill="#0A84FF" font-size="42">★ </tspan>280</text>
-    <text x="706" y="218" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="26" font-weight="600" fill="#A9AEBA">v2.15.1</text><text x="706" y="260" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="600" fill="#7F8898">19k downloads</text>
-      <text x="40" y="344" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" letter-spacing="2.4" fill="#0A84FF">NETWORKING · ANDROID → WINDOWS</text>
-      <text x="37" y="414" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#F5F5F7">relay</text>
-      <text x="40" y="468" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#A9AEBA">Share your phone&apos;s internet with your</text><text x="40" y="512" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#A9AEBA">PC over an encrypted WireGuard</text><text x="40" y="556" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#A9AEBA">tunnel. No root, no server, no</text><text x="40" y="600" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#A9AEBA">account.</text>
+    <text x="706" y="168" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5" fill="#F6F1E4"><tspan fill="#E9B04A" font-size="42">★ </tspan>280</text>
+    <text x="706" y="218" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="26" font-weight="600" fill="#C3D0EA">v2.15.1</text><text x="706" y="260" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="600" fill="#9DB1DA">19k downloads</text>
+      <g transform="translate(37 370) scale(0.074)" fill="#F6F1E4"><path transform="translate(0)" d="M198 -437 211 -317 208 -335Q227 -374 260 -402Q293 -429 326 -444Q358 -459 375 -459L368 -319Q319 -325 284 -303Q249 -281 230 -245Q211 -209 211 -171V0H72V-437Z"/><path transform="translate(410)" d="M287 12Q207 12 152 -18Q96 -48 67 -101Q38 -154 38 -223Q38 -289 72 -342Q106 -395 163 -426Q220 -458 290 -458Q384 -458 444 -404Q505 -349 523 -246L183 -138L152 -214L398 -297L369 -284Q361 -310 340 -330Q320 -349 279 -349Q232 -349 204 -317Q176 -285 176 -231Q176 -170 209 -138Q242 -107 290 -107Q313 -107 334 -115Q356 -123 377 -136L439 -32Q404 -12 364 0Q323 12 287 12Z"/><path transform="translate(963)" d="M72 -789H212V0H72Z"/><path transform="translate(1247)" d="M256 12Q195 12 146 -12Q96 -37 67 -88Q38 -139 38 -218Q38 -292 68 -346Q98 -400 147 -430Q196 -459 251 -459Q316 -459 350 -438Q383 -416 405 -390L399 -373L412 -437H542V0H402V-95L413 -65Q411 -65 401 -54Q391 -42 372 -26Q352 -11 324 0Q295 12 256 12ZM296 -102Q334 -102 360 -118Q386 -135 402 -168V-275Q390 -307 360 -326Q331 -345 291 -345Q261 -345 236 -330Q210 -314 195 -287Q180 -260 180 -225Q180 -190 196 -162Q212 -134 238 -118Q265 -102 296 -102Z"/><path transform="translate(1861)" d="M107 210 398 -437H524L242 210ZM224 2 10 -437H167L332 -68Z"/></g>
+      <text x="40" y="430" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#C3D0EA">Share your phone&apos;s internet with your</text><text x="40" y="474" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#C3D0EA">PC over an encrypted WireGuard</text><text x="40" y="518" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#C3D0EA">tunnel. No root, no server, no</text><text x="40" y="562" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="500" fill="#C3D0EA">account.</text>
 </svg>

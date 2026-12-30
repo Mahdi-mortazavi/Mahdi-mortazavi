@@ -2,71 +2,27 @@
   <title>Radar — what Mahdi Mortazavi is watching now</title>
   
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07090E"/>
-      <stop offset="55%" stop-color="#0B0F18"/>
-      <stop offset="100%" stop-color="#10151F"/>
-    </linearGradient>
-    <radialGradient id="aura1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aura2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity=".38"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".13"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".045"/>
-    </linearGradient>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#5E5CE6"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    <filter id="coreglow" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="1.2" fill="#FFFFFF" fill-opacity=".05"/>
+    <linearGradient id="bg"><stop stop-color="#10295C" stop-opacity="1"/></linearGradient><linearGradient id="glass"><stop stop-color="#18366F" stop-opacity="1"/></linearGradient><linearGradient id="mark"><stop stop-color="#35C2B4" stop-opacity="1"/></linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72.00 36.00L61.46 46.54L61.46 61.46L46.54 61.46L36.00 72.00L25.46 61.46L10.54 61.46L10.54 46.54L0.00 36.00L10.54 25.46L10.54 10.54L25.46 10.54L36.00 0.00L46.54 10.54L61.46 10.54L61.46 25.46Z" fill="none" stroke="#6D95EA" stroke-opacity=".13" stroke-width="1.4"/>
     </pattern>
   </defs>
-  <rect width="780" height="656" rx="22" fill="url(#bg)"/>
-  <g filter="url(#soft)" opacity=".8"><ellipse cx="740" cy="20" rx="172" ry="394" fill="url(#aura1)"/>
-  <ellipse cx="40" cy="656" rx="156" ry="394" fill="url(#aura2)"/></g>
-  <rect width="780" height="656" rx="22" fill="url(#grid)"/><rect width="780" height="3" fill="url(#hair)"/><circle cx="630" cy="150" r="96" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="2"/>
+  <rect width="780" height="656" rx="14" fill="#10295C"/>
+  <rect width="780" height="656" rx="14" fill="url(#grid)"/>
+  <rect x="12" y="12" width="756" height="632" rx="7" fill="none" stroke="#3C61A8" stroke-width="2"/><circle cx="630" cy="150" r="96" fill="#FFFFFF" fill-opacity=".03" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="2"/>
     <circle cx="630" cy="150" r="59.519999999999996" fill="none" stroke="#FFFFFF" stroke-opacity=".14"/><circle cx="630" cy="150" r="26.880000000000003" fill="none" stroke="#FFFFFF" stroke-opacity=".14"/>
     <path d="M534 150 H726 M630 54 V246" stroke="#FFFFFF" stroke-opacity=".12"/>
     <g><path d="M630 150 L630 54 A96 96 0 0 1 713.1 102.0 Z" fill="url(#mark)" fill-opacity=".32"/>
       <animateTransform attributeName="transform" type="rotate" from="0 630 150" to="360 630 150" dur="4s" repeatCount="indefinite"/></g>
-    <circle cx="666.8" cy="180.9" r="6" fill="#FF9F0A">
-      <animate attributeName="opacity" values=".15;1;.15" dur="4s" begin="-3.56s" repeatCount="indefinite"/></circle><circle cx="565.2" cy="187.4" r="6" fill="#0A84FF">
-      <animate attributeName="opacity" values=".15;1;.15" dur="4s" begin="-2.33s" repeatCount="indefinite"/></circle><circle cx="608.0" cy="118.5" r="6" fill="#0A84FF">
-      <animate attributeName="opacity" values=".15;1;.15" dur="4s" begin="-1.39s" repeatCount="indefinite"/></circle><circle cx="670.7" cy="101.5" r="6" fill="#0A84FF">
-      <animate attributeName="opacity" values=".15;1;.15" dur="4s" begin="-0.56s" repeatCount="indefinite"/></circle><circle cx="630" cy="150" r="5" fill="#FFFFFF"/><text x="40" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="25" font-weight="700" letter-spacing="2.6" fill="#0A84FF">RADAR</text><text x="38" y="150" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2" fill="#F5F5F7">What I'm</text><text x="38" y="204" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2" fill="#F5F5F7">watching now</text><g>
-    <rect x="40" y="256" width="700" height="96" rx="22" fill="url(#glass)"/>
-    <rect x="40" y="256" width="700" height="96" rx="22" fill="none" stroke="rgba(255,255,255,.14)"/>
-    <path d="M 62 256.75 H 718" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  </g>
-         <text x="66" y="294" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#FF9F0A">TRENDING<tspan dx="14" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" letter-spacing="0" font-weight="600" fill="#7F8898">+2,028 today</tspan></text>
-         <text x="66" y="334" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="31" font-weight="700" fill="#F5F5F7">0x0funky/agent-sprite-forge</text><g>
-    <rect x="40" y="368" width="700" height="96" rx="22" fill="url(#glass)"/>
-    <rect x="40" y="368" width="700" height="96" rx="22" fill="none" stroke="rgba(255,255,255,.14)"/>
-    <path d="M 62 368.75 H 718" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  </g>
-         <text x="66" y="406" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#0A84FF">BREAKOUT<tspan dx="14" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" letter-spacing="0" font-weight="600" fill="#7F8898">★ 47,006 this month</tspan></text>
-         <text x="66" y="446" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="31" font-weight="700" fill="#F5F5F7">walidboulanouar/freefall</text><g>
-    <rect x="40" y="480" width="700" height="96" rx="22" fill="url(#glass)"/>
-    <rect x="40" y="480" width="700" height="96" rx="22" fill="none" stroke="rgba(255,255,255,.14)"/>
-    <path d="M 62 480.75 H 718" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-  </g>
-         <text x="66" y="518" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#0A84FF">RISING<tspan dx="14" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" letter-spacing="0" font-weight="600" fill="#7F8898">★ 15,181 · ai-agents</tspan></text>
-         <text x="66" y="558" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="31" font-weight="700" fill="#F5F5F7">microsoft/FreeHand</text>
+    <circle cx="666.8" cy="180.9" r="6" fill="#E9B04A">
+      <animate attributeName="opacity" values=".15;1;.15" dur="4s" begin="-3.56s" repeatCount="indefinite"/></circle><circle cx="565.2" cy="187.4" r="6" fill="#35C2B4">
+      <animate attributeName="opacity" values=".15;1;.15" dur="4s" begin="-2.33s" repeatCount="indefinite"/></circle><circle cx="608.0" cy="118.5" r="6" fill="#35C2B4">
+      <animate attributeName="opacity" values=".15;1;.15" dur="4s" begin="-1.39s" repeatCount="indefinite"/></circle><circle cx="670.7" cy="101.5" r="6" fill="#35C2B4">
+      <animate attributeName="opacity" values=".15;1;.15" dur="4s" begin="-0.56s" repeatCount="indefinite"/></circle><circle cx="630" cy="150" r="5" fill="#FFFFFF"/><g transform="translate(40 74) scale(0.046)" fill="#F6F1E4"><path transform="translate(0)" d="M318 -736Q411 -736 475 -706Q539 -675 572 -620Q606 -564 606 -488Q606 -443 592 -398Q579 -353 548 -316Q518 -279 468 -256Q418 -234 344 -234H240V0H95V-736ZM343 -374Q387 -374 412 -392Q436 -411 446 -436Q456 -462 456 -483Q456 -495 452 -514Q449 -532 438 -551Q427 -570 404 -583Q382 -596 344 -596H240V-374ZM479 -284 661 0H492L306 -280Z"/><path transform="translate(686)" d="M256 12Q195 12 146 -12Q96 -37 67 -88Q38 -139 38 -218Q38 -292 68 -346Q98 -400 147 -430Q196 -459 251 -459Q316 -459 350 -438Q383 -416 405 -390L399 -373L412 -437H542V0H402V-95L413 -65Q411 -65 401 -54Q391 -42 372 -26Q352 -11 324 0Q295 12 256 12ZM296 -102Q334 -102 360 -118Q386 -135 402 -168V-275Q390 -307 360 -326Q331 -345 291 -345Q261 -345 236 -330Q210 -314 195 -287Q180 -260 180 -225Q180 -190 196 -162Q212 -134 238 -118Q265 -102 296 -102Z"/><path transform="translate(1300)" d="M250 12Q189 12 141 -16Q93 -45 66 -99Q38 -153 38 -227Q38 -301 68 -353Q98 -405 150 -432Q202 -459 268 -459Q310 -459 348 -446Q387 -433 413 -406V-362V-789H552V0H412V-85L423 -55Q389 -27 347 -8Q305 12 250 12ZM296 -106Q338 -106 366 -122Q394 -139 412 -172V-279Q400 -311 369 -330Q338 -349 296 -349Q265 -349 238 -334Q212 -318 196 -291Q180 -264 180 -229Q180 -194 196 -166Q212 -138 238 -122Q265 -106 296 -106Z"/><path transform="translate(1924)" d="M256 12Q195 12 146 -12Q96 -37 67 -88Q38 -139 38 -218Q38 -292 68 -346Q98 -400 147 -430Q196 -459 251 -459Q316 -459 350 -438Q383 -416 405 -390L399 -373L412 -437H542V0H402V-95L413 -65Q411 -65 401 -54Q391 -42 372 -26Q352 -11 324 0Q295 12 256 12ZM296 -102Q334 -102 360 -118Q386 -135 402 -168V-275Q390 -307 360 -326Q331 -345 291 -345Q261 -345 236 -330Q210 -314 195 -287Q180 -260 180 -225Q180 -190 196 -162Q212 -134 238 -118Q265 -102 296 -102Z"/><path transform="translate(2538)" d="M198 -437 211 -317 208 -335Q227 -374 260 -402Q293 -429 326 -444Q358 -459 375 -459L368 -319Q319 -325 284 -303Q249 -281 230 -245Q211 -209 211 -171V0H72V-437Z"/></g><text x="38" y="150" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2" fill="#F6F1E4">What I'm</text><text x="38" y="204" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2" fill="#F6F1E4">watching now</text><rect x="40" y="256" width="700" height="96" rx="12" fill="#18366F" stroke="#3C61A8" stroke-width="1.6"/>
+         <text x="66" y="294" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#E9B04A">TRENDING<tspan dx="14" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" letter-spacing="0" font-weight="600" fill="#9DB1DA">+2,028 today</tspan></text>
+         <text x="66" y="334" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="31" font-weight="700" fill="#F6F1E4">0x0funky/agent-sprite-forge</text><rect x="40" y="368" width="700" height="96" rx="12" fill="#18366F" stroke="#3C61A8" stroke-width="1.6"/>
+         <text x="66" y="406" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#35C2B4">BREAKOUT<tspan dx="14" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" letter-spacing="0" font-weight="600" fill="#9DB1DA">★ 47,006 this month</tspan></text>
+         <text x="66" y="446" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="31" font-weight="700" fill="#F6F1E4">walidboulanouar/freefall</text><rect x="40" y="480" width="700" height="96" rx="12" fill="#18366F" stroke="#3C61A8" stroke-width="1.6"/>
+         <text x="66" y="518" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" letter-spacing="2.2" fill="#35C2B4">RISING<tspan dx="14" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" letter-spacing="0" font-weight="600" fill="#9DB1DA">★ 15,181 · ai-agents</tspan></text>
+         <text x="66" y="558" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="31" font-weight="700" fill="#F6F1E4">microsoft/FreeHand</text>
 </svg>
