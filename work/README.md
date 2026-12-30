@@ -10,12 +10,12 @@
 </p>
 <!-- /LIVE:NAV -->
 
-# Case studies · Mahdi Mortazavi
+# Case studies: Mahdi Mortazavi
 
 Three projects, each told the way I actually work: **the problem, the first principle, the decisions, and what is still not done.**
 Everything here is open source, so every claim links to code you can read.
 
-## relay — share a phone's internet at the network layer
+## relay: share a phone's internet at the network layer
 
 <picture>
   <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/d-relay.svg" />
@@ -33,15 +33,15 @@ Everything here is open source, so every claim links to code you can read.
 - **It should survive real networks.** The tunnel follows the phone to a new address and rides out packet loss and a switch from Wi-Fi to LTE. DNS and IPv6 cannot leak around it, and an optional kill switch blocks traffic if the phone stops answering.
 - **One contract, two apps.** A shared contract in [`shared/`](https://github.com/Mahdi-mortazavi/relay/tree/main/shared) is what both the Android and the Windows app are tested against.
 
-**Stack.** Kotlin and Jetpack Compose on Android · .NET 8 and WinUI 3 on Windows · Go (wireguard-go and gVisor) for the tunnel.
+**Stack.** Kotlin and Jetpack Compose on Android, .NET 8 and WinUI 3 on Windows, Go (wireguard-go and gVisor) for the tunnel.
 
 **Still not done.** One PC per session, IPv4 only inside the tunnel, and the Windows installer is not signed yet. What real hardware has not proved is listed in [`docs/testing.md`](https://github.com/Mahdi-mortazavi/relay/blob/main/docs/testing.md).
 
-**[Read the code →](https://github.com/Mahdi-mortazavi/relay)**
+**[Read the code](https://github.com/Mahdi-mortazavi/relay)**
 
 ---
 
-## Angaros — give AI agents a phone without giving anyone the messages
+## Angaros: give AI agents a phone without giving anyone the messages
 
 <picture>
   <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/d-angaros.svg" />
@@ -60,15 +60,15 @@ Everything here is open source, so every claim links to code you can read.
 - **Sending is accountable.** Every SMS an agent sends goes into a hash-chained audit log on both devices, with dry runs and idempotency keys.
 - **Agents get real tools.** 22 typed MCP tools, plus a CLI, a Python SDK and a local REST API.
 
-**Stack.** Kotlin and Material 3 on Android · Python, SQLite and full-text search on the computer · a Cloudflare Worker and D1 as the relay.
+**Stack.** Kotlin and Material 3 on Android, Python, SQLite and full-text search on the computer, a Cloudflare Worker and D1 as the relay.
 
 **Still not done.** Verified on one phone so far. The key is not hardware-backed and the local database is plaintext on disk. The full threat model is in [`SECURITY.md`](https://github.com/Mahdi-mortazavi/angaros/blob/main/SECURITY.md) and the wire protocol in [`shared/PROTOCOL.md`](https://github.com/Mahdi-mortazavi/angaros/blob/main/shared/PROTOCOL.md).
 
-**[Read the code →](https://github.com/Mahdi-mortazavi/angaros)**
+**[Read the code](https://github.com/Mahdi-mortazavi/angaros)**
 
 ---
 
-## Overrun — multiplayer netcode where client and server run the same file
+## Overrun: multiplayer netcode where client and server run the same file
 
 <picture>
   <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/d-overrun.svg" />
@@ -87,17 +87,17 @@ Everything here is open source, so every claim links to code you can read.
 - **No asset files.** Every mesh, texture, animation and sound is generated in code at runtime.
 - **Quality follows measurement.** The renderer steps quality up or down on the 90th-percentile frame time, not the mean.
 
-**Stack.** Plain ES modules · three.js and Web Audio · Cloudflare Workers with one Durable Object per match · PWA and Android APK.
+**Stack.** Plain ES modules, three.js and Web Audio, Cloudflare Workers with one Durable Object per match, PWA and Android APK.
 
-**[Read the code →](https://github.com/Mahdi-mortazavi/overrun)** &nbsp;·&nbsp; **[Netcode, in detail →](https://github.com/Mahdi-mortazavi/overrun#netcode-honestly)**
+**[Read the code](https://github.com/Mahdi-mortazavi/overrun)**, **[Netcode, in detail](https://github.com/Mahdi-mortazavi/overrun#netcode-honestly)**
 
 ---
 
 ### Want this kind of thinking on your problem?
 
 <p align="center">
-<a href="mailto:mahdi.mortazavi.135@gmail.com"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-email.svg" height="40" alt="Email Mahdi Mortazavi" /></a>
-<a href="https://t.me/Mahdi_mortazavi1"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-telegram.svg" height="40" alt="Message Mahdi Mortazavi on Telegram" /></a>
-<a href="https://www.linkedin.com/in/mahdimortazavidev"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-linkedin.svg" height="40" alt="Mahdi Mortazavi on LinkedIn" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/blob/main/assets/Mahdi-Mortazavi-CV.pdf"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-cv.svg" height="40" alt="Download Mahdi Mortazavi's CV" /></a>
+<a href="mailto:mahdi.mortazavi.135@gmail.com"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-email.svg" height="44" alt="Email Mahdi Mortazavi" /></a>
+<a href="https://t.me/Mahdi_mortazavi1"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-telegram.svg" height="44" alt="Message Mahdi Mortazavi on Telegram" /></a>
+<a href="https://www.linkedin.com/in/mahdimortazavidev"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-linkedin.svg" height="44" alt="Mahdi Mortazavi on LinkedIn" /></a>
+<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/blob/main/assets/Mahdi-Mortazavi-CV.pdf"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-cv.svg" height="44" alt="Download Mahdi Mortazavi's CV" /></a>
 </p>

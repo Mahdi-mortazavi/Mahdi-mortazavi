@@ -41,9 +41,9 @@ Every project on my [overview](https://github.com/Mahdi-mortazavi) is open sourc
 ## Start
 
 <p align="center">
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=project.yml"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-hire.svg" height="40" alt="Start a project with Mahdi Mortazavi" /></a>
-<a href="mailto:mahdi.mortazavi.135@gmail.com"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-email.svg" height="40" alt="Email Mahdi Mortazavi" /></a>
-<a href="https://t.me/Mahdi_mortazavi1"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-telegram.svg" height="40" alt="Message Mahdi Mortazavi on Telegram" /></a>
+<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new?template=project.yml"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-hire.svg" height="44" alt="Start a project with Mahdi Mortazavi" /></a>
+<a href="mailto:mahdi.mortazavi.135@gmail.com"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-email.svg" height="44" alt="Email Mahdi Mortazavi" /></a>
+<a href="https://t.me/Mahdi_mortazavi1"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-telegram.svg" height="44" alt="Message Mahdi Mortazavi on Telegram" /></a>
 </p>
 
 <sub>The first button opens a short public form. For anything confidential, use email or Telegram.</sub>

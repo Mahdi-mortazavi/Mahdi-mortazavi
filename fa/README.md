@@ -10,7 +10,7 @@
 </p>
 <!-- /LIVE:NAV -->
 
-<h1 dir="rtl" align="right">مهدی مرتضوی · Mahdi Mortazavi</h1>
+<h1 dir="rtl" align="right">مهدی مرتضوی (Mahdi Mortazavi)</h1>
 
 <p dir="rtl" align="right">
 <b>مدیر فنی (CTO) و مهندس محصول.</b> مسئله‌ی آشفته را تا اصول اولیه‌اش ساده می‌کنم و جوابش را به نرم‌افزاری تبدیل می‌کنم که مردم واقعاً نصب و استفاده می‌کنند.
@@ -67,8 +67,8 @@
 </p>
 
 <p align="center">
-<a href="mailto:mahdi.mortazavi.135@gmail.com"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-email.svg" height="40" alt="Email Mahdi Mortazavi" /></a>
-<a href="https://t.me/Mahdi_mortazavi1"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-telegram.svg" height="40" alt="Message Mahdi Mortazavi on Telegram" /></a>
-<a href="https://www.linkedin.com/in/mahdimortazavidev"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-linkedin.svg" height="40" alt="Mahdi Mortazavi on LinkedIn" /></a>
-<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/blob/main/assets/Mahdi-Mortazavi-CV.pdf"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-cv.svg" height="40" alt="Download Mahdi Mortazavi's CV" /></a>
+<a href="mailto:mahdi.mortazavi.135@gmail.com"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-email.svg" height="44" alt="Email Mahdi Mortazavi" /></a>
+<a href="https://t.me/Mahdi_mortazavi1"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-telegram.svg" height="44" alt="Message Mahdi Mortazavi on Telegram" /></a>
+<a href="https://www.linkedin.com/in/mahdimortazavidev"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-linkedin.svg" height="44" alt="Mahdi Mortazavi on LinkedIn" /></a>
+<a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/blob/main/assets/Mahdi-Mortazavi-CV.pdf"><img src="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/btn-cv.svg" height="44" alt="Download Mahdi Mortazavi's CV" /></a>
 </p>
