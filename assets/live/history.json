@@ -729,5 +729,22 @@
       "purify": 4,
       "app": 27
     }
+  },
+  {
+    "d": "2026-12-31",
+    "stars": 431,
+    "followers": 73,
+    "repos": 12,
+    "downloads": 20758,
+    "releases": 65,
+    "by": {
+      "relay": 281,
+      "angaros": 2,
+      "flow": 78,
+      "overrun": 1,
+      "sooda": 32,
+      "purify": 4,
+      "app": 27
+    }
   }
 ]
