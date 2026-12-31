@@ -732,13 +732,13 @@
   },
   {
     "d": "2026-12-31",
-    "stars": 431,
+    "stars": 432,
     "followers": 74,
     "repos": 12,
-    "downloads": 20928,
+    "downloads": 21173,
     "releases": 65,
     "by": {
-      "relay": 281,
+      "relay": 282,
       "angaros": 2,
       "flow": 78,
       "overrun": 1,
