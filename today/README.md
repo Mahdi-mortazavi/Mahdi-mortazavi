@@ -11,9 +11,9 @@
 </p>
 <!-- /LIVE:NAV -->
 
-# Today, Thursday 31 December
+# Today, Friday 1 January
 
-My own dashboard, in public. It rebuilds itself every three hours, last at 23:15 in Isfahan.
+My own dashboard, in public. It rebuilds itself every three hours, last at 05:21 in Isfahan.
 
 <picture>
   <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/tiles.svg" />
@@ -28,12 +28,12 @@ Answer [feat:](https://github.com/Mahdi-mortazavi/purify/issues/14) in purify. i
 
 | | Now | Since yesterday | 7 days | 30 days |
 |:--|--:|--:|--:|--:|
-| **Stars** | 432 | +1 | +15 | +31 |
-| **Downloads** | 21,173 | +514 | not yet | not yet |
-| **Followers** | 74 | +1 | +6 | +10 |
+| **Stars** | 432 | 0 | +14 | +30 |
+| **Downloads** | 21,291 | +118 | not yet | not yet |
+| **Followers** | 74 | 0 | +6 | +10 |
 | **Releases** | 65 | 0 | not yet | not yet |
 
-I made 500 contributions in the last seven days, 87% more than the seven before. The current run is 11 days long.
+I made 470 contributions in the last seven days, 87% more than the seven before. The current run is 12 days long.
 
 ## What is coming
 
@@ -45,9 +45,9 @@ I made 500 contributions in the last seven days, 87% more than the seven before.
 | Milestone | To go | Expected |
 |:--|--:|--:|
 | 450 stars | 18 | 16 Jan |
-| 22,000 downloads | 827 | needs a few more days of data |
-| 80 followers | 6 | 14 Jan |
-| 70 releases | 5 | 3 Jan |
+| 22,000 downloads | 709 | needs a few more days of data |
+| 80 followers | 6 | 15 Jan |
+| 70 releases | 5 | 5 Jan |
 
 ## On my desk
 
@@ -65,16 +65,16 @@ Reports from users with no reply, oldest first.
 Reports from users that have a reply and are still open.
 
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/180)** in relay, 60 days old
-- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/186)** in relay, 55 days old
+- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/186)** in relay, 56 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/193)** in relay, 33 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/194)** in relay, 29 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/205)** in relay, 26 days old
 - **[Connection problem win11 original liecence + nokia 6.2 android 11](https://github.com/Mahdi-mortazavi/relay/issues/207)** in relay, 23 days old
-- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/210)** in relay, 15 days old
+- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/210)** in relay, 16 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/185)** in relay, 56 days old
 - **[gbug](https://github.com/Mahdi-mortazavi/relay/issues/188)** in relay, 52 days old
 - **[Connection problem  Title: No internet on Windows 11 (works on Windows 10) - tunnel connec](https://github.com/Mahdi-mortazavi/relay/issues/204)** in relay, 26 days old
-- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/208)** in relay, 21 days old
+- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/208)** in relay, 22 days old
 - **[نسخه ios](https://github.com/Mahdi-mortazavi/app/issues/3)** in app, 388 days old
 - **[Is it possible?](https://github.com/Mahdi-mortazavi/relay/issues/183)** in relay, 57 days old
 
