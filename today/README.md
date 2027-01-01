@@ -13,7 +13,7 @@
 
 # Today, Friday 1 January
 
-My own dashboard, in public. It rebuilds itself every three hours, last at 14:24 in Isfahan.
+My own dashboard, in public. It rebuilds itself every three hours, last at 23:14 in Isfahan.
 
 <picture>
   <source media="(max-width: 699px)" srcset="https://raw.githubusercontent.com/Mahdi-mortazavi/Mahdi-mortazavi/main/assets/live/tiles.svg" />
@@ -28,9 +28,9 @@ Answer [feat:](https://github.com/Mahdi-mortazavi/purify/issues/14) in purify. i
 
 | | Now | Since yesterday | 7 days | 30 days |
 |:--|--:|--:|--:|--:|
-| **Stars** | 432 | 0 | +14 | +30 |
-| **Downloads** | 21,439 | +266 | not yet | not yet |
-| **Followers** | 74 | 0 | +6 | +10 |
+| **Stars** | 447 | +15 | +29 | +45 |
+| **Downloads** | 22,034 | +861 | not yet | not yet |
+| **Followers** | 79 | +5 | +11 | +15 |
 | **Releases** | 65 | 0 | not yet | not yet |
 
 I made 479 contributions in the last seven days, 91% more than the seven before. The current run is 12 days long.
@@ -44,9 +44,9 @@ I made 479 contributions in the last seven days, 91% more than the seven before.
 
 | Milestone | To go | Expected |
 |:--|--:|--:|
-| 450 stars | 18 | 16 Jan |
-| 22,000 downloads | 561 | needs a few more days of data |
-| 80 followers | 6 | 15 Jan |
+| 450 stars | 3 | 3 Jan |
+| 23,000 downloads | 966 | needs a few more days of data |
+| 80 followers | 1 | 3 Jan |
 | 70 releases | 5 | 5 Jan |
 
 ## On my desk
@@ -56,7 +56,7 @@ I made 479 contributions in the last seven days, 91% more than the seven before.
 Reports from users with no reply, oldest first.
 
 - **[feat:](https://github.com/Mahdi-mortazavi/purify/issues/14)** in purify, 126 days old
-- **[Language suggestion](https://github.com/Mahdi-mortazavi/flow/issues/15)** in flow, 80 days old
+- **[Language suggestion](https://github.com/Mahdi-mortazavi/flow/issues/15)** in flow, 81 days old
 - **[افزودن قابلیت اجرا بر روی برخی اپ ها و exclude , include](https://github.com/Mahdi-mortazavi/relay/issues/232)** in relay, 3 days old
 
 <details>
@@ -64,19 +64,19 @@ Reports from users with no reply, oldest first.
 
 Reports from users that have a reply and are still open.
 
-- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/180)** in relay, 60 days old
+- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/180)** in relay, 61 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/186)** in relay, 56 days old
-- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/193)** in relay, 33 days old
-- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/194)** in relay, 29 days old
-- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/205)** in relay, 26 days old
-- **[Connection problem win11 original liecence + nokia 6.2 android 11](https://github.com/Mahdi-mortazavi/relay/issues/207)** in relay, 23 days old
+- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/193)** in relay, 34 days old
+- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/194)** in relay, 30 days old
+- **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/205)** in relay, 27 days old
+- **[Connection problem win11 original liecence + nokia 6.2 android 11](https://github.com/Mahdi-mortazavi/relay/issues/207)** in relay, 24 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/210)** in relay, 16 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/185)** in relay, 57 days old
 - **[gbug](https://github.com/Mahdi-mortazavi/relay/issues/188)** in relay, 53 days old
-- **[Connection problem  Title: No internet on Windows 11 (works on Windows 10) - tunnel connec](https://github.com/Mahdi-mortazavi/relay/issues/204)** in relay, 26 days old
+- **[Connection problem  Title: No internet on Windows 11 (works on Windows 10) - tunnel connec](https://github.com/Mahdi-mortazavi/relay/issues/204)** in relay, 27 days old
 - **[Connection problem](https://github.com/Mahdi-mortazavi/relay/issues/208)** in relay, 22 days old
 - **[نسخه ios](https://github.com/Mahdi-mortazavi/app/issues/3)** in app, 389 days old
-- **[Is it possible?](https://github.com/Mahdi-mortazavi/relay/issues/183)** in relay, 57 days old
+- **[Is it possible?](https://github.com/Mahdi-mortazavi/relay/issues/183)** in relay, 58 days old
 
 </details>
 
@@ -85,8 +85,8 @@ Reports from users that have a reply and are still open.
 
 Work in progress, most recent first.
 
-- **[fix(android): make CI of #236 compile again](https://github.com/Mahdi-mortazavi/relay/pull/237)** in relay, 2 days old
-- **[Draft: keep the helper when the USB cable comes out](https://github.com/Mahdi-mortazavi/relay/pull/234)** in relay, 2 days old
+- **[fix(android): make CI of #236 compile again](https://github.com/Mahdi-mortazavi/relay/pull/237)** in relay, 3 days old
+- **[Draft: keep the helper when the USB cable comes out](https://github.com/Mahdi-mortazavi/relay/pull/234)** in relay, 3 days old
 - **[test(e2e): ask for developer options even when another Settings page is in front](https://github.com/Mahdi-mortazavi/relay/pull/230)** in relay, 4 days old
 - **[test(e2e): wireless_on always asks for developer options](https://github.com/Mahdi-mortazavi/relay/pull/229)** in relay, 4 days old
 - **[ci: ignore Compose alpha bumps needing compileSdk 37.2](https://github.com/Mahdi-mortazavi/angaros/pull/22)** in angaros, 11 days old
