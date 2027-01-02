@@ -766,13 +766,13 @@
   },
   {
     "d": "2027-01-02",
-    "stars": 452,
-    "followers": 79,
+    "stars": 453,
+    "followers": 80,
     "repos": 12,
-    "downloads": 22295,
+    "downloads": 22555,
     "releases": 65,
     "by": {
-      "relay": 300,
+      "relay": 301,
       "angaros": 2,
       "flow": 79,
       "overrun": 1,

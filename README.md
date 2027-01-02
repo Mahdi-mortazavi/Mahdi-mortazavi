@@ -21,7 +21,7 @@
 I'm a CTO, product engineer and full-stack developer from Isfahan, Iran. I lead engineering and product at **[Senagh](https://senagh.ir)**, an AI-agent assistant for real-estate agents, and I'm co-founder and CTO of **Zista Health**, an AI-powered remote patient monitoring platform. In the open, I build tools for Android, Windows, the web and AI agents, in English and Persian.
 
 <!-- LIVE:PROOF -->
-**452** stars, **22,295** downloads, **65** releases and **2,925** contributions in the last year, counted from the GitHub API on every rebuild.
+**453** stars, **22,555** downloads, **65** releases and **2,926** contributions in the last year, counted from the GitHub API on every rebuild.
 <!-- /LIVE:PROOF -->
 
 <p align="center">
@@ -43,7 +43,7 @@ I'm a CTO, product engineer and full-stack developer from Isfahan, Iran. I lead 
 
 <!-- LIVE:TODAY -->
 **Shipped last:** [relay v2.15.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.15.1), 29 Dec 2026. What a tester found in 2.15.0. Update both the phone and the PC.<br/>
-**Next milestone:** 80 followers, around 4 Jan at the current pace.<br/>
+**Next milestone:** 70 releases, around 6 Jan at the current pace.<br/>
 **Worth a look today:** [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker), UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system…
 <!-- /LIVE:TODAY -->
 
@@ -353,5 +353,5 @@ All of them are free and open source. Each repository carries its own licence fi
 </p>
 
 <!-- LIVE:UPDATED -->
-<sub>This page rebuilds itself every three hours. Last run: 2 Jan 2027, 05:25 in Tehran.</sub>
+<sub>This page rebuilds itself every three hours. Last run: 2 Jan 2027, 13:39 in Tehran.</sub>
 <!-- /LIVE:UPDATED -->
